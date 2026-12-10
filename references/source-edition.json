@@ -1,0 +1,173 @@
+{
+  "sourceRepository": "EnVeroAI/envero-company",
+  "sourceCommit": "d23be8761ec00d6efb0baebac2e392ea7a2f3d9c",
+  "date": "2026-12-10",
+  "owner": "Matthew Jacobsen",
+  "purpose": "Derived private monthly-review reading collection; company sources remain the editing home.",
+  "mainMethods": [
+    {
+      "path": "operating-methods/asset-management/procedures/monthly-financial-analysis-and-investigation.md",
+      "gitBlob": "c78c811a46f6b6bb57bad3ba1361fff168a3457b"
+    },
+    {
+      "path": "operating-methods/asset-management/procedures/monthly-results-and-follow-through.md",
+      "gitBlob": "93f69d2503f265e132c9e3ed047aba691d3f782e"
+    }
+  ],
+  "supportingSources": [
+    {
+      "path": "operating-methods/asset-management/procedures/AMG-21-01-REVIEW.md",
+      "sha": "696c80d61cabbb7e62eef9134e1590e7455401c2",
+      "bytes": 17479
+    },
+    {
+      "path": "operating-methods/asset-management/procedures/AMG-21-02-REVIEW.md",
+      "sha": "b9c0799b4cfdafb4412c68165792da482613798f",
+      "bytes": 18205
+    },
+    {
+      "path": "operating-methods/asset-management/procedures/AMG-21-03-REVIEW.md",
+      "sha": "42bdb4394371c556d233324e0795c8ea977d6bcf",
+      "bytes": 17962
+    },
+    {
+      "path": "operating-methods/asset-management/procedures/GW-OP-01-APPROVED-PROCEDURE.md",
+      "sha": "4aa7b299dbc03acbc4bf9a76d0f5cab6fb661a8d",
+      "bytes": 50234
+    },
+    {
+      "path": "operating-methods/asset-management/procedures/GW-OP-02-APPROVED-PROCEDURE.md",
+      "sha": "eda12b06cc5df25f8d788669b629b5089719a051",
+      "bytes": 42710
+    },
+    {
+      "path": "operating-methods/asset-management/procedures/GW-OP-03-APPROVED-PROCEDURE.md",
+      "sha": "e8ba99d095097665ce2572d0fe6894e3f99b69f5",
+      "bytes": 40780
+    },
+    {
+      "path": "operating-methods/asset-management/procedures/GW-OP-04-APPROVED-PROCEDURE.md",
+      "sha": "357a72c6b74d875867dc11edeca8a32a58f9d198",
+      "bytes": 41296
+    },
+    {
+      "path": "operating-methods/asset-management/procedures/GW-OP-05-APPROVED-PROCEDURE.md",
+      "sha": "ea860d09c5acc845409c43b06850415a29fb1f49",
+      "bytes": 44199
+    },
+    {
+      "path": "operating-methods/asset-management/procedures/GW-OP-06-APPROVED-PROCEDURE.md",
+      "sha": "81ff17e6cd6fc4a9500a347c12ac435a79ffd27b",
+      "bytes": 50728
+    },
+    {
+      "path": "operating-methods/asset-management/procedures/commercial-lease-application-and-verification.md",
+      "sha": "cbcd4dffd6f0ac2113943913f2ee77a1bce331ff",
+      "bytes": 94539
+    },
+    {
+      "path": "operating-methods/asset-management/procedures/property-tax-methods-and-checking-examples.md",
+      "sha": "f68cb61dac31a58efac58168b253c8f198004aa8",
+      "bytes": 28528
+    },
+    {
+      "path": "operating-methods/asset-management/procedures/environmental-reporting-and-follow-through.md",
+      "sha": "bacb23babec6ef1e9ba16c1b6bd5bd89c22b830f",
+      "bytes": 28999
+    },
+    {
+      "path": "operating-methods/asset-management/measures-and-calculations/EnVero_Calculation_Spec.md",
+      "sha": "fb428cc095b93b9b417fbe367e5376e8404631c2",
+      "bytes": 414548
+    },
+    {
+      "path": "operating-methods/asset-management/measures-and-calculations/EnVero_KPI_Framework.md",
+      "sha": "3aa36f9a29fbbc608d0912845ba139ee6a95c543",
+      "bytes": 35132
+    },
+    {
+      "path": "operating-methods/asset-management/service-cards/09_threshold-register.md",
+      "sha": "d7d6d1e4c0e9361e0542a3e446a2248c7cc11283",
+      "bytes": 36987
+    },
+    {
+      "path": "operating-methods/asset-management/service-cards/property-document-catalogue.selected.json",
+      "sha": "01cfaf868f70be64cfa6114fea9a8d83f558e1e0",
+      "bytes": 74770
+    },
+    {
+      "path": "operating-methods/asset-management/responsibility-levels/MEDIUM-LEVEL-REVIEW.md",
+      "sha": "5afb36dc9f7bdc7954eaf3cafd4a16f39097440a",
+      "bytes": 533776
+    },
+    {
+      "path": "operating-methods/asset-management/responsibility-levels/AFFORDABLE-HOUSING-GRANULAR-WORKFLOWS.md",
+      "sha": "cc591eb6e5418c644abff156b56e8a7f71ede858",
+      "bytes": 226962
+    },
+    {
+      "path": "operating-methods/knowledge-to-software-and-studio/envero-knowledge-to-software-and-build-readiness.md",
+      "sha": "b5723edc25cc9363b92114ddce4515bc4f70f83f",
+      "bytes": 218050
+    },
+    {
+      "path": "company/direction/01-business-direction.md",
+      "sha": "8f9dec09c6eef4b729288604227e53fdc425aeb9",
+      "bytes": 82375
+    },
+    {
+      "path": "platform/architecture/envero-complete-company-ai-system.md",
+      "sha": "3fdd3927c8013d19007c4ad97b47a167b190ae1c",
+      "bytes": 75076
+    }
+  ],
+  "productPlan": {
+    "sourceChat": "EnVero \u2014 Product Map, MVP and Initial\u2026",
+    "date": "2026-12-10",
+    "characters": 82255,
+    "sha256": "6d7ff5042ddfd1ecdc4ecf2028a98f9f3113cb5ea889b97260d5123520700986",
+    "wording": "Preserved exactly; navigation added separately"
+  },
+  "automaticSynchronization": false,
+  "visionPage": {
+    "title": "EnVero Vision and Proposed Implementation",
+    "pageId": "page_0b5ccfd3d7c881918b56dce37b361370",
+    "url": "https://chatgpt.com/space/page_0b5ccfd3d7c881918b56dce37b361370",
+    "sourceUpdated": "2026-11-30T20:22:07.323869Z",
+    "selectedBlockIds": [
+      "d43e369f-03a3-4048-8c31-62d486c3de8d",
+      "219a780f-1eb8-4c71-bc5c-b0ba71ef4199",
+      "77519bf4-39de-4eb4-babb-69dc3eb5909d",
+      "090d2587-5076-49eb-ae80-6e3f92522611",
+      "282bb24b-7684-4cb2-940b-e74f46b9e951",
+      "27b74cb3-28ee-47c9-85a4-056f8090f47e",
+      "ebb0ae84-1bb1-4d4e-9dfa-2b2ca365b06f",
+      "eaef61d5-3faa-418e-b355-9edaaffab5f1",
+      "01809d46-d035-46b4-a218-8940134d075d",
+      "dabba9f3-9fa3-483e-baac-48516aed4bca",
+      "8d10663f-7bd9-4a42-9e38-998aeb1e8c10",
+      "af0916af-3208-49b4-ac43-ee7eeb573376",
+      "d4d42562-9d47-4b80-b1bc-84ca42974ab6",
+      "5a4333a9-01ed-4fdd-b79d-20dd87cb7554",
+      "a15b7831-810c-4b94-b784-ee99ee9a3a6b",
+      "756e0de6-d063-48c7-b6e8-5693bc1c9ad9",
+      "0a43378a-a244-4470-8a30-23057844ed38",
+      "5e4643c3-4591-4267-b58c-0a50e762c8ef",
+      "102c680c-46bf-48c2-a534-4eaaec3e80fd",
+      "e648bccb-45ce-4ed8-84dc-e874c1d9a116",
+      "c517d596-1f8d-4f8b-89f5-581ead03bb8e",
+      "7cf8664c-ae04-47ee-854e-5c5b75109d04",
+      "4c76d16e-455f-44ff-a8db-6040e642d231",
+      "80f9bc8c-59f9-45b7-aca5-1971d101fc71",
+      "9792d214-3bea-4da6-bf21-05f66450ac5d",
+      "4492476e-f1a8-4932-ba13-9cee82205b48",
+      "2e512a69-7c54-4595-8300-d6fa38480e9a",
+      "12028e0c-3d3f-458f-99ac-13a8db6673fe",
+      "ad2e3896-04b9-4ab0-b060-c48174ed5ff7",
+      "a261918c-6a72-422b-9d2a-461bb8c88bdd",
+      "424f1e63-3cb5-4a4a-a9c3-096218f41aae"
+    ],
+    "originalMermaidDiagrams": 4,
+    "wording": "Selected blocks preserved; heading levels adapted. Current scope and control notes added separately."
+  }
+}

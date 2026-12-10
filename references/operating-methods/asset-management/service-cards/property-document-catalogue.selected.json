@@ -1,0 +1,1386 @@
+{
+  "schema": "envero.property-document-catalogue-selection/v1",
+  "purpose": "Exact reusable expected-document definitions and scoped context for onboarding and recurring AM work; no actual property evidence or receipt/run record.",
+  "status": "Frozen review selection; original catalogue remains the owning source until explicit scoped cutover. Exact transfer approval remains required.",
+  "proposed_repository_path": "methods/asset-management/specialist-methods/property-document-catalogue.selected.json",
+  "source_identity": {
+    "path": "C:\\00. EnveroBusinessFolder\\review\\assessment-2026-10-02\\property-document-register.json",
+    "sha256": "ea86bac509d281bd8a304733ce51134feb62c6ecc7903b9f96f0cbf654b77e55",
+    "bytes": 60759
+  },
+  "source_owner": "Existing Service Areas/integration source owner; no new owner appointed by selection.",
+  "reader_destination": "Asset Management & CRE: onboarding, evidence readiness and full specialist source library; Studio may use the method as a sourced discovery example.",
+  "selected": {
+    "id": "PROPERTY-DOCUMENT-REGISTER",
+    "version": "0.2",
+    "date": "2026-10-06",
+    "status": "Current-portfolio P01–P23 confirmed K194; weekly starting bundle K187 and deep-review content K190. Complete onboarding/source/task reconciliation still open.",
+    "role": "Reusable expected-document catalogue supporting A01/B01 and all service inputs; original12 remains preserved source. Work-instance receipt/version/acceptance records belong outside business folder.",
+    "governing_decisions": [
+      "K142",
+      "K149",
+      "K152",
+      "K153",
+      "K154",
+      "K184",
+      "K186",
+      "K187",
+      "K190",
+      "K194"
+    ],
+    "fields_proposed": [
+      "stable document ID",
+      "purpose and minimum contents",
+      "provider/source system",
+      "applicable property/client/tier",
+      "onboarding history requirement",
+      "weekly/monthly/event trigger and due rule",
+      "format and permitted alternative",
+      "business period/as-of date/version",
+      "protected evidence reference",
+      "received/usability/acceptance/gap status",
+      "actual dependency versus reference",
+      "owner/action/review date"
+    ],
+    "source_rows": [
+      {
+        "id": "P01",
+        "record_type": "existing_document_request",
+        "name": "Financial Statements",
+        "source": "12_monthly-package.md",
+        "source_line": 12,
+        "original_fields": [
+          "P01",
+          "Financial Statements",
+          "Monthly accounting package, including income statement and balance sheet",
+          "Excel",
+          "Native accounting-system exports with account codes, reporting periods, and actual/budget and month-to-date/year-to-date columns clearly labeled"
+        ],
+        "approval": "K194 confirms current own-portfolio requirement and preferred formats; future package applicability separately set",
+        "onboarding": "Select appropriate history/current version under K142 and engagement",
+        "weekly": "Not automatically weekly; applicability pending",
+        "monthly": "Original monthly-package request; preserve report-specific period/as-of dates",
+        "tier": "Not assigned; K149/K154 apply",
+        "actual_file_location": "Property evidence reference only; no client/resident files here",
+        "coverage": "Source row captured; full unique-document equivalence and dependency review open",
+        "original_source_sha256": "ca34431a7c4b9dccac31239cf0a215a8231bdd07acc7426eed04092f32d21558",
+        "current_fields": [
+          "P01",
+          "Financial Statements",
+          "Monthly accounting package, including income statement and balance sheet.",
+          "Excel (.xlsx)",
+          "Provide native accounting-system exports with account codes, reporting periods, and actual/budget and MTD/YTD columns clearly labeled."
+        ]
+      },
+      {
+        "id": "P02",
+        "record_type": "existing_document_request",
+        "name": "Variance Report",
+        "source": "12_monthly-package.md",
+        "source_line": 13,
+        "original_fields": [
+          "P02",
+          "Variance Report",
+          "Actual against budget, with explanations",
+          "Excel",
+          "Explanations sit beside the account or line. Reporting month and year clearly shown"
+        ],
+        "approval": "K194 confirms current own-portfolio requirement and preferred formats; future package applicability separately set",
+        "onboarding": "Select appropriate history/current version under K142 and engagement",
+        "weekly": "Not automatically weekly; applicability pending",
+        "monthly": "Original monthly-package request; preserve report-specific period/as-of dates",
+        "tier": "Not assigned; K149/K154 apply",
+        "actual_file_location": "Property evidence reference only; no client/resident files here",
+        "coverage": "Source row captured; full unique-document equivalence and dependency review open",
+        "original_source_sha256": "ca34431a7c4b9dccac31239cf0a215a8231bdd07acc7426eed04092f32d21558",
+        "current_fields": [
+          "P02",
+          "Variance Report",
+          "Actual results compared with budget, with explanations of differences.",
+          "Excel (.xlsx)",
+          "Keep explanations alongside the applicable account or line item. Clearly identify the reporting month and year."
+        ]
+      },
+      {
+        "id": "P03",
+        "record_type": "existing_document_request",
+        "name": "General Ledger",
+        "source": "12_monthly-package.md",
+        "source_line": 14,
+        "original_fields": [
+          "P03",
+          "General Ledger",
+          "Detailed transactions by account",
+          "Excel plus matching PDF",
+          "Account codes, dates, descriptions, transaction references, debit and credit amounts"
+        ],
+        "approval": "K194 confirms current own-portfolio requirement and preferred formats; future package applicability separately set",
+        "onboarding": "Select appropriate history/current version under K142 and engagement",
+        "weekly": "Not automatically weekly; applicability pending",
+        "monthly": "Original monthly-package request; preserve report-specific period/as-of dates",
+        "tier": "Not assigned; K149/K154 apply",
+        "actual_file_location": "Property evidence reference only; no client/resident files here",
+        "coverage": "Source row captured; full unique-document equivalence and dependency review open",
+        "original_source_sha256": "ca34431a7c4b9dccac31239cf0a215a8231bdd07acc7426eed04092f32d21558",
+        "current_fields": [
+          "P03",
+          "General Ledger",
+          "Detailed accounting transactions by account.",
+          "Excel (.xlsx) plus matching PDF",
+          "Include account codes, dates, descriptions, transaction references, and debit/credit amounts."
+        ]
+      },
+      {
+        "id": "P04",
+        "record_type": "existing_document_request",
+        "name": "Rent Roll with Lease Charges",
+        "source": "12_monthly-package.md",
+        "source_line": 15,
+        "original_fields": [
+          "P04",
+          "Rent Roll with Lease Charges",
+          "Units, leases, occupancy, rents, other lease charges",
+          "Excel",
+          "Keep unit identifiers and individual charge details. Show effective date and reporting month"
+        ],
+        "approval": "K194 confirms current own-portfolio requirement and preferred formats; future package applicability separately set",
+        "onboarding": "Select appropriate history/current version under K142 and engagement",
+        "weekly": "Not automatically weekly; applicability pending",
+        "monthly": "Original monthly-package request; preserve report-specific period/as-of dates",
+        "tier": "Not assigned; K149/K154 apply",
+        "actual_file_location": "Property evidence reference only; no client/resident files here",
+        "coverage": "Source row captured; full unique-document equivalence and dependency review open",
+        "original_source_sha256": "ca34431a7c4b9dccac31239cf0a215a8231bdd07acc7426eed04092f32d21558",
+        "current_fields": [
+          "P04",
+          "Rent Roll with Lease Charges",
+          "Units, leases, occupancy, rents, and other lease charges.",
+          "Excel (.xlsx)",
+          "Preserve unit identifiers and individual charge details. Show the effective date and reporting month."
+        ]
+      },
+      {
+        "id": "P05",
+        "record_type": "existing_document_request",
+        "name": "Unit Availability",
+        "source": "12_monthly-package.md",
+        "source_line": 16,
+        "original_fields": [
+          "P05",
+          "Unit Availability",
+          "Summary of occupied, vacant, leased and notice units",
+          "Excel",
+          "Keep separate status columns, unit-type labels, totals and the snapshot date"
+        ],
+        "approval": "K194 confirms current own-portfolio requirement and preferred formats; future package applicability separately set",
+        "onboarding": "Select appropriate history/current version under K142 and engagement",
+        "weekly": "K187 approved starting bundle at agreed depth; combined reports acceptable; precise dates/tier applicability open",
+        "monthly": "Original monthly-package request; preserve report-specific period/as-of dates",
+        "tier": "Not assigned; K149/K154 apply",
+        "actual_file_location": "Property evidence reference only; no client/resident files here",
+        "coverage": "Source row captured; full unique-document equivalence and dependency review open",
+        "original_source_sha256": "ca34431a7c4b9dccac31239cf0a215a8231bdd07acc7426eed04092f32d21558",
+        "current_fields": [
+          "P05",
+          "Unit Availability",
+          "Summary of occupied, vacant, leased, and notice units.",
+          "Excel (.xlsx)",
+          "Preserve separate status columns, unit-type labels, totals, and the snapshot date."
+        ]
+      },
+      {
+        "id": "P06",
+        "record_type": "existing_document_request",
+        "name": "Unit Availability Details",
+        "source": "12_monthly-package.md",
+        "source_line": 17,
+        "original_fields": [
+          "P06",
+          "Unit Availability Details",
+          "Unit-level availability, leasing status, amenities",
+          "Excel",
+          "Each unit identifiable, with its status, date and amenity fields"
+        ],
+        "approval": "K194 confirms current own-portfolio requirement and preferred formats; future package applicability separately set",
+        "onboarding": "Select appropriate history/current version under K142 and engagement",
+        "weekly": "Not automatically weekly; applicability pending",
+        "monthly": "Original monthly-package request; preserve report-specific period/as-of dates",
+        "tier": "Not assigned; K149/K154 apply",
+        "actual_file_location": "Property evidence reference only; no client/resident files here",
+        "coverage": "Source row captured; full unique-document equivalence and dependency review open",
+        "original_source_sha256": "ca34431a7c4b9dccac31239cf0a215a8231bdd07acc7426eed04092f32d21558",
+        "current_fields": [
+          "P06",
+          "Unit Availability Details",
+          "Unit-level availability, leasing status, and amenities.",
+          "Excel (.xlsx)",
+          "Keep each unit identifiable and retain individual status, date, and amenity fields."
+        ]
+      },
+      {
+        "id": "P07",
+        "record_type": "existing_document_request",
+        "name": "Projected Occupancy Report",
+        "source": "12_monthly-package.md",
+        "source_line": 18,
+        "original_fields": [
+          "P07",
+          "Projected Occupancy Report",
+          "Occupancy forecast from expected move-ins and move-outs",
+          "Excel",
+          "Label the starting snapshot date, forecast weeks, and projected counts or percentages"
+        ],
+        "approval": "K194 confirms current own-portfolio requirement and preferred formats; future package applicability separately set",
+        "onboarding": "Select appropriate history/current version under K142 and engagement",
+        "weekly": "K187 approved starting bundle at agreed depth; combined reports acceptable; precise dates/tier applicability open",
+        "monthly": "Original monthly-package request; preserve report-specific period/as-of dates",
+        "tier": "Not assigned; K149/K154 apply",
+        "actual_file_location": "Property evidence reference only; no client/resident files here",
+        "coverage": "Source row captured; full unique-document equivalence and dependency review open",
+        "original_source_sha256": "ca34431a7c4b9dccac31239cf0a215a8231bdd07acc7426eed04092f32d21558",
+        "current_fields": [
+          "P07",
+          "Projected Occupancy Report",
+          "Forecast of occupancy based on expected move-ins and move-outs.",
+          "Excel (.xlsx)",
+          "Clearly label the starting snapshot date, forecast weeks, and projected counts or percentages."
+        ]
+      },
+      {
+        "id": "P08",
+        "record_type": "existing_document_request",
+        "name": "Lease Expiration Report",
+        "source": "12_monthly-package.md",
+        "source_line": 19,
+        "original_fields": [
+          "P08",
+          "Lease Expiration Report",
+          "Schedule of upcoming expirations",
+          "Excel",
+          "Expiration months and years explicit. Unit-level detail where available"
+        ],
+        "approval": "K194 confirms current own-portfolio requirement and preferred formats; future package applicability separately set",
+        "onboarding": "Select appropriate history/current version under K142 and engagement",
+        "weekly": "Not automatically weekly; applicability pending",
+        "monthly": "Original monthly-package request; preserve report-specific period/as-of dates",
+        "tier": "Not assigned; K149/K154 apply",
+        "actual_file_location": "Property evidence reference only; no client/resident files here",
+        "coverage": "Source row captured; full unique-document equivalence and dependency review open",
+        "original_source_sha256": "ca34431a7c4b9dccac31239cf0a215a8231bdd07acc7426eed04092f32d21558",
+        "current_fields": [
+          "P08",
+          "Lease Expiration Report",
+          "Schedule of upcoming lease expirations.",
+          "Excel (.xlsx)",
+          "Identify expiration months and years explicitly. Preserve unit-level detail where available."
+        ]
+      },
+      {
+        "id": "P09",
+        "record_type": "existing_document_request",
+        "name": "Lease Trade-Out Report",
+        "source": "12_monthly-package.md",
+        "source_line": 20,
+        "original_fields": [
+          "P09",
+          "Lease Trade-Out Report",
+          "Previous against new lease rates",
+          "Excel",
+          "Unit or lease identifiers, previous and new rents, dates, and the report's date range"
+        ],
+        "approval": "K194 confirms current own-portfolio requirement and preferred formats; future package applicability separately set",
+        "onboarding": "Select appropriate history/current version under K142 and engagement",
+        "weekly": "Not automatically weekly; applicability pending",
+        "monthly": "Original monthly-package request; preserve report-specific period/as-of dates",
+        "tier": "Not assigned; K149/K154 apply",
+        "actual_file_location": "Property evidence reference only; no client/resident files here",
+        "coverage": "Source row captured; full unique-document equivalence and dependency review open",
+        "original_source_sha256": "ca34431a7c4b9dccac31239cf0a215a8231bdd07acc7426eed04092f32d21558",
+        "current_fields": [
+          "P09",
+          "Lease Trade-Out Report",
+          "Comparison of previous and new lease rates.",
+          "Excel (.xlsx)",
+          "Include unit or lease identifiers, previous and new rents, relevant dates, and the report’s date range."
+        ],
+        "trade_out_requirement": {
+          "decision_refs": [
+            "K307",
+            "K308",
+            "K309",
+            "K310"
+          ],
+          "source": "Monthly trade-out report is expected; inspect actual date convention, lease categories, prior/new rates and concession/term basis",
+          "missing_input": "Actual property report/schema not inspected in this review",
+          "evidence_location": "Protected property workspace; only references here"
+        }
+      },
+      {
+        "id": "P10",
+        "record_type": "existing_document_request",
+        "name": "Renewal Workbook / Renewal Log",
+        "source": "12_monthly-package.md",
+        "source_line": 21,
+        "original_fields": [
+          "P10",
+          "Renewal Workbook / Renewal Log",
+          "Upcoming renewals, offers, resident decisions",
+          "Excel",
+          "Keep historical tabs. Identify the current reporting period and last update date"
+        ],
+        "approval": "K194 confirms current own-portfolio requirement and preferred formats; future package applicability separately set",
+        "onboarding": "Select appropriate history/current version under K142 and engagement",
+        "weekly": "Not automatically weekly; applicability pending",
+        "monthly": "Original monthly-package request; preserve report-specific period/as-of dates",
+        "tier": "Not assigned; K149/K154 apply",
+        "actual_file_location": "Property evidence reference only; no client/resident files here",
+        "coverage": "Source row captured; full unique-document equivalence and dependency review open",
+        "original_source_sha256": "ca34431a7c4b9dccac31239cf0a215a8231bdd07acc7426eed04092f32d21558",
+        "current_fields": [
+          "P10",
+          "Renewal Workbook / Renewal Log",
+          "Tracking of upcoming renewals, offers, and resident decisions.",
+          "Excel (.xlsx)",
+          "Retain historical tabs, but clearly identify the current reporting period and last update date."
+        ]
+      },
+      {
+        "id": "P11",
+        "record_type": "existing_document_request",
+        "name": "Resident Delinquency Summary",
+        "source": "12_monthly-package.md",
+        "source_line": 22,
+        "original_fields": [
+          "P11",
+          "Resident Delinquency Summary",
+          "System snapshot of outstanding resident balances",
+          "Excel",
+          "Unit and account identifiers, balance categories, totals, as-of date"
+        ],
+        "approval": "K194 confirms current own-portfolio requirement and preferred formats; future package applicability separately set",
+        "onboarding": "Select appropriate history/current version under K142 and engagement",
+        "weekly": "K187 approved starting bundle at agreed depth; combined reports acceptable; precise dates/tier applicability open",
+        "monthly": "Original monthly-package request; preserve report-specific period/as-of dates",
+        "tier": "Not assigned; K149/K154 apply",
+        "actual_file_location": "Property evidence reference only; no client/resident files here",
+        "coverage": "Source row captured; full unique-document equivalence and dependency review open",
+        "original_source_sha256": "ca34431a7c4b9dccac31239cf0a215a8231bdd07acc7426eed04092f32d21558",
+        "current_fields": [
+          "P11",
+          "Resident Delinquency Summary",
+          "System-generated snapshot of outstanding resident balances.",
+          "Excel (.xlsx)",
+          "Preserve unit/account identifiers, balance categories, totals, and the as-of date."
+        ]
+      },
+      {
+        "id": "P12",
+        "record_type": "existing_document_request",
+        "name": "DQ Tracker / Collections Report",
+        "source": "12_monthly-package.md",
+        "source_line": 23,
+        "original_fields": [
+          "P12",
+          "DQ Tracker / Collections Report",
+          "Delinquent balances with collection activity and notes",
+          "Excel",
+          "Notes tied to the unit or account. Balances and follow-up dated"
+        ],
+        "approval": "K194 confirms current own-portfolio requirement and preferred formats; future package applicability separately set",
+        "onboarding": "Select appropriate history/current version under K142 and engagement",
+        "weekly": "K187 approved starting bundle at agreed depth; combined reports acceptable; precise dates/tier applicability open",
+        "monthly": "Original monthly-package request; preserve report-specific period/as-of dates",
+        "tier": "Not assigned; K149/K154 apply",
+        "actual_file_location": "Property evidence reference only; no client/resident files here",
+        "coverage": "Source row captured; full unique-document equivalence and dependency review open",
+        "original_source_sha256": "ca34431a7c4b9dccac31239cf0a215a8231bdd07acc7426eed04092f32d21558",
+        "current_fields": [
+          "P12",
+          "DQ Tracker / Collections Report",
+          "Delinquent balances with collection activity and follow-up notes.",
+          "Excel (.xlsx)",
+          "Keep collection notes tied to the corresponding unit/account. Clearly date balances and follow-up activity."
+        ]
+      },
+      {
+        "id": "P13",
+        "record_type": "existing_document_request",
+        "name": "Aged Receivables / AR Aging",
+        "source": "12_monthly-package.md",
+        "source_line": 24,
+        "original_fields": [
+          "P13",
+          "Aged Receivables / AR Aging",
+          "Receivables grouped by age",
+          "Excel",
+          "Separate aging buckets, credits and prepayments, totals, report parameters"
+        ],
+        "approval": "K194 confirms current own-portfolio requirement and preferred formats; future package applicability separately set",
+        "onboarding": "Select appropriate history/current version under K142 and engagement",
+        "weekly": "Not automatically weekly; applicability pending",
+        "monthly": "Original monthly-package request; preserve report-specific period/as-of dates",
+        "tier": "Not assigned; K149/K154 apply",
+        "actual_file_location": "Property evidence reference only; no client/resident files here",
+        "coverage": "Source row captured; full unique-document equivalence and dependency review open",
+        "original_source_sha256": "ca34431a7c4b9dccac31239cf0a215a8231bdd07acc7426eed04092f32d21558",
+        "current_fields": [
+          "P13",
+          "Aged Receivables / AR Aging",
+          "Outstanding receivables grouped by age.",
+          "Excel (.xlsx)",
+          "Preserve separate aging buckets, credits/prepayments, totals, and report parameters."
+        ]
+      },
+      {
+        "id": "P14",
+        "record_type": "existing_document_request",
+        "name": "Payable Aging / AP Aging",
+        "source": "12_monthly-package.md",
+        "source_line": 25,
+        "original_fields": [
+          "P14",
+          "Payable Aging / AP Aging",
+          "Unpaid vendor balances grouped by age",
+          "Excel plus matching PDF",
+          "Vendor and invoice identifiers, invoice dates, aging buckets, totals, as-of date"
+        ],
+        "approval": "K194 confirms current own-portfolio requirement and preferred formats; future package applicability separately set",
+        "onboarding": "Select appropriate history/current version under K142 and engagement",
+        "weekly": "Not automatically weekly; applicability pending",
+        "monthly": "Original monthly-package request; preserve report-specific period/as-of dates",
+        "tier": "Not assigned; K149/K154 apply",
+        "actual_file_location": "Property evidence reference only; no client/resident files here",
+        "coverage": "Source row captured; full unique-document equivalence and dependency review open",
+        "original_source_sha256": "ca34431a7c4b9dccac31239cf0a215a8231bdd07acc7426eed04092f32d21558",
+        "current_fields": [
+          "P14",
+          "Payable Aging / AP Aging",
+          "Unpaid vendor balances grouped by age.",
+          "Excel (.xlsx) plus matching PDF",
+          "Include vendor and invoice identifiers, invoice dates, aging buckets, totals, and the as-of date."
+        ]
+      },
+      {
+        "id": "P15",
+        "record_type": "existing_document_request",
+        "name": "Bank Reconciliations",
+        "source": "12_monthly-package.md",
+        "source_line": 26,
+        "original_fields": [
+          "P15",
+          "Bank Reconciliations",
+          "Accounting cash reconciled to bank records",
+          "Excel reconciliation plus original PDFs",
+          "Native reconciliation export where available. Keep original bank statements and final reconciliation PDFs"
+        ],
+        "approval": "K194 confirms current own-portfolio requirement and preferred formats; future package applicability separately set",
+        "onboarding": "Select appropriate history/current version under K142 and engagement",
+        "weekly": "Not automatically weekly; applicability pending",
+        "monthly": "Original monthly-package request; preserve report-specific period/as-of dates",
+        "tier": "Not assigned; K149/K154 apply",
+        "actual_file_location": "Property evidence reference only; no client/resident files here",
+        "coverage": "Source row captured; full unique-document equivalence and dependency review open",
+        "original_source_sha256": "ca34431a7c4b9dccac31239cf0a215a8231bdd07acc7426eed04092f32d21558",
+        "current_fields": [
+          "P15",
+          "Bank Reconciliations",
+          "Reconciliation of accounting cash balances to bank records.",
+          "Excel (.xlsx) reconciliation plus original PDFs",
+          "Provide the native reconciliation export or workbook where available. Retain original bank statements and finalized reconciliation PDFs as supporting records."
+        ]
+      },
+      {
+        "id": "P16",
+        "record_type": "existing_document_request",
+        "name": "Accruals Schedule",
+        "source": "12_monthly-package.md",
+        "source_line": 27,
+        "original_fields": [
+          "P16",
+          "Accruals Schedule",
+          "Items recorded before payment or invoicing",
+          "Excel",
+          "Account, description, amount, accounting period, reversal information"
+        ],
+        "approval": "K194 confirms current own-portfolio requirement and preferred formats; future package applicability separately set",
+        "onboarding": "Select appropriate history/current version under K142 and engagement",
+        "weekly": "Not automatically weekly; applicability pending",
+        "monthly": "Original monthly-package request; preserve report-specific period/as-of dates",
+        "tier": "Not assigned; K149/K154 apply",
+        "actual_file_location": "Property evidence reference only; no client/resident files here",
+        "coverage": "Source row captured; full unique-document equivalence and dependency review open",
+        "original_source_sha256": "ca34431a7c4b9dccac31239cf0a215a8231bdd07acc7426eed04092f32d21558",
+        "current_fields": [
+          "P16",
+          "Accruals Schedule",
+          "Expenses or other accounting items recorded before payment or invoicing.",
+          "Excel (.xlsx)",
+          "Include account, description, amount, accounting period, and reversal information where applicable."
+        ]
+      },
+      {
+        "id": "P17",
+        "record_type": "existing_document_request",
+        "name": "Market Survey",
+        "source": "12_monthly-package.md",
+        "source_line": 28,
+        "original_fields": [
+          "P17",
+          "Market Survey",
+          "Competitor rents, concessions, amenities, comparisons",
+          "Excel",
+          "Property and floor-plan labels, separate numeric fields, survey dates, source notes"
+        ],
+        "approval": "K194 confirms current own-portfolio requirement and preferred formats; future package applicability separately set",
+        "onboarding": "Select appropriate history/current version under K142 and engagement",
+        "weekly": "Not automatically weekly; applicability pending",
+        "monthly": "Original monthly-package request; preserve report-specific period/as-of dates",
+        "tier": "Not assigned; K149/K154 apply",
+        "actual_file_location": "Property evidence reference only; no client/resident files here",
+        "coverage": "Source row captured; full unique-document equivalence and dependency review open",
+        "original_source_sha256": "ca34431a7c4b9dccac31239cf0a215a8231bdd07acc7426eed04092f32d21558",
+        "current_fields": [
+          "P17",
+          "Market Survey",
+          "Competitor rents, concessions, amenities, and market comparisons.",
+          "Excel (.xlsx)",
+          "Preserve property and floor-plan labels, separate numeric fields, survey dates, and source notes."
+        ]
+      },
+      {
+        "id": "P18",
+        "record_type": "existing_document_request",
+        "name": "Marketing Update",
+        "source": "12_monthly-package.md",
+        "source_line": 29,
+        "original_fields": [
+          "P18",
+          "Marketing Update",
+          "Advertising activity, channels, leasing commentary",
+          "Word",
+          "Headings and editable text. Large numeric tables in Excel when available"
+        ],
+        "approval": "K194 confirms current own-portfolio requirement and preferred formats; future package applicability separately set",
+        "onboarding": "Select appropriate history/current version under K142 and engagement",
+        "weekly": "Not automatically weekly; applicability pending",
+        "monthly": "Original monthly-package request; preserve report-specific period/as-of dates",
+        "tier": "Not assigned; K149/K154 apply",
+        "actual_file_location": "Property evidence reference only; no client/resident files here",
+        "coverage": "Source row captured; full unique-document equivalence and dependency review open",
+        "original_source_sha256": "ca34431a7c4b9dccac31239cf0a215a8231bdd07acc7426eed04092f32d21558",
+        "current_fields": [
+          "P18",
+          "Marketing Update",
+          "Advertising activity, marketing channels, and leasing commentary.",
+          "Word (.docx)",
+          "Use headings and editable text for narrative. Supply substantial numerical performance tables in Excel when available."
+        ]
+      },
+      {
+        "id": "P19",
+        "record_type": "existing_document_request",
+        "name": "Weekly Report",
+        "source": "12_monthly-package.md",
+        "source_line": 30,
+        "original_fields": [
+          "P19",
+          "Weekly Report",
+          "Weekly operations and leasing update",
+          "Excel for metrics, Word for narrative",
+          "Recurring metrics in a consistent table. Reporting week identified. Underlying attachments included when sent by email"
+        ],
+        "approval": "K194 confirms current own-portfolio requirement and preferred formats; future package applicability separately set",
+        "onboarding": "Select appropriate history/current version under K142 and engagement",
+        "weekly": "K187 approved starting bundle at agreed depth; combined reports acceptable; precise dates/tier applicability open",
+        "monthly": "Original monthly-package request; preserve report-specific period/as-of dates",
+        "tier": "Not assigned; K149/K154 apply",
+        "actual_file_location": "Property evidence reference only; no client/resident files here",
+        "coverage": "Source row captured; full unique-document equivalence and dependency review open",
+        "original_source_sha256": "ca34431a7c4b9dccac31239cf0a215a8231bdd07acc7426eed04092f32d21558",
+        "current_fields": [
+          "P19",
+          "Weekly Report",
+          "Weekly property operations and leasing update.",
+          "Excel (.xlsx) for metrics; Word (.docx) for narrative",
+          "Keep recurring metrics in a consistent table and identify the reporting week. Include underlying report attachments when delivered by email."
+        ]
+      },
+      {
+        "id": "P20",
+        "record_type": "existing_document_request",
+        "name": "Vacancy Condition Report / VCR",
+        "source": "12_monthly-package.md",
+        "source_line": 31,
+        "original_fields": [
+          "P20",
+          "Vacancy Condition Report / VCR",
+          "Vacant-unit condition and make-ready status, often daily",
+          "Excel",
+          "Unit identifiers, condition and status fields, dates, historical tabs. Current snapshot identified"
+        ],
+        "approval": "K194 confirms current own-portfolio requirement and preferred formats; future package applicability separately set",
+        "onboarding": "Select appropriate history/current version under K142 and engagement",
+        "weekly": "K187 approved starting bundle at agreed depth; combined reports acceptable; precise dates/tier applicability open",
+        "monthly": "Original monthly-package request; preserve report-specific period/as-of dates",
+        "tier": "Not assigned; K149/K154 apply",
+        "actual_file_location": "Property evidence reference only; no client/resident files here",
+        "coverage": "Source row captured; full unique-document equivalence and dependency review open",
+        "original_source_sha256": "ca34431a7c4b9dccac31239cf0a215a8231bdd07acc7426eed04092f32d21558",
+        "current_fields": [
+          "P20",
+          "Vacancy Condition Report / VCR",
+          "Vacant-unit condition and make-ready status, often tracked daily.",
+          "Excel (.xlsx)",
+          "Preserve unit identifiers, condition/status fields, relevant dates, and historical tabs. Clearly identify the current snapshot."
+        ],
+        "proportionate_turn_requirement": {
+          "decisions": [
+            "K314",
+            "K315"
+          ],
+          "routine": "Reuse ordinary VCR/PM actual records and standard-turn approach; no bespoke plan per normal unit",
+          "exceptions": "Notify AM for renovation/major damage; include proportionate nonstandard detail and material delays/cost changes",
+          "limits": "No new duration/cost threshold; no actual date invented from assumed standard classification"
+        }
+      },
+      {
+        "id": "P21",
+        "record_type": "existing_document_request",
+        "name": "Rentable Items Directory",
+        "source": "12_monthly-package.md",
+        "source_line": 32,
+        "original_fields": [
+          "P21",
+          "Rentable Items Directory",
+          "Rentable extras such as parking and storage",
+          "Excel",
+          "Item identifiers, descriptions, rates, assignment and status, snapshot date"
+        ],
+        "approval": "K194 confirms current own-portfolio requirement and preferred formats; future package applicability separately set",
+        "onboarding": "Select appropriate history/current version under K142 and engagement",
+        "weekly": "Not automatically weekly; applicability pending",
+        "monthly": "Original monthly-package request; preserve report-specific period/as-of dates",
+        "tier": "Not assigned; K149/K154 apply",
+        "actual_file_location": "Property evidence reference only; no client/resident files here",
+        "coverage": "Source row captured; full unique-document equivalence and dependency review open",
+        "original_source_sha256": "ca34431a7c4b9dccac31239cf0a215a8231bdd07acc7426eed04092f32d21558",
+        "current_fields": [
+          "P21",
+          "Rentable Items Directory",
+          "Inventory of rentable extras such as parking and storage.",
+          "Excel (.xlsx)",
+          "Preserve item identifiers, descriptions, rates, assignment/status fields, and the snapshot date."
+        ]
+      },
+      {
+        "id": "P22",
+        "record_type": "existing_document_request",
+        "name": "Insurance Recap / Allocation",
+        "source": "12_monthly-package.md",
+        "source_line": 33,
+        "original_fields": [
+          "P22",
+          "Insurance Recap / Allocation",
+          "Premiums and costs allocated among properties",
+          "Excel",
+          "Property allocations, policy periods, calculation inputs, formulas. Policy or invoice PDFs supplied separately"
+        ],
+        "approval": "K194 confirms current own-portfolio requirement and preferred formats; future package applicability separately set",
+        "onboarding": "Select appropriate history/current version under K142 and engagement",
+        "weekly": "Not automatically weekly; applicability pending",
+        "monthly": "Original monthly-package request; preserve report-specific period/as-of dates",
+        "tier": "Not assigned; K149/K154 apply",
+        "actual_file_location": "Property evidence reference only; no client/resident files here",
+        "coverage": "Source row captured; full unique-document equivalence and dependency review open",
+        "original_source_sha256": "ca34431a7c4b9dccac31239cf0a215a8231bdd07acc7426eed04092f32d21558",
+        "current_fields": [
+          "P22",
+          "Insurance Recap / Allocation",
+          "Insurance premiums and costs allocated among properties.",
+          "Excel (.xlsx)",
+          "Retain property allocations, policy periods, calculation inputs, and formulas. Supply supporting policy or invoice PDFs separately."
+        ]
+      },
+      {
+        "id": "P23",
+        "record_type": "existing_document_request",
+        "name": "Expense Adjustments Tracker",
+        "source": "12_monthly-package.md",
+        "source_line": 34,
+        "original_fields": [
+          "P23",
+          "Expense Adjustments Tracker",
+          "Corrections, reimbursements, allocation adjustments",
+          "Excel",
+          "Property and account references, amounts, explanations, dates, adjustment status"
+        ],
+        "approval": "K194 confirms current own-portfolio requirement and preferred formats; future package applicability separately set",
+        "onboarding": "Select appropriate history/current version under K142 and engagement",
+        "weekly": "Not automatically weekly; applicability pending",
+        "monthly": "Original monthly-package request; preserve report-specific period/as-of dates",
+        "tier": "Not assigned; K149/K154 apply",
+        "actual_file_location": "Property evidence reference only; no client/resident files here",
+        "coverage": "Source row captured; full unique-document equivalence and dependency review open",
+        "original_source_sha256": "ca34431a7c4b9dccac31239cf0a215a8231bdd07acc7426eed04092f32d21558",
+        "current_fields": [
+          "P23",
+          "Expense Adjustments Tracker",
+          "Expense corrections, reimbursements, and allocation adjustments.",
+          "Excel (.xlsx)",
+          "Preserve property/account references, amounts, explanations, dates, and adjustment status."
+        ]
+      },
+      {
+        "id": "X1",
+        "record_type": "approved_content_requirement_with_representation_pending",
+        "name": "Trailing 12-month statement",
+        "source": "12_monthly-package.md",
+        "source_line": 65,
+        "original_fields": [
+          "X1",
+          "Trailing 12-month statement",
+          "B04, B06, debt coverage",
+          "In your Refresher notes. May be part of P01"
+        ],
+        "approval": "K190 requires T12/cash-flow content for deep financial review; standalone-file requirement not inferred",
+        "onboarding": "Required for in-depth applicable baseline, subject to K142 availability and missing-evidence handling",
+        "weekly": "Not automatically weekly; applicability pending",
+        "monthly": "Applicable recurring review content; final representation/tier schedule open; may be supplied within financial statements",
+        "tier": "Not assigned; K149/K154 apply",
+        "actual_file_location": "Property evidence reference only; no client/resident files here",
+        "coverage": "Source row captured; full unique-document equivalence and dependency review open",
+        "original_source_sha256": "ca34431a7c4b9dccac31239cf0a215a8231bdd07acc7426eed04092f32d21558"
+      },
+      {
+        "id": "X2",
+        "record_type": "approved_content_requirement_with_representation_pending",
+        "name": "Cash flow statement",
+        "source": "12_monthly-package.md",
+        "source_line": 66,
+        "original_fields": [
+          "X2",
+          "Cash flow statement",
+          "B03",
+          "In your Refresher notes. May be part of P01"
+        ],
+        "approval": "K190 requires T12/cash-flow content for deep financial review; standalone-file requirement not inferred",
+        "onboarding": "Required for in-depth applicable baseline, subject to K142 availability and missing-evidence handling",
+        "weekly": "Not automatically weekly; applicability pending",
+        "monthly": "Applicable recurring review content; final representation/tier schedule open; may be supplied within financial statements",
+        "tier": "Not assigned; K149/K154 apply",
+        "actual_file_location": "Property evidence reference only; no client/resident files here",
+        "coverage": "Source row captured; full unique-document equivalence and dependency review open",
+        "original_source_sha256": "ca34431a7c4b9dccac31239cf0a215a8231bdd07acc7426eed04092f32d21558"
+      }
+    ],
+    "onboarding_coverage_families": [
+      {
+        "id": "DOC-G01",
+        "family": "Owner objectives, engagement, entity and decision authority",
+        "services": [
+          "SV-01"
+        ],
+        "status": "Grouping for completeness review; split/compare exact required document types against source/task requirements before adoption",
+        "basis": "Existing service map and scoped onboarding decisions; not new universal document demand"
+      },
+      {
+        "id": "DOC-G02",
+        "family": "Executed loans/amendments, guaranties, consents and lender records",
+        "services": [
+          "SV-13"
+        ],
+        "status": "Grouping for completeness review; split/compare exact required document types against source/task requirements before adoption",
+        "basis": "Existing service map and scoped onboarding decisions; not new universal document demand"
+      },
+      {
+        "id": "DOC-G03",
+        "family": "Issued policies/endorsements, broker and claims evidence",
+        "services": [
+          "SV-14"
+        ],
+        "status": "Grouping for completeness review; split/compare exact required document types against source/task requirements before adoption",
+        "basis": "Existing service map and scoped onboarding decisions; not new universal document demand"
+      },
+      {
+        "id": "DOC-G04",
+        "family": "Signed leases/amendments, guaranties and commercial recoveries",
+        "services": [
+          "SV-03",
+          "SV-16"
+        ],
+        "status": "Grouping for completeness review; split/compare exact required document types against source/task requirements before adoption",
+        "basis": "Existing service map and scoped onboarding decisions; not new universal document demand"
+      },
+      {
+        "id": "DOC-G05",
+        "family": "Original underwriting, approved business plans/budgets and forecasts",
+        "services": [
+          "SV-02"
+        ],
+        "status": "Grouping for completeness review; split/compare exact required document types against source/task requirements before adoption",
+        "basis": "Existing service map and scoped onboarding decisions; not new universal document demand"
+      },
+      {
+        "id": "DOC-G06",
+        "family": "Physical condition, inspections, components, safety and environmental evidence",
+        "services": [
+          "SV-10",
+          "SV-15"
+        ],
+        "status": "Grouping for completeness review; split/compare exact required document types against source/task requirements before adoption",
+        "basis": "Existing service map and scoped onboarding decisions; not new universal document demand"
+      },
+      {
+        "id": "DOC-G07",
+        "family": "Capital plans, contracts, completed scope, warranties and closeout",
+        "services": [
+          "SV-12"
+        ],
+        "status": "Grouping for completeness review; split/compare exact required document types against source/task requirements before adoption",
+        "basis": "Existing service map and scoped onboarding decisions; not new universal document demand"
+      },
+      {
+        "id": "DOC-G08",
+        "family": "PM agreements, staffing/contact map and open commitments",
+        "services": [
+          "SV-09"
+        ],
+        "status": "Grouping for completeness review; split/compare exact required document types against source/task requirements before adoption",
+        "basis": "Existing service map and scoped onboarding decisions; not new universal document demand"
+      },
+      {
+        "id": "DOC-G09",
+        "family": "Vendor contracts, bids, performance and service records",
+        "services": [
+          "SV-08"
+        ],
+        "status": "Grouping for completeness review; split/compare exact required document types against source/task requirements before adoption",
+        "basis": "Existing service map and scoped onboarding decisions; not new universal document demand"
+      },
+      {
+        "id": "DOC-G10",
+        "family": "Utility/meter bills, recoveries and ancillary contracts",
+        "services": [
+          "SV-11"
+        ],
+        "status": "Grouping for completeness review; split/compare exact required document types against source/task requirements before adoption",
+        "basis": "Existing service map and scoped onboarding decisions; not new universal document demand"
+      },
+      {
+        "id": "DOC-G11",
+        "family": "Tax assessments/bills, benefits, restrictions and payment evidence",
+        "services": [
+          "SV-15"
+        ],
+        "status": "Grouping for completeness review; split/compare exact required document types against source/task requirements before adoption",
+        "basis": "Existing service map and scoped onboarding decisions; not new universal document demand"
+      },
+      {
+        "id": "DOC-G12",
+        "family": "Permits/licenses/certificates and program obligations",
+        "services": [
+          "SV-15"
+        ],
+        "status": "Grouping for completeness review; split/compare exact required document types against source/task requirements before adoption",
+        "basis": "Existing service map and scoped onboarding decisions; not new universal document demand"
+      },
+      {
+        "id": "DOC-G13",
+        "family": "Operating-system ownership, authorized access and secure credential references",
+        "services": [
+          "SV-01"
+        ],
+        "status": "Grouping for completeness review; split/compare exact required document types against source/task requirements before adoption",
+        "basis": "Existing service map and scoped onboarding decisions; not new universal document demand"
+      },
+      {
+        "id": "DOC-G14",
+        "family": "Prior findings, decisions, explanations and pending actions",
+        "services": [
+          "SV-01",
+          "SV-17"
+        ],
+        "status": "Grouping for completeness review; split/compare exact required document types against source/task requirements before adoption",
+        "basis": "Existing service map and scoped onboarding decisions; not new universal document demand"
+      },
+      {
+        "id": "DOC-G15",
+        "family": "Transfer balances, deposits and accepted responsibility/access handover",
+        "services": [
+          "SV-01"
+        ],
+        "status": "Grouping for completeness review; split/compare exact required document types against source/task requirements before adoption",
+        "basis": "Existing service map and scoped onboarding decisions; not new universal document demand"
+      },
+      {
+        "id": "DOC-G16",
+        "family": "Market/comparable/supply and pricing evidence",
+        "services": [
+          "SV-05",
+          "SV-06"
+        ],
+        "status": "Grouping for completeness review; split/compare exact required document types against source/task requirements before adoption",
+        "basis": "Existing service map and scoped onboarding decisions; not new universal document demand"
+      },
+      {
+        "id": "DOC-G17",
+        "family": "Ownership reporting requirements and restricted investor scope",
+        "services": [
+          "SV-17"
+        ],
+        "status": "Grouping for completeness review; split/compare exact required document types against source/task requirements before adoption",
+        "basis": "Existing service map and scoped onboarding decisions; not new universal document demand"
+      },
+      {
+        "id": "DOC-G18",
+        "family": "Valuation, title/consent, transaction and post-close records",
+        "services": [
+          "SV-18"
+        ],
+        "status": "Grouping for completeness review; split/compare exact required document types against source/task requirements before adoption",
+        "basis": "Existing service map and scoped onboarding decisions; not new universal document demand"
+      }
+    ],
+    "counts": {
+      "original_P_rows": 23,
+      "proposed_X_rows": 12,
+      "onboarding_family_groups": 18,
+      "unique_required_documents": "not yet established;23 unchanged P identities;12 original X source rows retained, of which2 now approved required content"
+    },
+    "remaining": [
+      "Reconcile all relevant source sections and every task input, including workbook and monthly capabilities",
+      "Resolve overlaps such as T12 inside financial statements without losing required contents",
+      "Expand grouped onboarding coverage to exact evidence types and record exclusions/missing/NA distinctly",
+      "Generate received-versus-required views from the catalogue per engagement; no software implementation now",
+      "Finish exact weekly contents/dates and tier mapping under approved K187 starting bundle",
+      "Reconcile cash-flow/T12 content with P01 rather than assume extra files",
+      "Substantively compare all remaining task/source input requirements; seed is not complete coverage"
+    ],
+    "rules": [
+      "Do not demand nonexistent original records or fabricate evidence",
+      "Later operating snapshots remain distinct from closed financial period",
+      "Human-reviewed requests only",
+      "No passwords or resident-level records stored here",
+      "Original23 list preserved; historical10/12-business-day rule and extra invoice thresholds not adopted by this seed"
+    ],
+    "current_owner_source": "monthly-package-owner-confirmation-2026-10-06.json",
+    "weekly_additional_issue_requirement": "K187 includes material open maintenance/capital issues; reconcile X5/X6 and existing combined reports without automatically requiring duplicate files.",
+    "owner_preferences_requirement": "K186 owner value/spending/return-metric/vendor/nonnegotiable/retained-authority record feeds the mandate and applicable document requests.",
+    "resident_feedback_channel_discovery": {
+      "decision": "K312",
+      "method": "Identify actual public-review/online, accounting/property-system and PM-held feedback locations, who records/exports them, date coverage, access and limits. Reuse existing records first. No new survey or outreach authorized.",
+      "status": "Requirement adopted; no specific property channels confirmed",
+      "record": "_Approved Documents and Infomation/_control/tradeout-turnover-answers-2026-10-07.json"
+    },
+    "turnover_history_requirement": {
+      "decision": "K311",
+      "method": "Monthly/YTD turnover uses actual move-out events and residential-unit population; internal transfers separately identifiable. Verify year, inventory changes, duplicate/repeated events and full history; current-month trade-out file alone is insufficient.",
+      "formula_ref": "_Approved Documents and Infomation/_drafts/EnVero_Calculation_Spec.md#f-o08",
+      "decision_refs": [
+        "K311",
+        "K313"
+      ]
+    },
+    "reviewed_on": "2026-10-07",
+    "latest_scoped_decisions": [
+      "K313",
+      "K314",
+      "K315"
+    ],
+    "leasing_funnel_data_condition": {
+      "decision": "K319",
+      "answer_record": "_Approved Documents and Infomation/_control/leasing-funnel-answers-2026-10-07.json",
+      "treatment": "Confirm actual available client/PM records. Supported partial views allowed; explicitly identify missing inputs and blocked conclusions. No universal waiver or fabricated zero."
+    },
+    "leasing_outcomes_requirements": {
+      "record": "_Approved Documents and Infomation/_control/leasing-outcomes-answers-2026-10-07.json",
+      "decisions": [
+        "K320",
+        "K321",
+        "K322",
+        "K323",
+        "K324",
+        "K325",
+        "K326",
+        "K327",
+        "K328",
+        "K329"
+      ],
+      "treatment": "Use existing PM/accounting/source records; retain all covered write-offs and recovery links, agreed screening standard and material exceptions. No new routine AM applicant-file checklist or legal case report. Missing client inputs/coverage stay explicit."
+    },
+    "current_information_reuse": {
+      "decision": "K340",
+      "record": "_Approved Documents and Infomation/_control/vendor-billing-answers-2026-10-07.json",
+      "treatment": "Reuse versioned applicable source-linked information, refresh on change, preserve prior evidence. Missing coverage stays explicit; no new blanket document requirement."
+    }
+  },
+  "exact_selections": [
+    {
+      "source_pointer": "/id",
+      "selected_pointer": "/selected/id",
+      "value_sha256": "82504681b3b2744181b829221c5fe6ea0030dc98c1d305597c238fb3147636a3"
+    },
+    {
+      "source_pointer": "/version",
+      "selected_pointer": "/selected/version",
+      "value_sha256": "10bc5b531aad39c3e0fd9d39a5ee42c5c0ac8ae526692a806aa6995c3bdec961"
+    },
+    {
+      "source_pointer": "/date",
+      "selected_pointer": "/selected/date",
+      "value_sha256": "60e44b095b242681a6bf189848348a558dc307a5e8df1aab516d8e06e7faef04"
+    },
+    {
+      "source_pointer": "/status",
+      "selected_pointer": "/selected/status",
+      "value_sha256": "1bcd649d80e3e008297e20c8f1e8680142e91fce424b6cc3de08a910b5da12d6"
+    },
+    {
+      "source_pointer": "/role",
+      "selected_pointer": "/selected/role",
+      "value_sha256": "d49dd17adb63d944aec4e6f32370094975fb0676157ba2a3af47a29f16343930"
+    },
+    {
+      "source_pointer": "/governing_decisions",
+      "selected_pointer": "/selected/governing_decisions",
+      "value_sha256": "b641381f21f51f4bb2d280b45f5681fc2d2ec5757fb813acc73b6a74c7fd9347"
+    },
+    {
+      "source_pointer": "/fields_proposed",
+      "selected_pointer": "/selected/fields_proposed",
+      "value_sha256": "ab58e62c27fd40c55e77394a95a6d5ce318d579d193578d6a6fdf6ae275badd1"
+    },
+    {
+      "source_pointer": "/onboarding_coverage_families",
+      "selected_pointer": "/selected/onboarding_coverage_families",
+      "value_sha256": "d3cab46b16bc7f7fa709440e1744cdb35580be5b650d1e6aeb1368e0f6ca67b9"
+    },
+    {
+      "source_pointer": "/counts",
+      "selected_pointer": "/selected/counts",
+      "value_sha256": "fec165c312518e75b918d7fc4afb735e8c72295e0da0328dea302bf67360e5bf"
+    },
+    {
+      "source_pointer": "/remaining",
+      "selected_pointer": "/selected/remaining",
+      "value_sha256": "21be08c7ff6547262c37bf3f93d6cd03ef83bd7a4c2025abe4d5ad8afed1bd8e"
+    },
+    {
+      "source_pointer": "/rules",
+      "selected_pointer": "/selected/rules",
+      "value_sha256": "fd64a2c63e782de2e954285c2221628a050e23484b03e37c629cff7346cf4a0c"
+    },
+    {
+      "source_pointer": "/current_owner_source",
+      "selected_pointer": "/selected/current_owner_source",
+      "value_sha256": "710c935a3e5d34ed6a40b44e98be52e0b1cdf94f884300f6b30df7042ae89a2c"
+    },
+    {
+      "source_pointer": "/weekly_additional_issue_requirement",
+      "selected_pointer": "/selected/weekly_additional_issue_requirement",
+      "value_sha256": "8932ab681d1d57a8ea6b59a0a349e7648b32886e2bdc814459b413cf21280f5b"
+    },
+    {
+      "source_pointer": "/owner_preferences_requirement",
+      "selected_pointer": "/selected/owner_preferences_requirement",
+      "value_sha256": "58df8fac241b383ee3d31875aeb3e0134f1f10763fe6e3d92dd18e809a066a99"
+    },
+    {
+      "source_pointer": "/resident_feedback_channel_discovery",
+      "selected_pointer": "/selected/resident_feedback_channel_discovery",
+      "value_sha256": "7e39fe91c0bb392a0e28443f4dea59667f0cb4c5ce7f42594da9adefd34d8dda"
+    },
+    {
+      "source_pointer": "/turnover_history_requirement",
+      "selected_pointer": "/selected/turnover_history_requirement",
+      "value_sha256": "bc9fadd57214987e23da4e966bc84e157341ad0b56faac696f764a25ca310782"
+    },
+    {
+      "source_pointer": "/reviewed_on",
+      "selected_pointer": "/selected/reviewed_on",
+      "value_sha256": "76d1562084b80ede48b8bcaa3acf2f92b835f1559225588120cbf9ee68496244"
+    },
+    {
+      "source_pointer": "/latest_scoped_decisions",
+      "selected_pointer": "/selected/latest_scoped_decisions",
+      "value_sha256": "6d01303d5fb28dc89b1d1f2fe3ac745ffde33e45ed72789aa29c28822724ecf0"
+    },
+    {
+      "source_pointer": "/leasing_funnel_data_condition",
+      "selected_pointer": "/selected/leasing_funnel_data_condition",
+      "value_sha256": "c65fa6f6ae58d72194f375ce523ff57b8c4b6cb048b9e61f22844fda5b067d19"
+    },
+    {
+      "source_pointer": "/leasing_outcomes_requirements",
+      "selected_pointer": "/selected/leasing_outcomes_requirements",
+      "value_sha256": "83152f632be53501713c8419c8574b4f333f62d15489bb8364ec903920eda0be"
+    },
+    {
+      "source_pointer": "/current_information_reuse",
+      "selected_pointer": "/selected/current_information_reuse",
+      "value_sha256": "dd5e04da94553218f17eadd74476de6dab950413d36f2a88dc00e32e4922f73e"
+    },
+    {
+      "source_pointer": "/source_rows/0",
+      "selected_pointer": "/selected/source_rows/0",
+      "value_sha256": "7fedb45080c2295e4b37d6ad3fac2d63f3ed6917c976214cb50ac1db140dfbc1"
+    },
+    {
+      "source_pointer": "/source_rows/1",
+      "selected_pointer": "/selected/source_rows/1",
+      "value_sha256": "c32fe69678b9494a4d902bea14ab20b4d2df73e5793120645d393df854b43783"
+    },
+    {
+      "source_pointer": "/source_rows/2",
+      "selected_pointer": "/selected/source_rows/2",
+      "value_sha256": "d88068022bae17b8884f1a3a0b01678d23df121edba00906cc46088e630ebfb3"
+    },
+    {
+      "source_pointer": "/source_rows/3",
+      "selected_pointer": "/selected/source_rows/3",
+      "value_sha256": "ab1a89fb4c617c1e4e8dbc8b3fe6757d1439fc7cca080374b928ff3649024da4"
+    },
+    {
+      "source_pointer": "/source_rows/4",
+      "selected_pointer": "/selected/source_rows/4",
+      "value_sha256": "37f91b3f792178e3dbf203beec598ac82733dba22c168cf08ba0beef1aee7834"
+    },
+    {
+      "source_pointer": "/source_rows/5",
+      "selected_pointer": "/selected/source_rows/5",
+      "value_sha256": "e4106f81d63f6fe3e2ce0f3dbfd358e7830fe300c8e21ccc49b49613f81d8e21"
+    },
+    {
+      "source_pointer": "/source_rows/6",
+      "selected_pointer": "/selected/source_rows/6",
+      "value_sha256": "186bae31c586c3ad97bf2229a05a33fc6435e5250358cc5b1d697810f3b0b394"
+    },
+    {
+      "source_pointer": "/source_rows/7",
+      "selected_pointer": "/selected/source_rows/7",
+      "value_sha256": "f87595e903ee080d7687b00450a9fde7dbe40e24eb516412f75941f63b88b381"
+    },
+    {
+      "source_pointer": "/source_rows/8",
+      "selected_pointer": "/selected/source_rows/8",
+      "value_sha256": "759f6fdc21ea7bd2ef524c7d08b57993e3acb7f821c096084c92f5cc7b08a30e"
+    },
+    {
+      "source_pointer": "/source_rows/9",
+      "selected_pointer": "/selected/source_rows/9",
+      "value_sha256": "0f524afd6ceacd79a0308de20d53258cb46e5a35706cc1730929367dd68bbcf1"
+    },
+    {
+      "source_pointer": "/source_rows/10",
+      "selected_pointer": "/selected/source_rows/10",
+      "value_sha256": "79f9a7f6d8d91b488188b31eb9cb7820e95ff33773416c7131afd8c4d0866f84"
+    },
+    {
+      "source_pointer": "/source_rows/11",
+      "selected_pointer": "/selected/source_rows/11",
+      "value_sha256": "df7cd17b461b9b174ac49da4c716659959399a2072e0475f892959a23a79be79"
+    },
+    {
+      "source_pointer": "/source_rows/12",
+      "selected_pointer": "/selected/source_rows/12",
+      "value_sha256": "b97a8b9d08c7a9e94b42b8fc4fb35975070a9d969e99686560830a76bd26341e"
+    },
+    {
+      "source_pointer": "/source_rows/13",
+      "selected_pointer": "/selected/source_rows/13",
+      "value_sha256": "75c18e6d29b8ae7d90d3c80b5c336535c306ee60bd61f321110d84946eb038a8"
+    },
+    {
+      "source_pointer": "/source_rows/14",
+      "selected_pointer": "/selected/source_rows/14",
+      "value_sha256": "f54624992e9aefebb7d61b31c47f005f5da0216c095210c3b3f35cce8a503659"
+    },
+    {
+      "source_pointer": "/source_rows/15",
+      "selected_pointer": "/selected/source_rows/15",
+      "value_sha256": "5173cba73d604de307803ad90fb90bd9338be406800b019805f318910a7a0863"
+    },
+    {
+      "source_pointer": "/source_rows/16",
+      "selected_pointer": "/selected/source_rows/16",
+      "value_sha256": "e7c1504b5a4d3dfdf56834aade3383233bc52d115c7da19a154c0335ee6623a2"
+    },
+    {
+      "source_pointer": "/source_rows/17",
+      "selected_pointer": "/selected/source_rows/17",
+      "value_sha256": "5bab6d86bbedf2725f24621623c4bb819fa29e89237cf38051e0c53459227785"
+    },
+    {
+      "source_pointer": "/source_rows/18",
+      "selected_pointer": "/selected/source_rows/18",
+      "value_sha256": "e19756ece3f9b414860655ec786d43090aa583de61f900f64dee3d1214a71dd4"
+    },
+    {
+      "source_pointer": "/source_rows/19",
+      "selected_pointer": "/selected/source_rows/19",
+      "value_sha256": "b48577dc66830810eb8ad7c0cf28f7b45b12a06db333be91ad8a3eee6650f708"
+    },
+    {
+      "source_pointer": "/source_rows/20",
+      "selected_pointer": "/selected/source_rows/20",
+      "value_sha256": "4fe1348ddcd06e03864889fd2cc2e648e74a3829cf7f4fe9ec4111c0f92f4289"
+    },
+    {
+      "source_pointer": "/source_rows/21",
+      "selected_pointer": "/selected/source_rows/21",
+      "value_sha256": "a2429903b079d25e593d4ce222ec534d8ee07da149864f4e1724dd1806c74005"
+    },
+    {
+      "source_pointer": "/source_rows/22",
+      "selected_pointer": "/selected/source_rows/22",
+      "value_sha256": "98ef94e1700d18141d240aa4aeac1b2c8c4f9a654cdeb405075a03ec4626ef23"
+    },
+    {
+      "source_pointer": "/source_rows/23",
+      "selected_pointer": "/selected/source_rows/23",
+      "value_sha256": "67e7b2d73d8757beeb0d633583b48e5990f905438ad5e31ef64e7c978cecfb8c"
+    },
+    {
+      "source_pointer": "/source_rows/24",
+      "selected_pointer": "/selected/source_rows/24",
+      "value_sha256": "6b06c3e26241ef0f6b466ebe15329b1e22338d339a608f4591290b2d7cabc26f"
+    }
+  ],
+  "authority_evidence_relative": "evidence/property-document-catalogue-authority.selected.json",
+  "selection_counts": {
+    "P_rows": 23,
+    "required_content_X_rows": 2,
+    "contextual_onboarding_families": 18,
+    "omitted_source_proposal_rows": 10
+  },
+  "original_counts_note": "selected.counts is an exact source snapshot describing the complete original35-row catalogue; it is not this selection count. X3–X12 are deliberately omitted from active selected rows and preserved below by source identity/disposition.",
+  "excluded_rows": [
+    {
+      "id": "X3",
+      "name": "Loan statement, and escrow and reserve account statements",
+      "source_pointer": "/source_rows/25",
+      "value_sha256": "e22347656b726c83c2f3bd92ad85360975d169b324120337a51c31fd847e13a2",
+      "disposition": "Retained unchanged in original source as a proposal; not approved or required merely by this selection. May be admitted only through applicable current method/engagement authority; no blanket rejection of later scoped requirements."
+    },
+    {
+      "id": "X4",
+      "name": "Security deposit ledger",
+      "source_pointer": "/source_rows/26",
+      "value_sha256": "054666dcbe0b9b1732c17f9212c7eafcfc1b723e38b947964920b94aa9025211",
+      "disposition": "Retained unchanged in original source as a proposal; not approved or required merely by this selection. May be admitted only through applicable current method/engagement authority; no blanket rejection of later scoped requirements."
+    },
+    {
+      "id": "X5",
+      "name": "Capital project tracker: budget, spent, percent complete, draws",
+      "source_pointer": "/source_rows/27",
+      "value_sha256": "95469ce4fb9da6cb98899be5f19cfc9b525c51e97ebfad00611aad44073d4eb2",
+      "disposition": "Retained unchanged in original source as a proposal; not approved or required merely by this selection. May be admitted only through applicable current method/engagement authority; no blanket rejection of later scoped requirements."
+    },
+    {
+      "id": "X6",
+      "name": "Work order and preventive maintenance summary",
+      "source_pointer": "/source_rows/28",
+      "value_sha256": "916e48985d1d85b3ed8aafb47761dad8718c2af34e92819f1b09ec86892975f8",
+      "disposition": "Retained unchanged in original source as a proposal; not approved or required merely by this selection. May be admitted only through applicable current method/engagement authority; no blanket rejection of later scoped requirements."
+    },
+    {
+      "id": "X7",
+      "name": "Invoices for items over $2,500",
+      "source_pointer": "/source_rows/29",
+      "value_sha256": "0d7f51583cebc1848e55198fbe08dbb49fd5afc2c522ad9678e65062f218eaaf",
+      "disposition": "Retained unchanged in original source as a proposal; not approved or required merely by this selection. May be admitted only through applicable current method/engagement authority; no blanket rejection of later scoped requirements."
+    },
+    {
+      "id": "X8",
+      "name": "Manager's monthly narrative and signed attestation",
+      "source_pointer": "/source_rows/30",
+      "value_sha256": "6c4d0d6019eec8e3d7dc90c3751e5b7ddfc65e963bce328b872848b8424e7e0f",
+      "disposition": "Retained unchanged in original source as a proposal; not approved or required merely by this selection. May be admitted only through applicable current method/engagement authority; no blanket rejection of later scoped requirements."
+    },
+    {
+      "id": "X9",
+      "name": "Utility recovery billing report",
+      "source_pointer": "/source_rows/31",
+      "value_sha256": "ecee1c06ec48ec5bccd1a8bea7130df6eb07a290a886ba8e68073c00ff354d06",
+      "disposition": "Retained unchanged in original source as a proposal; not approved or required merely by this selection. May be admitted only through applicable current method/engagement authority; no blanket rejection of later scoped requirements."
+    },
+    {
+      "id": "X10",
+      "name": "Commercial rent roll and recovery billing",
+      "source_pointer": "/source_rows/32",
+      "value_sha256": "9224ba20bdbe6417314927b98ea9db70e779b8cfd6a4621eed5000221adb227d",
+      "disposition": "Retained unchanged in original source as a proposal; not approved or required merely by this selection. May be admitted only through applicable current method/engagement authority; no blanket rejection of later scoped requirements."
+    },
+    {
+      "id": "X11",
+      "name": "Approved annual budget",
+      "source_pointer": "/source_rows/33",
+      "value_sha256": "2087255d78c2cafd3b002f5ef9c5f2786f97437f4c236a4bda7a2e78d0e385b9",
+      "disposition": "Retained unchanged in original source as a proposal; not approved or required merely by this selection. May be admitted only through applicable current method/engagement authority; no blanket rejection of later scoped requirements."
+    },
+    {
+      "id": "X12",
+      "name": "Incident and habitability log",
+      "source_pointer": "/source_rows/34",
+      "value_sha256": "a76ea874417549f4e5571a7fb82ac87c3aec0465e3397ce6154055be77f0e17a",
+      "disposition": "Retained unchanged in original source as a proposal; not approved or required merely by this selection. May be admitted only through applicable current method/engagement authority; no blanket rejection of later scoped requirements."
+    }
+  ],
+  "current_context": {
+    "applicability": "Use the current Service Model and actual engagement. Own-portfolio monthly approval is not universal purchased entitlement or proof that every file is actually received. Preserve not-applicable, out-of-scope, missing and unsupported as different states.",
+    "file_count": "P IDs identify required meaning; combined reports and equivalent supported sources may satisfy multiple meanings. X1/X2 may be inside P01. Do not demand duplicate files solely to match catalogue rows.",
+    "dates_formats": "Historical10/12-business-day deadlines, $2,500 invoice trigger and blanket hidden-tab prohibition are not adopted. Preserve actual required formats/history and case-specific date/period/version controls.",
+    "living_methods": "Historical K307 signing-date ambiguity and K311/K313 denominator details are later resolved at their scoped method homes. The current calculation specification F-R02/F-R02b/F-R02c and F-O08 controls the applicable calculations; do not reopen settled rules from catalogue provenance.",
+    "later_scoped_authority": "All source fields and selected decisions retain their original scope/date. For example, K312 did not authorize a new survey in that answer; it does not revoke any separately authorized later survey method. Current admitted specialist methods and later applicable accepted decisions govern their own extensions. Source pending labels must not demote accepted later work.",
+    "request_authority": "The exact catalogue human-reviewed-request rule is retained as source text. Actual permitted action follows the current scoped source/method and engagement authority; this selection neither broadens external-action authority nor imposes a new universal manual gate.",
+    "privacy": "No actual client/resident files, account balances, passwords, credentials or work-instance receipt metadata are included. Those stay in protected case/property systems with permitted references."
+  },
+  "required_portable_bindings": [
+    {
+      "dependency": "Selected authority",
+      "proposed_path": "methods/asset-management/specialist-methods/evidence/property-document-catalogue-authority.selected.json",
+      "treatment": "Include the exact selected scoped decision rows and owner table with this selection."
+    },
+    {
+      "dependency": "Current Service Model",
+      "proposed_path": "company/services/ENVERO-SERVICE-MODEL-AND-OFFERINGS.txt",
+      "treatment": "Already accepted source destination; use selected final format/version if its optional Markdown conversion is approved."
+    },
+    {
+      "dependency": "Current calculation owners",
+      "proposed_path": "methods/asset-management/measures-and-calculations/EnVero_Calculation_Spec.md",
+      "source_identity": {
+        "path": "C:\\00. EnveroBusinessFolder\\_Approved Documents and Infomation\\_drafts\\EnVero_Calculation_Spec.md",
+        "sha256": "144b025d73778e9114c05f12fd7e4a8d1e5cf48ddebbd655651ec1a3d277a3b8",
+        "bytes": 331382
+      },
+      "anchors": [
+        "f-r02",
+        "f-r02b",
+        "f-r02c",
+        "f-o08"
+      ],
+      "treatment": "Use existing KPI admission; no new duplicate formula owner or calculation approval."
+    },
+    {
+      "dependency": "Full current source request record",
+      "source_identity": {
+        "path": "C:\\00. EnveroBusinessFolder\\_Approved Documents and Infomation\\_control\\12_monthly-package.md",
+        "sha256": "8a78ee814137f369151342846eb16c3fdf59aa1c8bf7d94b38af76ef3778b93b",
+        "bytes": 10978
+      },
+      "treatment": "Required P01–P23 body is included exactly in selected authority. Full Parts2–5 remain historical/draft material, not necessary bulk admission."
+    }
+  ],
+  "remaining_bindings": [
+    "Bind source-owned document definitions to the selected onboarding methods and exact manual inclusion recipe; the completed extraction is not applied incorporation.",
+    "At actual engagement: provider/system, permitted access, actual data availability, service scope, cadence/due rules, periods/versions, accepted alternatives, protected evidence location and question-specific readiness.",
+    "Existing full-source/task reconciliation remains open;18 coverage families are completeness-review groupings, not an approved universal23-document-only total or complete task-input coverage.",
+    "Review relevant later source amendments at final batch binding; old reference records and raw source paths remain provenance, not required live Windows dependencies."
+  ],
+  "authority_evidence_identity": {
+    "path": "C:\\Users\\MatthewJacobsen\\Documents\\Codex\\2026-11-12\\envero-firm-enablement-protocol\\work\\readability-continuity-20261114\\property-doc-review\\property-document-catalogue-authority.selected.json",
+    "sha256": "65992c13be235e6faf9a580aa8a4e27f1569930125422d404f9532e46ab3bdbf",
+    "bytes": 41898
+  }
+}
