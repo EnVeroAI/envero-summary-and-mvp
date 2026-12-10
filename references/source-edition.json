@@ -169,5 +169,106 @@
     ],
     "originalMermaidDiagrams": 4,
     "wording": "Selected blocks preserved; heading levels adapted. Current scope and control notes added separately."
-  }
+  },
+  "companyDiagrams": [
+    {
+      "id": 8,
+      "title": "How the whole company fits together",
+      "source": "handbook/1-business-and-service-model/01-company-purpose-and-connected-picture.md",
+      "diagram": "handbook/diagrams/08-how-the-whole-company-fits-together.mmd",
+      "sourceCommit": "d23be8761ec00d6efb0baebac2e392ea7a2f3d9c",
+      "anchor": "company-whole-company",
+      "layoutOnlyChange": false
+    },
+    {
+      "id": 13,
+      "title": "From industry or firm discovery to useful continuing work",
+      "source": "handbook/5-discovery-and-workflow-studio/01-begin-with-the-firm-and-its-actual-needs.md",
+      "diagram": "handbook/diagrams/13-from-a-client-need-to-continuing-work.mmd",
+      "sourceCommit": "d23be8761ec00d6efb0baebac2e392ea7a2f3d9c",
+      "anchor": "company-discovery",
+      "layoutOnlyChange": false
+    },
+    {
+      "id": 83,
+      "title": "Principal relationships in the Company Brain",
+      "source": "platform/architecture/envero-complete-company-ai-system/04-orchestration-data-and-the-company-brain.md",
+      "diagram": "handbook/diagrams/83-principal-relationships-in-the-company-brain.mmd",
+      "sourceCommit": "d23be8761ec00d6efb0baebac2e392ea7a2f3d9c",
+      "anchor": "company-company-brain",
+      "layoutOnlyChange": false
+    },
+    {
+      "id": 85,
+      "title": "Decisions and results produce candidates for learning",
+      "source": "platform/architecture/envero-complete-company-ai-system/05-decisions-results-and-learning.md",
+      "diagram": "handbook/diagrams/85-decisions-and-results-produce-candidates-for-learning.mmd",
+      "sourceCommit": "d23be8761ec00d6efb0baebac2e392ea7a2f3d9c",
+      "anchor": "company-learning",
+      "layoutOnlyChange": false
+    },
+    {
+      "id": 12,
+      "title": "Continuing service through a managed AI workforce",
+      "source": "handbook/4-firm-enablement/01-continuing-service-through-a-managed-ai-workforce.md",
+      "diagram": "handbook/diagrams/12-continuing-service-through-a-managed-ai-workforce.mmd",
+      "sourceCommit": "d23be8761ec00d6efb0baebac2e392ea7a2f3d9c",
+      "anchor": "company-ai-workforce",
+      "layoutOnlyChange": true
+    },
+    {
+      "id": 81,
+      "title": "How one case coordinates many kinds of work",
+      "source": "platform/architecture/envero-complete-company-ai-system/04-orchestration-data-and-the-company-brain.md",
+      "diagram": "handbook/diagrams/81-how-one-case-coordinates-many-kinds-of-work.mmd",
+      "sourceCommit": "d23be8761ec00d6efb0baebac2e392ea7a2f3d9c",
+      "anchor": "company-coordinated-work",
+      "layoutOnlyChange": false
+    },
+    {
+      "id": 26,
+      "title": "The workspace from request to follow through",
+      "source": "handbook/8-operating-platform-and-workspace/05-qualification-connected-journeys-and-detailed-sources-frame.md",
+      "diagram": "handbook/diagrams/26-the-workspace-from-request-to-follow-through.mmd",
+      "sourceCommit": "d23be8761ec00d6efb0baebac2e392ea7a2f3d9c",
+      "anchor": "company-workspace",
+      "layoutOnlyChange": true
+    },
+    {
+      "id": 27,
+      "title": "Adapting a method through the workspace",
+      "source": "handbook/8-operating-platform-and-workspace/05-qualification-connected-journeys-and-detailed-sources-frame.md",
+      "diagram": "handbook/diagrams/27-adapting-a-method-through-the-workspace.mmd",
+      "sourceCommit": "d23be8761ec00d6efb0baebac2e392ea7a2f3d9c",
+      "anchor": "company-studio",
+      "layoutOnlyChange": false
+    },
+    {
+      "id": 19,
+      "title": "From professional knowledge to verified results",
+      "source": "operating-methods/knowledge-to-software-and-studio/envero-knowledge-to-software-and-build-readiness.md",
+      "diagram": "handbook/diagrams/19-from-professional-knowledge-to-verified-results.mmd",
+      "sourceCommit": "d23be8761ec00d6efb0baebac2e392ea7a2f3d9c",
+      "anchor": "company-knowledge-to-results",
+      "layoutOnlyChange": false
+    },
+    {
+      "id": 22,
+      "title": "Self Implementing Deployment the complete journey",
+      "source": "handbook/7-deployment-and-managed-operations/02-self-implementing-deployment--complete-journey.md",
+      "diagram": "handbook/diagrams/22-self-implementing-deployment-the-complete-journey.mmd",
+      "sourceCommit": "d23be8761ec00d6efb0baebac2e392ea7a2f3d9c",
+      "anchor": "company-deployment",
+      "layoutOnlyChange": false
+    },
+    {
+      "id": 87,
+      "title": "Capability grows through separate, reviewable transitions",
+      "source": "platform/architecture/envero-complete-company-ai-system/07-autonomy-future-capabilities-and-horizons.md",
+      "diagram": "handbook/diagrams/87-capability-grows-through-separate-reviewable-transitions.mmd",
+      "sourceCommit": "d23be8761ec00d6efb0baebac2e392ea7a2f3d9c",
+      "anchor": "company-autonomy",
+      "layoutOnlyChange": false
+    }
+  ]
 }

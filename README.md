@@ -37,6 +37,7 @@ The report is one part of a continuing responsibility. Existing records remain w
 | Where are the diagrams? | [Whole picture](#monthly-whole-picture) · [People and the report](#report-people-map) · [Analysis map](#analysis-start-with-the-connected-method) · [Results map](#results-one-connected-monthly-result) · [Shared foundation](#shared-foundation-map) |
 | What is the wider product vision, build plan and conditional later work? | [Product Map, MVP and Build Plan — full reviewed text](#product-map) |
 | Where are the diagrams from EnVero Vision and Proposed Implementation? | [Operating environment](#vision-operating-environment) · [Evidence through results](#vision-evidence-results) · [Whole firm](#vision-whole-firm) · [Expansion](#vision-expansion) |
+| How do all the parts of EnVero connect and carry work? | [Company diagrams alongside the approved Product Map](#company-visual-route): the whole company, discovery, Company Brain, AI workforce, workspace, Studio, deployment and autonomy |
 | Where are the supporting calculations and methods? | [Supporting reading](#supporting-reading) |
 
 <a id="monthly-review-mvp"></a>
@@ -1735,6 +1736,29 @@ This is a relationship map, not a build schedule: Monthly Review does not wait f
 [Back to the monthly picture](#monthly-whole-picture) · [Product-plan contents](#product-map)
 
 
+<a id="company-visual-route"></a>
+
+### Explore the whole company through its diagrams
+
+These company-repository diagrams sit beside the relevant sections of the full reviewed Product Map below. Read the [whole-company map](#company-whole-company) first, then follow the questions that matter to you. The original titles are retained, and the added explanations are separate from the approved text.
+
+Together, the maps explain the intended flow: understand the responsibility, capture the knowledge, prepare supported methods and capabilities, connect them to a firm, carry the work through to results, and use reviewed lessons to improve. Existing qualified work can continue without repeating every development stage. These are design explanations; they do not add scope to the first release or establish demonstrated operation.
+
+| Your question | Diagram and explanation | Product Map section |
+|---|---|---|
+| How does the whole company fit together? | [How the whole company fits together](#company-whole-company) | 1 |
+| How can discovery find where a firm should start? | [From industry or firm discovery to useful continuing work](#company-discovery) | 1 |
+| What does the Company Brain connect? | [Principal relationships in the Company Brain](#company-company-brain) | 2 |
+| How can experience improve later recommendations? | [Decisions and results produce candidates for learning](#company-learning) | 2 |
+| How does the managed AI workforce provide continuing service? | [Continuing service through a managed AI workforce](#company-ai-workforce) | 3 |
+| How do AI, tools and people work on the same responsibility? | [How one case coordinates many kinds of work](#company-coordinated-work) | 3 |
+| What happens when someone brings work into the workspace? | [The workspace from request to follow through](#company-workspace) | 4 |
+| How can the firm adapt a method through Studio? | [Adapting a method through the workspace](#company-studio) | 4 |
+| How does captured expertise become dependable work? | [From professional knowledge to verified results](#company-knowledge-to-results) | 7 |
+| How does the design become useful work in an actual firm? | [Self Implementing Deployment the complete journey](#company-deployment) | 7 |
+| How does the longer-term vision move toward autonomy? | [Capability grows through separate, reviewable transitions](#company-autonomy) | 9 |
+
+
 ### Opening
 
 <!-- approved-opening:start -->
@@ -1792,6 +1816,88 @@ General Firm Operations supplies methods for running EnVero itself and, later, s
 EnVero’s first proving ground is its own asset-management work: ten properties, 2,025 units and commercial space. Multifamily remains the main focus. Property managers retain their contracted daily operations; EnVero carries the owner’s asset-management responsibilities within the mandate. [Business Direction](https://github.com/EnVeroAI/envero-company/blob/ff2ebe831df0a6c2fdbdde3b9c263e1da35d702a/company/direction/01-business-direction.md), [Service Model and Offerings](https://github.com/EnVeroAI/envero-company/blob/ff2ebe831df0a6c2fdbdde3b9c263e1da35d702a/company/services/envero-service-model-and-offerings.md).
 
 <!-- approved-section-1:end -->
+
+<!-- company-figure:8:start -->
+<a id="company-whole-company"></a>
+
+### How the whole company fits together
+
+Start with the responsibility a client asks EnVero to carry. The service relationship selects the professional work; the method libraries explain it; Studio adapts it; build and qualification establish what can be used; deployment connects it to an actual firm. Continuing delivery then produces results, remaining duties and reasons to improve. In this diagram, AM means Asset Management and CRE means Commercial Real Estate.
+
+```mermaid
+flowchart TB
+    P["Purpose, policy and professional definitions"]
+    R["Three service relationships<br/>Agreed responsibility and boundaries"]
+    A["AM and CRE methods"]
+    B["General firm operations methods"]
+    S["Studio and Knowledge-to-Software<br/>Explain, reuse, adapt or develop"]
+    Q["Build and qualification<br/>Prove the selected arrangement"]
+    D["Firm deployment<br/>Bind people, sources, rights and coverage"]
+    W["Continuing delivery<br/>Perform, verify and follow through"]
+    V["Supported results and unresolved duties"]
+    X["Shared operating workspace<br/>Cases, communications, decisions and evidence"]
+    P -->|"governs scope and meaning"| R
+    R -->|"selects purchased professional work"| A
+    R -->|"selects purchased business work (later stage)"| B
+    A -->|"method and actual variation"| S
+    B -->|"method and actual variation"| S
+    S -->|"new or changed capability needing qualification"| Q
+    S -->|"qualified existing method and supported settings"| D
+    Q -->|"exact qualified release and limits"| D
+    D -->|"actual activated service and accountable owners"| W
+    W -->|"action, reporting and outcome evidence"| V
+    V -->|"next authorized scheduled, event or requested work"| W
+    V -->|"material gap or improvement"| S
+    X ---|"one permissioned work history across stages"| W
+    P ---|"controls every stage"| X
+```
+
+Monthly Review is one responsibility moving through this wider arrangement. The three service relationships and later general firm operations do not make every method part of every engagement. The map describes the intended business design, not a list of capabilities already operating.
+
+[Company source and context](https://github.com/EnVeroAI/envero-company/blob/d23be8761ec00d6efb0baebac2e392ea7a2f3d9c/handbook/1-business-and-service-model/01-company-purpose-and-connected-picture.md#whole-business) · [Original Mermaid](https://github.com/EnVeroAI/envero-company/blob/d23be8761ec00d6efb0baebac2e392ea7a2f3d9c/handbook/diagrams/08-how-the-whole-company-fits-together.mmd) · [Visual reading route](#company-visual-route) · [Approved section 1](#product-section-1)
+<!-- company-figure:8:end -->
+
+<!-- company-figure:13:start -->
+<a id="company-discovery"></a>
+
+### From industry or firm discovery to useful continuing work
+
+A firm can begin with a broad concern, an industry or a role rather than a finished specification. AI develops and challenges an initial picture, works from high-level responsibilities through connected processes to detailed methods, and uses focused human input to fill the gaps. The result may be a useful answer, clearer ownership, training, an existing tool, a supported setting or justified new capability.
+
+```mermaid
+flowchart TD
+  P[Industry interest or partly known prospect] --> R[AI constructs and challenges provisional landscape]
+  R --> V[Consider value from this firm's perspective and test alternatives]
+  V --> N{What useful next step is supported?}
+  N -->|Targeted research or correction| R
+  N -->|Conclude, reject or park assessment| S[Retain findings, limits and return condition]
+  N -->|Further work within actual authority| F
+  A[New firm, existing client or internal need] --> B[Reuse permitted sources and current scope]
+  B --> C{Work already understood and qualified?}
+  C -->|Yes| D[Carry ordinary authorized work]
+  C -->|Supported variation| E[Explain and qualify firm configuration]
+  C -->|Unclear need or method gap| F[AI-led discovery with targeted human context]
+  F --> G[High responsibility, connected process, detailed method]
+  G --> H[Compare useful solution and performer choices]
+  H --> I{Selected result}
+  I -->|Preliminary assessment complete| S
+  I -->|Answer, ownership, training or no change| J[Deliver and verify useful result]
+  I -->|Existing capability or configuration| E
+  I -->|Actual capability gap| K[Knowledge-to-Software and Build qualification]
+  K --> L[Firm deployment and useful activation]
+  E --> L
+  D --> M[Continuing scheduled, event and requested work]
+  J --> O{Continuing responsibility in actual scope?}
+  O -->|Yes| M
+  O -->|No| S
+  L --> M
+  M -->|New evidence or changed need| F
+```
+
+This route supports choosing where Monthly Review or another responsibility can help. It does not require every ordinary request to restart discovery. Preliminary research does not authorize outreach, create a client obligation or establish operating qualification.
+
+[Company source and context](https://github.com/EnVeroAI/envero-company/blob/d23be8761ec00d6efb0baebac2e392ea7a2f3d9c/handbook/5-discovery-and-workflow-studio/01-begin-with-the-firm-and-its-actual-needs.md#one-continuous-journey-from-an-unclear-need-to-useful-work) · [Original Mermaid](https://github.com/EnVeroAI/envero-company/blob/d23be8761ec00d6efb0baebac2e392ea7a2f3d9c/handbook/diagrams/13-from-a-client-need-to-continuing-work.mmd) · [Visual reading route](#company-visual-route) · [Approved section 1](#product-section-1)
+<!-- company-figure:13:end -->
 
 <a id="vision-whole-firm"></a>
 
@@ -1913,6 +2019,73 @@ For Monthly Review, the useful beginning is a connected record of properties, pe
 
 <!-- approved-section-2:end -->
 
+<!-- company-figure:83:start -->
+<a id="company-company-brain"></a>
+
+### Principal relationships in the Company Brain
+
+The Company Brain connects what the firm is trying to achieve with the people responsible, the evidence available, the methods used, and the decisions and results that follow. A case is a continuing item of work with its own obligations and history. These relationships let a later review recover the reasons and context behind earlier work, rather than start again from a pile of documents.
+
+```mermaid
+flowchart TD
+  goals["Objectives<br/>and constraints"]
+  entities["Clients, entities<br/>and properties"]
+  people["People, roles<br/>and mandates"]
+  evidence["Evidence and facts<br/>versions and uncertainty"]
+  methods["Approved methods<br/>and definitions"]
+  cases["Cases<br/>and obligations"]
+  decisions["Decisions<br/>and stated rationale"]
+  actions["Actual actions<br/>and observed results"]
+  lessons["Qualified lessons<br/>with permitted scope"]
+  entities -->|"have"| goals
+  entities -->|"scope"| cases
+  people -->|"own or contribute"| cases
+  people -->|"decide within mandate"| decisions
+  goals -->|"define success"| decisions
+  evidence -->|"supports or contradicts"| cases
+  methods -->|"guide work"| cases
+  cases -->|"prepare options"| decisions
+  decisions -->|"authorize within scope"| actions
+  actions -->|"evidence for review"| lessons
+  lessons -->|"approved applicable change"| methods
+```
+
+The boxes represent related kinds of records, not universal access to every record. The property references illustrate asset management; other responsibilities use their own subjects. For Monthly Review, prior findings, commitments, decisions and source versions remain connected to the next period.
+
+[Company source and context](https://github.com/EnVeroAI/envero-company/blob/d23be8761ec00d6efb0baebac2e392ea7a2f3d9c/platform/architecture/envero-complete-company-ai-system/04-orchestration-data-and-the-company-brain.md#illustration--principal-relationships-in-the-company-brain) · [Original Mermaid](https://github.com/EnVeroAI/envero-company/blob/d23be8761ec00d6efb0baebac2e392ea7a2f3d9c/handbook/diagrams/83-principal-relationships-in-the-company-brain.mmd) · [Visual reading route](#company-visual-route) · [Approved section 2](#product-section-2)
+<!-- company-figure:83:end -->
+
+<!-- company-figure:85:start -->
+<a id="company-learning"></a>
+
+### Decisions and results produce candidates for learning
+
+Keep the recommendation, the actual choice, what was done and what happened afterward separate and connected. Comparing the outcome with the starting position helps identify a possible lesson, including contrary evidence and uncertainty. That lesson can inform a proposed change to a reusable method.
+
+```mermaid
+flowchart TD
+  context["Objective and evidence<br/>as known then"]
+  recommendation["Options and AI<br/>recommendation"]
+  decision["Actual human or client choice<br/>reason and mandate"]
+  action["Actual action<br/>and deviations"]
+  result["Observed outcome<br/>costs and uncertainty"]
+  compare["Baseline or comparison<br/>contribution limits"]
+  candidate["Lesson candidate<br/>applicability and contrary cases"]
+  method["Approved qualified<br/>method change"]
+  context --> recommendation
+  recommendation --> decision
+  decision --> action
+  action --> result
+  result --> compare
+  compare --> candidate
+  candidate -->|"permission and review"| method
+```
+
+A favorable result does not automatically prove that EnVero caused it. Wider reuse initially requires Matthew’s approval and the underlying permissions; private client information remains protected. This is the intended learning path for monthly findings and other work, not automatic learning from every outcome.
+
+[Company source and context](https://github.com/EnVeroAI/envero-company/blob/d23be8761ec00d6efb0baebac2e392ea7a2f3d9c/platform/architecture/envero-complete-company-ai-system/05-decisions-results-and-learning.md#illustration--decisions-and-results-produce-candidates-for-learning) · [Original Mermaid](https://github.com/EnVeroAI/envero-company/blob/d23be8761ec00d6efb0baebac2e392ea7a2f3d9c/handbook/diagrams/85-decisions-and-results-produce-candidates-for-learning.mmd) · [Visual reading route](#company-visual-route) · [Approved section 2](#product-section-2)
+<!-- company-figure:85:end -->
+
 <a id="product-section-3"></a>
 
 ### 3. The AI workforce and shared platform
@@ -1957,6 +2130,72 @@ This allows reuse without imposing one universal professional method or mixing c
 Later scope remains visible: workable arrangements among several parties; sustained visual assistance; demonstration teaching; counterpart assistants; selected offline support; richer cross-case learning; capability-upgrade evaluation; capacity simulation; and useful equipment information. Their standing ranges from medium-term direction to exploratory or future work. None should be presented as automatically included in the first release.
 
 <!-- approved-section-3:end -->
+
+<!-- company-figure:12:start -->
+<a id="company-ai-workforce"></a>
+
+### Continuing service through a managed AI workforce
+
+The workforce is intended to carry scheduled work, respond to events and requests, act within its authority, and check what the recipient actually received. Support and improvement continue after setup. A material change returns to method development; an ordinary next task uses the established arrangement.
+
+```mermaid
+flowchart TB
+  A[Understand firm and agreed responsibility] --> B[Discover and explain the effective method]
+  B --> C[Reuse, configure or qualify capability]
+  C --> D[Deploy the actual firm arrangement]
+  D --> E[Scheduled, event-driven and requested work]
+  E --> F[Analyze, decide within authority and act]
+  F --> G[Verify recipient result and remaining duties]
+  G --> E
+  G --> H[Support, learning and proportionate improvement]
+  H -->|Supported correction| E
+  H -->|Material need or capability change| B
+  E --> I[Managed transition or exit when appropriate]
+  I --> J[Usable handback and surviving obligations]
+```
+
+For Monthly Review, this explains why the product includes follow-through and later periods as well as producing a report. The wider service remains a design; actual purchased scope, capability qualification and firm authorization determine what may run.
+
+[Company source and context](https://github.com/EnVeroAI/envero-company/blob/d23be8761ec00d6efb0baebac2e392ea7a2f3d9c/handbook/4-firm-enablement/01-continuing-service-through-a-managed-ai-workforce.md#fe-complete-service) · [Original Mermaid](https://github.com/EnVeroAI/envero-company/blob/d23be8761ec00d6efb0baebac2e392ea7a2f3d9c/handbook/diagrams/12-continuing-service-through-a-managed-ai-workforce.mmd) · [Visual reading route](#company-visual-route) · [Approved section 3](#product-section-3)
+<!-- company-figure:12:end -->
+
+<!-- company-figure:81:start -->
+<a id="company-coordinated-work"></a>
+
+### How one case coordinates many kinds of work
+
+The continuing case coordinates evidence, calculations, focused specialists and people. Its saved history carries the work across individual AI calls, human handoffs and external waits. Results return to that history so the next step can use what actually happened.
+
+```mermaid
+flowchart TD
+  intake["Permitted intake<br/>and events"]
+  casework["Case coordination<br/>objective and next step"]
+  state["Durable case<br/>and obligation history"]
+  evidence["Scoped evidence<br/>and approved methods"]
+  tools["Qualified tools<br/>and calculations"]
+  experts["Focused specialists<br/>when useful"]
+  humans["Authorized people<br/>decisions and expertise"]
+  actions["Execution boundary<br/>current authority checks"]
+  results["Actual effects<br/>and outcome evidence"]
+  intake -->|"create or match"| casework
+  casework -->|"save progress"| state
+  state -->|"resume"| casework
+  evidence -->|"permitted context"| casework
+  casework -->|"request checked work"| tools
+  tools -->|"results and limits"| casework
+  casework -->|"bounded assignment"| experts
+  experts -->|"findings and dissent"| casework
+  casework -->|"decision needed"| humans
+  humans -->|"actual scoped authority"| actions
+  casework -->|"proposed action"| actions
+  actions -->|"authorized attempt"| results
+  results -->|"record and follow through"| state
+```
+
+The execution boundary checks current authority before an action. An AI recommendation is not itself permission. This map explains coordination, while the current Monthly Review method still requires Asset Manager review and authorized human sending.
+
+[Company source and context](https://github.com/EnVeroAI/envero-company/blob/d23be8761ec00d6efb0baebac2e392ea7a2f3d9c/platform/architecture/envero-complete-company-ai-system/04-orchestration-data-and-the-company-brain.md#illustration--how-one-case-coordinates-many-kinds-of-work) · [Original Mermaid](https://github.com/EnVeroAI/envero-company/blob/d23be8761ec00d6efb0baebac2e392ea7a2f3d9c/handbook/diagrams/81-how-one-case-coordinates-many-kinds-of-work.mmd) · [Visual reading route](#company-visual-route) · [Approved section 3](#product-section-3)
+<!-- company-figure:81:end -->
 
 <a id="vision-operating-environment"></a>
 
@@ -2072,6 +2311,98 @@ People should be able to distinguish urgent decisions, routine updates and work 
 Outside participants need not adopt the whole platform. A property manager can provide evidence through an appropriate existing channel, while the underlying obligation remains tracked. [Workspace and human–AI operations](https://github.com/EnVeroAI/envero-company/blob/ff2ebe831df0a6c2fdbdde3b9c263e1da35d702a/platform/workspace-and-assistant/envero-staff-workspace-and-human-ai-operations.md).
 
 <!-- approved-section-4:end -->
+
+<!-- company-figure:26:start -->
+<a id="company-workspace"></a>
+
+### The workspace from request to follow through
+
+A request, event or expected responsibility is matched to the relevant work and evidence. The system can provide a supported direct answer, carry covered work, develop an uncovered portion or use Studio when a reusable method needs attention. It checks the result and keeps unresolved duties visible.
+
+```mermaid
+flowchart TB
+    I["Request, event or expected responsibility"]
+    M["Establish scope and known record requirements<br/>Match permitted existing work"]
+    C["Required or useful record handling<br/>Reuse; create within authority;<br/>or prepare the actual required decision"]
+    E["Understand evidence and intended result<br/>Assess relevant method coverage"]
+    D["Give a supported direct answer<br/>Within current rights and required checks"]
+    P["Develop the uncovered portion<br/>Use qualified operations and competent judgment"]
+    A["Perform supported work<br/>With current authority and required checks"]
+    V["Verify execution and the underlying result"]
+    R["Report supported outcome<br/>Preserve required evidence and unresolved duties"]
+    N["Next authorized work"]
+    S["Studio when useful<br/>Clarify, adapt or develop a reusable method"]
+    H["Owned restricted intake or affected-step wait"]
+
+    I --> M
+    M -->|"Existing recording is adequate"| E
+    M -->|"Record handling is required or useful"| C
+    C -->|"Required recording or decision resolved"| E
+    M -->|"Unresolved identity or rights"| H
+    E -->|"New requirements change the record needed"| M
+    E -->|"Direct answer is adequately supported"| D
+    E -->|"Covered work"| A
+    E -->|"Relevant portion remains uncovered"| P
+    E -->|"Affected step lacks a prerequisite"| H
+    P -->|"Suitable established handling found"| E
+    P -->|"Required scoped decisions and checks satisfied"| A
+    E -->|"Actual reusable-method need"| S
+    P -->|"Useful amendment or capability development"| S
+    S -->|"Qualified method and current authority"| A
+    D --> V
+    A -->|"Actual effects; uncertain effects reconciled"| V
+    V --> R
+    V -->|"Material shared defect or useful improvement"| S
+    R -->|"Continuing responsibility"| N
+    N -->|"Actual return trigger"| M
+    H -->|"Dependency resolved; current basis rechecked"| M
+```
+
+The route is flexible: a simple supported answer need not become a design project. Missing identity, rights or prerequisites stop the affected step until resolved. This is the intended working experience around Monthly Review and other responsibilities, not evidence of an implemented interface.
+
+[Company source and context](https://github.com/EnVeroAI/envero-company/blob/d23be8761ec00d6efb0baebac2e392ea7a2f3d9c/handbook/8-operating-platform-and-workspace/05-qualification-connected-journeys-and-detailed-sources-frame.md#workspace-journey-checks) · [Original Mermaid](https://github.com/EnVeroAI/envero-company/blob/d23be8761ec00d6efb0baebac2e392ea7a2f3d9c/handbook/diagrams/26-the-workspace-from-request-to-follow-through.mmd) · [Visual reading route](#company-visual-route) · [Approved section 4](#product-section-4)
+<!-- company-figure:26:end -->
+
+<!-- company-figure:27:start -->
+<a id="company-studio"></a>
+
+### Adapting a method through the workspace
+
+Studio helps identify what actually needs to change. A supported setting, a professional rule, a missing capability, a missing permission and a change to purchased responsibility need different treatment. Once the exact change is qualified and authorized, the firm can use it and check its results.
+
+```mermaid
+flowchart TB
+    N["Known method or unclear need"]
+    U["Understand responsibility and explain current/proposed work"]
+    C{"What actually differs?"}
+    P["Supported parameter or routine request"]
+    M["Professional method variation"]
+    B["New capability or interface"]
+    G["Missing evidence, access or authority"]
+    X["Commercial expansion"]
+    Q["Exact qualified and authorized scope"]
+    O["Operate, verify, follow through"]
+    N -->|"existing sources plus focused guidance"| U
+    U -->|"effective method and consequences"| C
+    C -->|"within qualified bounds"| P
+    C -->|"meaning or professional rule changes"| M
+    C -->|"required behavior unsupported"| B
+    C -->|"dependency unresolved"| G
+    C -->|"purchased responsibility changes"| X
+    P -->|"actual setting/action permission"| Q
+    M -->|"method owner and applicable qualification"| Q
+    B -->|"build owner and independent expected behavior"| Q
+    G -->|"owner resolves; independent work continues"| U
+    X -->|"authorized sponsor decision"| U
+    Q -->|"activate exact version; diagram edit alone cannot"| O
+    O -->|"material correction or useful improvement"| U
+    O -->|"next ordinary work uses existing method"| O
+```
+
+This is how a reusable foundation can fit a firm’s needs without treating every preference as new software. Editing a diagram alone does not activate a changed method or grant permission to use it.
+
+[Company source and context](https://github.com/EnVeroAI/envero-company/blob/d23be8761ec00d6efb0baebac2e392ea7a2f3d9c/handbook/8-operating-platform-and-workspace/05-qualification-connected-journeys-and-detailed-sources-frame.md#workspace-journey-checks) · [Original Mermaid](https://github.com/EnVeroAI/envero-company/blob/d23be8761ec00d6efb0baebac2e392ea7a2f3d9c/handbook/diagrams/27-adapting-a-method-through-the-workspace.mmd) · [Visual reading route](#company-visual-route) · [Approved section 4](#product-section-4)
+<!-- company-figure:27:end -->
 
 <a id="product-section-5"></a>
 
@@ -2238,6 +2569,117 @@ The depth depends on the assignment. Useful work can begin before discovery or i
 Transfer of open duties, permissions, support, recovery and a usable exit are part of the service. Restoring a connection is not sufficient if its failure caused a missed report or abandoned obligation. [Deployment design](https://github.com/EnVeroAI/envero-company/blob/ff2ebe831df0a6c2fdbdde3b9c263e1da35d702a/platform/deployment/envero-self-implementing-deployment-vision.md).
 
 <!-- approved-section-7:end -->
+
+<!-- company-figure:19:start -->
+<a id="company-knowledge-to-results"></a>
+
+### From professional knowledge to verified results
+
+The upper part turns existing methods, evidence and expert judgment into a specification and supported capability. The delivery part uses that capability to investigate, perform work, follow up and verify results. People contribute knowledge, clarification and decisions where needed; experience can lead either to an operational correction or a proposed method change.
+
+```mermaid
+flowchart TB
+
+    PURPOSE["Client objectives, service commitments<br/>and retained human authority"]
+
+    subgraph DEVELOPMENT["Turn knowledge into dependable capability"]
+
+        KNOWLEDGE["Existing methods, source evidence<br/>and captured expert judgment"]
+
+        SPEC["Reuse what is sound<br/>Resolve gaps and specify the work"]
+
+        QUALIFY["Configure or build what is needed<br/>Review, test and qualify"]
+
+        CAPABILITY["Deploy supported capabilities<br/>with permissions and operating support"]
+
+        KNOWLEDGE --> SPEC
+
+        SPEC --> QUALIFY
+
+        QUALIFY --> CAPABILITY
+
+    end
+
+    subgraph DELIVERY["Carry ongoing responsibilities through to results"]
+
+        INTAKE["Scheduled responsibilities, requests<br/>new information and changing conditions"]
+
+        UNDERSTAND["Understand the situation<br/>Check evidence, scope and authority"]
+
+        WORK["Investigate and perform permitted work<br/>AI reasoning + checked calculations + workflows"]
+
+        FOLLOW["Track commitments and dependencies<br/>Follow up, recover and continue"]
+
+        VERIFY["Verify actions and assess outcomes<br/>Report evidence, limits and remaining work"]
+
+        INTAKE --> UNDERSTAND
+
+        UNDERSTAND --> WORK
+
+        WORK --> FOLLOW
+
+        FOLLOW --> VERIFY
+
+        VERIFY -->|"Unresolved responsibility or next obligation"| FOLLOW
+
+    end
+
+    PEOPLE["People<br/>Expertise, judgment, decisions and relationships"]
+
+    IMPROVE["Identify improvements from experience<br/>Distinguish missing evidence, authority,<br/>method or capability"]
+
+    PURPOSE --> SPEC
+
+    PURPOSE --> UNDERSTAND
+
+    CAPABILITY --> WORK
+
+    PEOPLE --> KNOWLEDGE
+
+    UNDERSTAND <-->|"Clarification when needed"| PEOPLE
+
+    WORK <-->|"Decisions and collaboration when required"| PEOPLE
+
+    VERIFY --> IMPROVE
+
+    IMPROVE -->|"Operational correction within existing authority"| UNDERSTAND
+
+    IMPROVE -->|"Proposed method or capability change"| SPEC
+```
+
+This connects knowledge capture and Knowledge-to-Software to the Monthly Review build. Qualification means checking the selected capability for its actual use; a written method or persuasive demonstration alone does not establish that it works in operation.
+
+[Company source and context](https://github.com/EnVeroAI/envero-company/blob/d23be8761ec00d6efb0baebac2e392ea7a2f3d9c/operating-methods/knowledge-to-software-and-studio/envero-knowledge-to-software-and-build-readiness.md#from-professional-knowledge-to-verified-results) · [Original Mermaid](https://github.com/EnVeroAI/envero-company/blob/d23be8761ec00d6efb0baebac2e392ea7a2f3d9c/handbook/diagrams/19-from-professional-knowledge-to-verified-results.mmd) · [Visual reading route](#company-visual-route) · [Approved section 7](#product-section-7)
+<!-- company-figure:19:end -->
+
+<!-- company-figure:22:start -->
+<a id="company-deployment"></a>
+
+### Self Implementing Deployment the complete journey
+
+Self-Implementing Deployment describes the intended journey from an agreed mandate through understanding the firm, planning useful increments, connecting sources, configuring the arrangement and qualifying complete work. Activation is followed by ongoing operation, adaptation and, where needed, a usable handback.
+
+```mermaid
+flowchart TD
+    MANDATE["1 Mandate, actual commitment<br/>and permitted scope"]
+    DISCOVERY["2–4 Discover sources, understand meaning<br/>and validate the operating picture"]
+    PLAN["5 Plan useful increments<br/>with dependencies and honest gaps"]
+    CONNECT["6–7 Establish qualified connections<br/>and configure the actual firm"]
+    QUALIFY["8 Qualify complete work<br/>including recovery and handover"]
+    LIVE["9 Activate the eligible scope<br/>and verify first useful delivery"]
+    OPERATE["10 Operate, maintain and adapt<br/>with continuing accountability"]
+    EXIT["Usable handback, access change<br/>and surviving obligations"]
+    MANDATE --> DISCOVERY --> PLAN --> CONNECT --> QUALIFY --> LIVE --> OPERATE
+    OPERATE -->|"Material firm or method change"| DISCOVERY
+    OPERATE -->|"End or transfer agreed scope"| EXIT
+    PLAN -->|"Supported work can proceed independently"| LIVE
+    QUALIFY -->|"Affected defect or unsupported branch"| PLAN
+```
+
+For Monthly Review, a connection or configured screen is only part of delivery. The selected scope must produce useful checked work, with recovery and continuing responsibility. The diagram allows genuinely independent supported work to proceed while other portions wait; it does not waive their prerequisites.
+
+[Company source and context](https://github.com/EnVeroAI/envero-company/blob/d23be8761ec00d6efb0baebac2e392ea7a2f3d9c/handbook/7-deployment-and-managed-operations/02-self-implementing-deployment--complete-journey.md#deploy-do-01) · [Original Mermaid](https://github.com/EnVeroAI/envero-company/blob/d23be8761ec00d6efb0baebac2e392ea7a2f3d9c/handbook/diagrams/22-self-implementing-deployment-the-complete-journey.mmd) · [Visual reading route](#company-visual-route) · [Approved section 7](#product-section-7)
+<!-- company-figure:22:end -->
 
 <a id="product-section-8"></a>
 
@@ -2584,6 +3026,37 @@ Moving 30 entries from the three-hour class to the thirty-hour class would add a
 These collections supply professional methods and continuing-service responsibilities. Their counts overlap with the platform and capability maps and must not be added together as a software feature count. Original service cards remain optional reference material rather than the governing structure.
 
 <!-- approved-section-9:end -->
+
+<!-- company-figure:87:start -->
+<a id="company-autonomy"></a>
+
+### Capability grows through separate, reviewable transitions
+
+The intended progression runs from assisted production to qualified internal work, bounded delegated actions, autonomous service segments and connected work across company functions. Different responsibilities can reach different stages at different times.
+
+```mermaid
+flowchart TD
+  assist["Assisted<br/>production"]
+  internal["Qualified internal<br/>operation"]
+  delegated["Bounded delegated<br/>execution"]
+  segment["Autonomous<br/>service segments"]
+  company["Cross-functional operation<br/>and selected judgment"]
+  gate["Per-scope evidence and authority<br/>monitoring, revocation, recovery"]
+  assist -->|"qualify scope"| internal
+  internal -->|"grant bounded authority"| delegated
+  delegated -->|"prove complete workflow"| segment
+  segment -->|"qualify interactions"| company
+  gate -.->|"applies"| internal
+  gate -.->|"applies"| delegated
+  gate -.->|"applies"| segment
+  gate -.->|"applies"| company
+  delegated -->|"revoke affected powers"| internal
+```
+
+Each transition needs evidence and actual authority, with monitoring, recovery and a way to withdraw affected permissions. This preserves the wider ambition without making later autonomy part of the first Monthly Review release or changing its current human release controls.
+
+[Company source and context](https://github.com/EnVeroAI/envero-company/blob/d23be8761ec00d6efb0baebac2e392ea7a2f3d9c/platform/architecture/envero-complete-company-ai-system/07-autonomy-future-capabilities-and-horizons.md#illustration--capability-grows-through-separate-reviewable-transitions) · [Original Mermaid](https://github.com/EnVeroAI/envero-company/blob/d23be8761ec00d6efb0baebac2e392ea7a2f3d9c/handbook/diagrams/87-capability-grows-through-separate-reviewable-transitions.mmd) · [Visual reading route](#company-visual-route) · [Approved section 9](#product-section-9)
+<!-- company-figure:87:end -->
 
 <a id="vision-expansion"></a>
 
