@@ -1,4 +1,4 @@
-[Return to Monthly Review](../../../../README.md)
+[Home](../../../../README.md) · [Reference index](../../../README.md)
 
 > Reading copy of the company source. Its scope and status remain unchanged.
 
@@ -19,21 +19,21 @@ The proposed approach is a common method with explicit programme variants. Begin
 
 ## Reading route
 
-Read the [programme calculations and continuity](AFFORDABLE-HOUSING-GRANULAR-WORKFLOWS.md#programme-calculations-and-continuity) for the single rule selector, complete tax-credit/HOME and assistance examples, and named source limits.
+Read the [programme calculations and continuity](#programme-calculations-and-continuity) for the single rule selector, complete tax-credit/HOME and assistance examples, and named source limits.
 
-- [Programme and role map](AFFORDABLE-HOUSING-GRANULAR-WORKFLOWS.md#programme-and-role-map): where shared work is useful and where the rules diverge.
-- [Assignment, sources and continuity](AFFORDABLE-HOUSING-GRANULAR-WORKFLOWS.md#assignment): MP-26-01 / AHG-01–04.
-- [Households, units, rents and resident treatment](AFFORDABLE-HOUSING-GRANULAR-WORKFLOWS.md#residents): MP-26-02 / AHG-05–11.
-- [Reports, inspections and corrective assurance](AFFORDABLE-HOUSING-GRANULAR-WORKFLOWS.md#assurance): MP-26-03 / AHG-12–16.
-- [Assistance, reserves and transitions](AFFORDABLE-HOUSING-GRANULAR-WORKFLOWS.md#continuity): MP-26-04 / AHG-17–21.
-- [Entry, funding, projects and exit](AFFORDABLE-HOUSING-GRANULAR-WORKFLOWS.md#entry): MP-26-05 / AHG-22–27.
-- [Connected examples and checks](AFFORDABLE-HOUSING-GRANULAR-WORKFLOWS.md#connected-examples-and-builder-requirements): concrete records, arithmetic, expected behavior and implementation requirements.
-- [Source relationships and retained topics](AFFORDABLE-HOUSING-GRANULAR-WORKFLOWS.md#source-relationships-and-retained-topics): the existing identities, source scope and preserved depth.
-- [Decisions and remaining evidence](AFFORDABLE-HOUSING-GRANULAR-WORKFLOWS.md#decisions): the consequential choices and actual-case dependencies.
+- [Programme and role map](#programme-and-role-map): where shared work is useful and where the rules diverge.
+- [Assignment, sources and continuity](#assignment): MP-26-01 / AHG-01–04.
+- [Households, units, rents and resident treatment](#residents): MP-26-02 / AHG-05–11.
+- [Reports, inspections and corrective assurance](#assurance): MP-26-03 / AHG-12–16.
+- [Assistance, reserves and transitions](#continuity): MP-26-04 / AHG-17–21.
+- [Entry, funding, projects and exit](#entry): MP-26-05 / AHG-22–27.
+- [Connected examples and checks](#connected-examples-and-builder-requirements): concrete records, arithmetic, expected behavior and implementation requirements.
+- [Source relationships and retained topics](#source-relationships-and-retained-topics): the existing identities, source scope and preserved depth.
+- [Decisions and remaining evidence](#decisions): the consequential choices and actual-case dependencies.
 
 ## Programme and role map
 
-Use the map below during discovery. It identifies the method branch; it is not a programme certification. The [authority notes](AFFORDABLE-HOUSING-GRANULAR-WORKFLOWS.md#authorities) link the sources and their inspection limits.
+Use the map below during discovery. It identifies the method branch; it is not a programme certification. The [authority notes](#authorities) link the sources and their inspection limits.
 
 | Programme or layer | Establish before use | Consequential method differences developed here |
 |---|---|---|
@@ -42,7 +42,7 @@ Use the map below during discovery. It identifies the method branch; it is not a
 | HUD Multifamily project-based assistance | Exact assistance contract and programme, Use Agreement, contract administrator, effective certifications and current implementation direction | Contract rent, tenant payment, utility treatment, assistance claim and cash are different results. Renewal/opt-out and permitted evidence access are contract/programme-specific. |
 | Public housing agency project-based vouchers | Actual public housing agency, administrative plan, contract, applicable Part 983/Part 982 rules and adopted transition policies | Agency rent-to-owner and reasonable-rent determinations, family share and assistance payment remain separate. Do not use the Multifamily contract/transition procedure by analogy. Tenant-based vouchers need their own unit/household branch. |
 | Seattle Multifamily Tax Exemption | Actual programme vintage, recorded agreement, exemption/extension status, unit designation and official applicable limits | A tax benefit is not a resident subsidy. Programme vintages and recorded terms matter. This is a bounded local example; complete current Seattle documents still need direct inspection before operational reliance. |
-| Rural Development, other state/local, supportive, senior or other specialized housing | Actual funding/assistance programme, regulatory and service agreements, current authoritative handbook, occupancy restrictions, service obligations and agency | Common evidence/continuity methods and the [representative Rural Development calculations](AFFORDABLE-HOUSING-GRANULAR-WORKFLOWS.md#5-representative-rural-development-section-515--521-branch--ahg-06091718) apply. They remain bounded reference methods; complete current handbook/form, partial-period and named special branches, and other specialized programmes are not developed as complete programme-specific procedures. Obtain the relevant specialist return before dependent use. No assumption that 'senior' or 'supportive' authorizes an occupancy exclusion. |
+| Rural Development, other state/local, supportive, senior or other specialized housing | Actual funding/assistance programme, regulatory and service agreements, current authoritative handbook, occupancy restrictions, service obligations and agency | Common evidence/continuity methods and the [representative Rural Development calculations](#5-representative-rural-development-section-515--521-branch--ahg-06091718) apply. They remain bounded reference methods; complete current handbook/form, partial-period and named special branches, and other specialized programmes are not developed as complete programme-specific procedures. Obtain the relevant specialist return before dependent use. No assumption that 'senior' or 'supportive' authorizes an occupancy exclusion. |
 
 Layered programmes can use different households, units, buildings, periods and definitions. A valid test under one layer does not establish another. For a Low-Income Housing Tax Credit plus HOME plus assistance property, keep three determinations linked to the same relevant unit and effective event. Reuse a determination only where the receiving programme permits it and the disclosing source permits the use. HUD Enterprise Income Verification data must not be copied into tax-credit certification or monitoring files merely because the property is layered. The [HUD handbook](https://www.hud.gov/sites/documents/43503c9hsgh.pdf) expressly limits that reuse.
 
@@ -147,11 +147,11 @@ Establish the programme-specific household definition, effective event/date and 
 
 Build a source-linked calculation that separates each income/asset item, period, frequency, inclusion/exclusion basis and unresolved fact. Reconcile incompatible wage dates, variable hours, self-employment periods, benefit changes, balances and claimed zero income with the permitted verification hierarchy. Missing evidence remains unknown. Distinguish a real change from a contradictory or erroneous record. Seek the smallest additional fact that resolves the decision, with the actual resident communication handled by the administrator.
 
-Independently reconstruct the material result from the qualified method and raw evidence; verify the household/limit population and rounding. Keep the calculation and eligibility conclusion separate: a correct sum can still use the wrong household or limit. The authorized reviewer makes or certifies the determination and records effective period and remaining conditions. If one layer passes and another is unresolved, show both. Recommend permitted reuse of an existing determination when that programme and source allow it; otherwise obtain the specific required evidence. Changed household facts, disallowed source reuse or a new authoritative interpretation reverse the reuse recommendation. See [the layered case](AFFORDABLE-HOUSING-GRANULAR-WORKFLOWS.md#case-a).
+Independently reconstruct the material result from the qualified method and raw evidence; verify the household/limit population and rounding. Keep the calculation and eligibility conclusion separate: a correct sum can still use the wrong household or limit. The authorized reviewer makes or certifies the determination and records effective period and remaining conditions. If one layer passes and another is unresolved, show both. Recommend permitted reuse of an existing determination when that programme and source allow it; otherwise obtain the specific required evidence. Changed household facts, disallowed source reuse or a new authoritative interpretation reverse the reuse recommendation. See [the layered case](#case-a).
 
 <a id="ahg-07"></a>
 
-Use the [programme calculations and continuity](AFFORDABLE-HOUSING-GRANULAR-WORKFLOWS.md#programme-calculations-and-continuity) for the selected rule, detailed examples and remaining limits; preserve this method’s existing authority and follow-through.
+Use the [programme calculations and continuity](#programme-calculations-and-continuity) for the selected rule, detailed examples and remaining limits; preserve this method’s existing authority and follow-through.
 
 ### AHG-07 — Recertification and household changes
 
@@ -163,7 +163,7 @@ Verify the new result against the source rule and confirm that the rent roll, le
 
 <a id="ahg-08"></a>
 
-Use the [programme calculations and continuity](AFFORDABLE-HOUSING-GRANULAR-WORKFLOWS.md#programme-calculations-and-continuity) for the selected rule, detailed examples and remaining limits; preserve this method’s existing authority and follow-through.
+Use the [programme calculations and continuity](#programme-calculations-and-continuity) for the selected rule, detailed examples and remaining limits; preserve this method’s existing authority and follow-through.
 
 ### AHG-08 — Rent, allowances, fees and resident charges
 
@@ -177,7 +177,7 @@ If an allowance changes after the rent decision, establish when it applies, iden
 
 <a id="ahg-09"></a>
 
-Use the [programme calculations and continuity](AFFORDABLE-HOUSING-GRANULAR-WORKFLOWS.md#programme-calculations-and-continuity) for the selected rule, detailed examples and remaining limits; preserve this method’s existing authority and follow-through.
+Use the [programme calculations and continuity](#programme-calculations-and-continuity) for the selected rule, detailed examples and remaining limits; preserve this method’s existing authority and follow-through.
 
 ### AHG-09 — Unit mix, occupancy and transfers
 
@@ -189,7 +189,7 @@ The administrator/property manager executes only the reviewed sequence. Verify t
 
 <a id="ahg-10"></a>
 
-Use the [programme calculations and continuity](AFFORDABLE-HOUSING-GRANULAR-WORKFLOWS.md#programme-calculations-and-continuity) for the selected rule, detailed examples and remaining limits; preserve this method’s existing authority and follow-through.
+Use the [programme calculations and continuity](#programme-calculations-and-continuity) for the selected rule, detailed examples and remaining limits; preserve this method’s existing authority and follow-through.
 
 ### Programme calculations and continuity
 
@@ -777,7 +777,7 @@ Recommend a targeted prevention change tied to the cause—for example, an effec
 
 <a id="assurance"></a>
 
-Use the [programme calculations and continuity](AFFORDABLE-HOUSING-GRANULAR-WORKFLOWS.md#programme-calculations-and-continuity) for the selected rule, detailed examples and remaining limits; preserve this method’s existing authority and follow-through.
+Use the [programme calculations and continuity](#programme-calculations-and-continuity) for the selected rule, detailed examples and remaining limits; preserve this method’s existing authority and follow-through.
 
 ## 3. Complete reports, inspections and corrective assurance
 
@@ -794,7 +794,7 @@ After authorized release, retain the submitted content, receipt/reference and re
 
 <a id="ahg-13"></a>
 
-Use the [programme calculations and continuity](AFFORDABLE-HOUSING-GRANULAR-WORKFLOWS.md#programme-calculations-and-continuity) for the selected rule, detailed examples and remaining limits; preserve this method’s existing authority and follow-through.
+Use the [programme calculations and continuity](#programme-calculations-and-continuity) for the selected rule, detailed examples and remaining limits; preserve this method’s existing authority and follow-through.
 
 ### AHG-13 — Inspections and physical conditions
 
@@ -815,7 +815,7 @@ The administrator sends permitted evidence and follows the agency's response. Sh
 
 <a id="ahg-15"></a>
 
-Use the [programme calculations and continuity](AFFORDABLE-HOUSING-GRANULAR-WORKFLOWS.md#programme-calculations-and-continuity) for the selected rule, detailed examples and remaining limits; preserve this method’s existing authority and follow-through.
+Use the [programme calculations and continuity](#programme-calculations-and-continuity) for the selected rule, detailed examples and remaining limits; preserve this method’s existing authority and follow-through.
 
 ### AHG-15 — Quality, repeat errors and prevention
 
@@ -852,7 +852,7 @@ If certification changes after preparation, assess which periods and claim versi
 
 <a id="ahg-18"></a>
 
-Use the [programme calculations and continuity](AFFORDABLE-HOUSING-GRANULAR-WORKFLOWS.md#programme-calculations-and-continuity) for the selected rule, detailed examples and remaining limits; preserve this method’s existing authority and follow-through.
+Use the [programme calculations and continuity](#programme-calculations-and-continuity) for the selected rule, detailed examples and remaining limits; preserve this method’s existing authority and follow-through.
 
 ### AHG-18 — Assistance receipts, denials and missing cash
 
@@ -864,7 +864,7 @@ Accounting corrects approved postings; the administrator resolves claim errors a
 
 <a id="ahg-19"></a>
 
-Use the [programme calculations and continuity](AFFORDABLE-HOUSING-GRANULAR-WORKFLOWS.md#programme-calculations-and-continuity) for the selected rule, detailed examples and remaining limits; preserve this method’s existing authority and follow-through.
+Use the [programme calculations and continuity](#programme-calculations-and-continuity) for the selected rule, detailed examples and remaining limits; preserve this method’s existing authority and follow-through.
 
 ### AHG-19 — Renew assistance and preserve continuity
 
@@ -876,7 +876,7 @@ The authorized owner/administrator executes or submits the chosen route. Verify 
 
 <a id="ahg-20"></a>
 
-Use the [programme calculations and continuity](AFFORDABLE-HOUSING-GRANULAR-WORKFLOWS.md#programme-calculations-and-continuity) for the selected rule, detailed examples and remaining limits; preserve this method’s existing authority and follow-through.
+Use the [programme calculations and continuity](#programme-calculations-and-continuity) for the selected rule, detailed examples and remaining limits; preserve this method’s existing authority and follow-through.
 
 ### AHG-20 — Benefit changes and surviving restrictions
 
@@ -888,7 +888,7 @@ Compare supported continuation and transition options over compatible periods, i
 
 <a id="ahg-21"></a>
 
-Use the [programme calculations and continuity](AFFORDABLE-HOUSING-GRANULAR-WORKFLOWS.md#programme-calculations-and-continuity) for the selected rule, detailed examples and remaining limits; preserve this method’s existing authority and follow-through.
+Use the [programme calculations and continuity](#programme-calculations-and-continuity) for the selected rule, detailed examples and remaining limits; preserve this method’s existing authority and follow-through.
 
 ### AHG-21 — Restricted reserves and financial handover
 
@@ -902,7 +902,7 @@ Use the existing cash/reserve record with programme restrictions and handover re
 
 <a id="entry"></a>
 
-Use the [programme calculations and continuity](AFFORDABLE-HOUSING-GRANULAR-WORKFLOWS.md#programme-calculations-and-continuity) for the selected rule, detailed examples and remaining limits; preserve this method’s existing authority and follow-through.
+Use the [programme calculations and continuity](#programme-calculations-and-continuity) for the selected rule, detailed examples and remaining limits; preserve this method’s existing authority and follow-through.
 
 ## 5. Evaluate entry and carry approved projects through exit
 
@@ -915,7 +915,7 @@ Start with owner objectives, actual eligibility, permitted unit selection and ge
 
 Build the comparison from the actual programme mechanism: exempt and nonexempt tax components; affected unit population; market versus permitted **effective** rents; vacancy, collections, concessions and utilities; assistance or other benefits; administration and professional costs; capital/financing timing; restricted reserves; transition and exit constraints. Show benefit and restriction durations separately. Do not assume a fixed restricted percentage, full-property tax exemption or a free choice of the cheapest units. Avoid counting the same rent/collection change or subsidy twice, and separate cash timing from operating income and asset value.
 
-Use the current owned investment/calculation methods for discounting, debt and tax effects at their actual standing. Show incremental cash by period and the specific assumptions that change the choice. Test plausible alternatives supported by evidence: different permitted unit mix, weaker benefit, higher administration, delayed funding, longer restrictions or lower rent growth. Do not fabricate probabilities. The [illustrative entry case](AFFORDABLE-HOUSING-GRANULAR-WORKFLOWS.md#case-c) demonstrates a break-even conclusion without claiming a programme tariff or investment recommendation.
+Use the current owned investment/calculation methods for discounting, debt and tax effects at their actual standing. Show incremental cash by period and the specific assumptions that change the choice. Test plausible alternatives supported by evidence: different permitted unit mix, weaker benefit, higher administration, delayed funding, longer restrictions or lower rent growth. Do not fabricate probabilities. The [illustrative entry case](#case-c) demonstrates a break-even conclusion without claiming a programme tariff or investment recommendation.
 
 Recommend pursuing only when supported owner benefits and strategic objectives justify the full restrictions, participation burden and uncertainty. The simpler option is a limited eligibility/terms screen followed by no further study where a material prerequisite fails or plausible economics cannot work. A confirmed programme term, owner purpose or feasible alternative can reverse that recommendation. The owner decides whether to proceed; an attractive model does not authorize enrollment or prove funding availability.
 
@@ -972,7 +972,7 @@ The main practical recommendation is **one programme-specific baseline, existing
 
 Useful proactive opportunities include testing renewal/expiry choices while alternatives remain feasible; detecting a changed table before it reaches resident charges; reconciling subsidy interruptions before a cash shortfall becomes an owner surprise; and reusing a permitted determination to spare duplicate resident requests. Each opportunity has a condition: actual mandate, reliable source dates, permitted evidence, competent review and sufficient expected value. The first useful validation is a bounded representative case and contrary case with the actual administrator, not an assertion of saved hours or successful compliance.
 
-Matthew's next review should address the proposed division of supervision/administration, the programme-variant structure and the concrete methods together. Actual programme selection, named qualifications, legal interpretations, pricing and operating evidence remain assignment-specific. [The decision packet](AFFORDABLE-HOUSING-GRANULAR-WORKFLOWS.md#decisions) separates those questions from already accepted direction and unfinished implementation.
+Matthew's next review should address the proposed division of supervision/administration, the programme-variant structure and the concrete methods together. Actual programme selection, named qualifications, legal interpretations, pricing and operating evidence remain assignment-specific. [The decision packet](#decisions) separates those questions from already accepted direction and unfinished implementation.
 
 ## Connected examples and builder requirements
 
@@ -1137,7 +1137,7 @@ AH-10 and AH-11 above identify cross-workflow requirements, not the separate AHG
 <a id="authorities"></a>
 ## Programme sources and inspection limits
 
-The initial guide’s research inspected the following primary sources on **1 December 2026**. The added calculations retain their own [source editions and inspection](AFFORDABLE-HOUSING-GRANULAR-WORKFLOWS.md#source-editions-and-inspection) and [assistance inspection limits](AFFORDABLE-HOUSING-GRANULAR-WORKFLOWS.md#7-checking-remaining-returns-and-inspection-limits); read those later scoped findings alongside this original table. The eCFR pages displayed currency dates of 25–27 November 2026. Programme sources support the variant distinctions; the procedural design is our recommendation. Actual agreements, local policies and adoption/effective dates still control application. There is no claim to have reviewed every future programme or jurisdiction.
+The initial guide’s research inspected the following primary sources on **1 December 2026**. The added calculations retain their own [source editions and inspection](#source-editions-and-inspection) and [assistance inspection limits](#7-checking-remaining-returns-and-inspection-limits); read those later scoped findings alongside this original table. The eCFR pages displayed currency dates of 25–27 November 2026. Programme sources support the variant distinctions; the procedural design is our recommendation. Actual agreements, local policies and adoption/effective dates still control application. There is no claim to have reviewed every future programme or jurisdiction.
 
 | Source | Supported point used in this design | Scope/inspection limit |
 |---|---|---|
@@ -1157,7 +1157,7 @@ The initial guide’s research inspected the following primary sources on **1 De
 | [Seattle MILU manual](https://www.seattle.gov/documents/Departments/Housing/PropertyManagers/MFTECompliance/Compliance_Manual_MILU_Agreements.pdf) and [14 July 2026 P6 correction memo](https://www.seattle.gov/documents/Departments/Housing/PropertyManagers/MFTECompliance/MFTE_P6_HouseholdExceptions_MEMO.pdf) | Indexed official text identifies agreement/vintage differences and corrected P6 schedules | **Direct requests returned HTTP 403. Complete documents were not directly inspected.** Used only to identify a bounded source-change/example branch; actual Seattle operational method remains unqualified. |
 | [26 CFR §1.42-18](https://www.ecfr.gov/current/title-26/section-1.42-18) | Qualified-contract/extended-use termination does not eliminate every tenant protection or stricter commitment | Directly inspected; no exit/Year-15/Year-30 release assumed. |
 
-The [programme calculation section](AFFORDABLE-HOUSING-GRANULAR-WORKFLOWS.md#programme-calculations-and-continuity) supplies selected tax-credit, HOME, HUD and representative Rural Development methods. Complete current Rural Development handbook/form, specified vacancy/partial-period and special variants, Seattle sources, legacy HOME and other-agency/bespoke coverage remain explicit source/method gaps. Actual agreements, adopted policies, administrator evidence and specialist determinations remain separately required; no complete specialized-housing or operating-readiness claim follows.
+The [programme calculation section](#programme-calculations-and-continuity) supplies selected tax-credit, HOME, HUD and representative Rural Development methods. Complete current Rural Development handbook/form, specified vacancy/partial-period and special variants, Seattle sources, legacy HOME and other-agency/bespoke coverage remain explicit source/method gaps. Actual agreements, adopted policies, administrator evidence and specialist determinations remain separately required; no complete specialized-housing or operating-readiness claim follows.
 
 <a id="decisions"></a>
 ## Decisions and remaining evidence

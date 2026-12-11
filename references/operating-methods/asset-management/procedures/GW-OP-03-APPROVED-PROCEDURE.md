@@ -1,4 +1,4 @@
-[Return to Monthly Review](../../../../README.md)
+[Home](../../../../README.md) · [Reference index](../../../README.md)
 
 > Reading copy of the company source. Its scope and status remain unchanged.
 

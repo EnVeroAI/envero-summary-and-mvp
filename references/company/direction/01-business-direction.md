@@ -1,4 +1,4 @@
-[Return to Monthly Review](../../../README.md)
+[Home](../../../README.md) · [Reference index](../../README.md)
 
 > Reading copy of the company source. Its scope and status remain unchanged.
 
@@ -13,10 +13,10 @@ This document sets out, and owns, EnVero's business direction: what the company 
 
 **The main points**
 
-- The problem EnVero answers, and EnVero's answer to it, as Matthew approved on 20 November 2026: see [the problem EnVero answers](01-business-direction.md#the-problem-envero-answers).
+- The problem EnVero answers, and EnVero's answer to it, as Matthew approved on 20 November 2026: see [the problem EnVero answers](#the-problem-envero-answers).
 - EnVero is an asset management firm, and it is becoming a service firm built around its own AI workforce. The system is designed and not yet built.
 - EnVero is its own first client. It builds the system first on its own asset-management work, so that it is tested there before other clients rely on it. Clients do not need to wait for that: Full Asset Management is offered now.
-- The first build is the operating system, with the focus on asset management, and it goes along with the monthly minimum viable product: see [the first build](01-business-direction.md#first-build).
+- The first build is the operating system, with the focus on asset management, and it goes along with the monthly minimum viable product: see [the first build](#first-build).
 - EnVero sells a service. The benefit of its software is included in the service and never sold separately.
 - The service develops in three stages: asset management services now, Firm Enablement for a firm's core work next, general firm operations later. The three offers are Full Asset Management, Select Asset Management and Firm Enablement, brought to market in that order. How a prospect may start is undecided; Full Asset Management is still what EnVero pursues first.
 - Pricing is undecided. Onboarding terms and the exceptions to monthly cancellation are still to be decided.
@@ -33,23 +33,23 @@ This document sets out, and owns, EnVero's business direction: what the company 
 
 ## Contents
 
-1. [Identity and purpose](01-business-direction.md#identity-and-purpose)
-   - [The problem EnVero answers](01-business-direction.md#the-problem-envero-answers)
-   - [The first build](01-business-direction.md#first-build)
-2. [The order offers reach the market](01-business-direction.md#the-order-offers-reach-the-market)
-3. [Offer architecture](01-business-direction.md#offer-architecture)
-4. [Customers and geographic sequence](01-business-direction.md#customers-and-geographic-sequence)
-5. [Acquiring clients](01-business-direction.md#acquiring-clients)
-6. [Simple assistance alongside existing property systems](01-business-direction.md#simple-assistance-alongside-existing-property-systems)
-7. [Commercial direction and economics](01-business-direction.md#commercial-direction-and-economics)
-8. [Strategic advantage we intend to earn](01-business-direction.md#strategic-advantage-we-intend-to-earn)
-9. [Current owner-value priorities](01-business-direction.md#current-owner-value-priorities)
-10. [Company organization](01-business-direction.md#company-organization)
-11. [Evidence for growing or revising the business](01-business-direction.md#evidence-for-growing-or-revising-the-business)
-12. [Development priorities](01-business-direction.md#development-priorities)
-13. [Focus and future opportunities](01-business-direction.md#focus-and-future-opportunities)
-14. [First principles and service purpose](01-business-direction.md#first-principles-and-service-purpose)
-15. [Decisions behind this document](01-business-direction.md#decisions-behind-this-document)
+1. [Identity and purpose](#identity-and-purpose)
+   - [The problem EnVero answers](#the-problem-envero-answers)
+   - [The first build](#first-build)
+2. [The order offers reach the market](#the-order-offers-reach-the-market)
+3. [Offer architecture](#offer-architecture)
+4. [Customers and geographic sequence](#customers-and-geographic-sequence)
+5. [Acquiring clients](#acquiring-clients)
+6. [Simple assistance alongside existing property systems](#simple-assistance-alongside-existing-property-systems)
+7. [Commercial direction and economics](#commercial-direction-and-economics)
+8. [Strategic advantage we intend to earn](#strategic-advantage-we-intend-to-earn)
+9. [Current owner-value priorities](#current-owner-value-priorities)
+10. [Company organization](#company-organization)
+11. [Evidence for growing or revising the business](#evidence-for-growing-or-revising-the-business)
+12. [Development priorities](#development-priorities)
+13. [Focus and future opportunities](#focus-and-future-opportunities)
+14. [First principles and service purpose](#first-principles-and-service-purpose)
+15. [Decisions behind this document](#decisions-behind-this-document)
 
 ## Identity and purpose
 
@@ -84,13 +84,13 @@ On 20 November 2026 Matthew was shown the statement below, under the title "The 
 
 The statement above is kept exactly as approved, in the wording of a pitch. Read it with these facts beside it. They change none of its words.
 
-- **"Built on its own AI operating system" and "is proven".** The system is designed and not yet built. It will be built and proven on EnVero's own portfolio first, as [EnVero is its own first client](01-business-direction.md#envero-is-its-own-first-client) says, and there are no results to show yet. Status is kept current in the "Where things stand today" table in [Explaining EnVero](<https://github.com/EnVeroAI/envero-company/blob/d23be8761ec00d6efb0baebac2e392ea7a2f3d9c/company/client-materials/explaining-envero.md#where-things-stand-today-keep-this-current>).
+- **"Built on its own AI operating system" and "is proven".** The system is designed and not yet built. It will be built and proven on EnVero's own portfolio first, as [EnVero is its own first client](#envero-is-its-own-first-client) says, and there are no results to show yet. Status is kept current in the "Where things stand today" table in [Explaining EnVero](<https://github.com/EnVeroAI/envero-company/blob/d23be8761ec00d6efb0baebac2e392ea7a2f3d9c/company/client-materials/explaining-envero.md#where-things-stand-today-keep-this-current>).
 - **"The firm's own tested methods".** The methods are EnVero's own, written for asset management. They are written and not yet tested in operation.
 - **"Lose most of their value".** No measurement stands behind "most". It is the wording Matthew approved, not a measured figure. [Value Creation](<https://github.com/EnVeroAI/envero-company/blob/d23be8761ec00d6efb0baebac2e392ea7a2f3d9c/company/direction/02-value-creation.md#how-to-demonstrate-the-improvement>) sets the evidence needed before any figure is claimed.
 - **"It sells an outcome".** The client hires a service and a result, not software. This is not a guarantee of any outcome: [Client Messaging](<https://github.com/EnVeroAI/envero-company/blob/d23be8761ec00d6efb0baebac2e392ea7a2f3d9c/company/services/04-client-messaging.md#what-we-do-not-claim>) bars implying guaranteed outcomes.
 - **"Agents to carry that improvement themselves".** This is a direction. At present agents suggest changes and a person approves them. Matthew said on 20 November 2026: "They should make suggestions and I would approve. And then for other firms for firm enablement, they would have somebody who approves." The [two safeguards on the system changing itself](<https://github.com/EnVeroAI/envero-company/blob/d23be8761ec00d6efb0baebac2e392ea7a2f3d9c/company/direction/05-ai-direction.md#two-safeguards-on-the-system-changing-itself>) still apply.
 - **"Operating system" with clients.** The words may be used with clients, and EnVero still leads with the service. On 21 November 2026 Matthew was asked: "May "operating system" be used with ordinary clients, or only internally and with technical readers?" He answered: "Operating system's fine." On 20 November 2026 he had said: "It's a combination. We are service first, but also when you use us, you get or can get the advantage of using our operating system if you choose that route." [Client Messaging](<https://github.com/EnVeroAI/envero-company/blob/d23be8761ec00d6efb0baebac2e392ea7a2f3d9c/company/services/04-client-messaging.md#what-to-lead-with>) sets how the problem is put to clients.
-- **"Any firm that runs on judgment".** Carrying the approach beyond real estate is future direction, under the conditions in [Focus and future opportunities](01-business-direction.md#focus-and-future-opportunities). Firm Enablement is not offered yet.
+- **"Any firm that runs on judgment".** Carrying the approach beyond real estate is future direction, under the conditions in [Focus and future opportunities](#focus-and-future-opportunities). Firm Enablement is not offered yet.
 
 ### What EnVero is
 
@@ -110,7 +110,7 @@ The company description from Matthew's review of 21 October 2026 describes the a
 
 **Property managers and EnVero.** EnVero does no property-management work. In Matthew's words: "we do not do property managed work. That is not part of our picture." EnVero sets out what the owner needs from the property manager and follows it through. Property managers continue their contracted daily operations. EnVero supplies the owner's asset-management perspective and accountability within each agreed mandate. [Value Creation](<https://github.com/EnVeroAI/envero-company/blob/d23be8761ec00d6efb0baebac2e392ea7a2f3d9c/company/direction/02-value-creation.md>) explains how the work is intended to benefit the client.
 
-**Purpose.** EnVero helps property owners achieve their investment objectives through dependable stewardship, informed decisions and accountable execution, with less avoidable burden on the owner. See [First principles and service purpose](01-business-direction.md#first-principles-and-service-purpose).
+**Purpose.** EnVero helps property owners achieve their investment objectives through dependable stewardship, informed decisions and accountable execution, with less avoidable burden on the owner. See [First principles and service purpose](#first-principles-and-service-purpose).
 
 ### EnVero is its own first client
 
@@ -170,7 +170,7 @@ Two terms are used consistently:
 
 EnVero's service develops in three stages:
 
-1. **Asset management services.** Full Asset Management is offered now. Select Asset Management is not currently available (see [when Select Asset Management becomes available](01-business-direction.md#when-select-asset-management-becomes-available)). This is the current business.
+1. **Asset management services.** Full Asset Management is offered now. Select Asset Management is not currently available (see [when Select Asset Management becomes available](#when-select-asset-management-becomes-available)). This is the current business.
 2. **Firm Enablement for a firm's core work.** Firm Enablement first serves a firm's core professional work: the specialty service that firm provides to its own clients, as asset management is for EnVero. EnVero learns the firm's needs, workflows and domain expertise and builds and runs the workforce around them, in real estate first. This sets the first focus; it does not withdraw the recorded longer-term scope of Firm Enablement.
 3. **General firm operations.** A later step, proven on EnVero itself before it is offered to a client. EnVero uses its firm-operations methods to run itself and develops that capability over time. It is not a current client offer, and client material does not present it as one. EnVero's own internal operations are where general firm operations are developed and proven.
 
@@ -217,7 +217,7 @@ Dated records, retained evidence, interview answers and the service cards keep t
 
 ## The order offers reach the market
 
-The [three stages](01-business-direction.md#the-three-stages-of-the-business) give the order of the business: asset management services now, Firm Enablement for a firm's core work next, and general firm operations later. The commercial rollout sits inside them: Full Asset Management, then Select Asset Management, then Firm Enablement. Full Asset Management and Select Asset Management are stage 1, and Firm Enablement begins at stage 2. The 19 November 2026 direction does not change this rollout order.
+The [three stages](#the-three-stages-of-the-business) give the order of the business: asset management services now, Firm Enablement for a firm's core work next, and general firm operations later. The commercial rollout sits inside them: Full Asset Management, then Select Asset Management, then Firm Enablement. Full Asset Management and Select Asset Management are stage 1, and Firm Enablement begins at stage 2. The 19 November 2026 direction does not change this rollout order.
 
 EnVero leads commercially with asset-management work and responsibility; Full Asset Management and Select Asset Management serve that purpose within their respective mandates. Alongside this foundation, EnVero develops Firm Enablement as a continuing service that first serves a firm's core professional work, helping firms carry agreed responsibilities through a qualified human–AI workforce: an AI workforce that EnVero runs, with its people.
 
@@ -227,13 +227,13 @@ EnVero leads commercially with asset-management work and responsibility; Full As
 
 **When Select Asset Management becomes available.** Select Asset Management is not currently available. Matthew said on 20 November 2026: "Select asset management will become available once we have more of a working AI platform and have insight to what our real capabilities are." Matthew has also stated a leaning, which is not a settled rule: Select Asset Management would be a specific body of work that EnVero defines ahead of time, with little or no client choice, and its contents would be known after the AI programme has run for some time.
 
-**Developed in parallel.** The intended Select Asset Management and Firm Enablement capabilities are both developed in parallel with the earlier business (see [Focus and future opportunities](01-business-direction.md#focus-and-future-opportunities)). For Firm Enablement: actively develop, implement, test and refine Firm Enablement in parallel with establishing and gaining the earlier business, using EnVero's own delivery for useful testing and reuse. Its complete product is not a prerequisite for initial Full Asset Management. Select Asset Management and Firm Enablement remain prominent intended offerings.
+**Developed in parallel.** The intended Select Asset Management and Firm Enablement capabilities are both developed in parallel with the earlier business (see [Focus and future opportunities](#focus-and-future-opportunities)). For Firm Enablement: actively develop, implement, test and refine Firm Enablement in parallel with establishing and gaining the earlier business, using EnVero's own delivery for useful testing and reuse. Its complete product is not a prerequisite for initial Full Asset Management. Select Asset Management and Firm Enablement remain prominent intended offerings.
 
-**Development is not launch.** Development and eligibility for commercial launch are separate. Select Asset Management's availability is set out [above](01-business-direction.md#when-select-asset-management-becomes-available); Firm Enablement still needs a separately established launch decision. This direction sets no launch date, certifies no availability, and bypasses no applicable requirement on sources, selected service cards, authority, qualification or release. [Service Model and Offerings](<https://github.com/EnVeroAI/envero-company/blob/d23be8761ec00d6efb0baebac2e392ea7a2f3d9c/company/services/envero-service-model-and-offerings.md>) owns the boundaries between offers. The [Staff Workspace](<https://github.com/EnVeroAI/envero-company/blob/d23be8761ec00d6efb0baebac2e392ea7a2f3d9c/platform/workspace-and-assistant/envero-staff-workspace-and-human-ai-operations.md>) document and the [deployment vision](<https://github.com/EnVeroAI/envero-company/blob/d23be8761ec00d6efb0baebac2e392ea7a2f3d9c/platform/deployment/envero-self-implementing-deployment-vision.md>) own the Workflow Studio and implementation experience. The programme plan keeps programme sequencing, and existing owners keep the status of their work.
+**Development is not launch.** Development and eligibility for commercial launch are separate. Select Asset Management's availability is set out [above](#when-select-asset-management-becomes-available); Firm Enablement still needs a separately established launch decision. This direction sets no launch date, certifies no availability, and bypasses no applicable requirement on sources, selected service cards, authority, qualification or release. [Service Model and Offerings](<https://github.com/EnVeroAI/envero-company/blob/d23be8761ec00d6efb0baebac2e392ea7a2f3d9c/company/services/envero-service-model-and-offerings.md>) owns the boundaries between offers. The [Staff Workspace](<https://github.com/EnVeroAI/envero-company/blob/d23be8761ec00d6efb0baebac2e392ea7a2f3d9c/platform/workspace-and-assistant/envero-staff-workspace-and-human-ai-operations.md>) document and the [deployment vision](<https://github.com/EnVeroAI/envero-company/blob/d23be8761ec00d6efb0baebac2e392ea7a2f3d9c/platform/deployment/envero-self-implementing-deployment-vision.md>) own the Workflow Studio and implementation experience. The programme plan keeps programme sequencing, and existing owners keep the status of their work.
 
-**Acquisitions.** Matthew said on 20 November 2026: "We are likely going to build out the acquisitions very shortly, and maybe in parallel with asset management." Where acquisitions sit today in client work is set out under [Customers and geographic sequence](01-business-direction.md#customers-and-geographic-sequence).
+**Acquisitions.** Matthew said on 20 November 2026: "We are likely going to build out the acquisitions very shortly, and maybe in parallel with asset management." Where acquisitions sit today in client work is set out under [Customers and geographic sequence](#customers-and-geographic-sequence).
 
-**Other expansion options**, adjacent practices and standalone ways to start are covered under [Focus and future opportunities](01-business-direction.md#focus-and-future-opportunities).
+**Other expansion options**, adjacent practices and standalone ways to start are covered under [Focus and future opportunities](#focus-and-future-opportunities).
 
 
 <a id="collaboration-within-the-purchased-responsibility"></a>
@@ -268,7 +268,7 @@ What stays included, the agreed channel with named accountability and backup, an
 
 ### Onboarding foundation
 
-Onboarding establishes a thorough understanding of the owner, the property and the current property-management practices, agrees the applicable responsibilities and establishes evidenced starting baselines. Keep observed starting conditions separate from targets, and preserve the owner's authority and EnVero's independent findings. The reusable onboarding playbook and template, the detailed task expectations and the completion requirements belong to the service workstream. Onboarding terms, including how onboarding is paid for, are still to be decided (see [onboarding and cancellation](01-business-direction.md#onboarding-and-cancellation)); EnVero's own role in implementation is set out under [product-owned implementation](01-business-direction.md#product-owned-implementation).
+Onboarding establishes a thorough understanding of the owner, the property and the current property-management practices, agrees the applicable responsibilities and establishes evidenced starting baselines. Keep observed starting conditions separate from targets, and preserve the owner's authority and EnVero's independent findings. The reusable onboarding playbook and template, the detailed task expectations and the completion requirements belong to the service workstream. Onboarding terms, including how onboarding is paid for, are still to be decided (see [onboarding and cancellation](#onboarding-and-cancellation)); EnVero's own role in implementation is set out under [product-owned implementation](#product-owned-implementation).
 
 <a id="product-owned-implementation--owner-direction-4-november-2026"></a>
 
@@ -285,7 +285,7 @@ A central requirement for success is that EnVero can enter a new client firm and
 
 EnVero owns the implementation work and its recovery; the client provides access and reserved decisions. Keep the approach adaptable across varied firms rather than assuming identical records or systems.
 
-This requirement is broader than an onboarding checklist or a note for technical advisers; it is part of the intended product and operating approach, and it extends the existing [onboarding foundation](01-business-direction.md#onboarding-foundation). Treat repeatable activation, client burden, setup cost, custom engineering and recurring effort on exceptions as constraints on business design and growth. Measure live paid scope separately from portfolios that are only signed or connected. Intended capability is not demonstrated operation or a promise of universal compatibility.
+This requirement is broader than an onboarding checklist or a note for technical advisers; it is part of the intended product and operating approach, and it extends the existing [onboarding foundation](#onboarding-foundation). Treat repeatable activation, client burden, setup cost, custom engineering and recurring effort on exceptions as constraints on business design and growth. Measure live paid scope separately from portfolios that are only signed or connected. Intended capability is not demonstrated operation or a promise of universal compatibility.
 
 The [Self-Implementing Deployment Vision](<https://github.com/EnVeroAI/envero-company/blob/d23be8761ec00d6efb0baebac2e392ea7a2f3d9c/platform/deployment/envero-self-implementing-deployment-vision.md>) owns the complete capability vision, its business implications, lifecycle, limitations and proposed acceptance evidence. Technical mechanisms and qualification belong with AI Direction and the shared technical sections of the [Complete Company AI System](<../../platform/architecture/envero-complete-company-ai-system.md>); service mandates, pricing and action authority keep their owning records.
 ## Customers and geographic sequence
@@ -298,11 +298,11 @@ The [Self-Implementing Deployment Vision](<https://github.com/EnVeroAI/envero-co
 
 **Conversations with existing asset-management teams.** EnVero may hold active, selective discovery conversations with suitable existing asset-management teams now, so that the two kinds of buyer need can be compared. The earlier expectation of roughly 8–12 months before giving these teams broader commercial priority does not delay these conversations, and it does not automatically shift the lead offer or the allocation of resources. Actual outreach remains with Matthew.
 
-**What kind of work first.** Initial client acquisition prioritizes a repeatable base of operating properties with manageable improvement needs. Complex assignments, acquisitions and turnaround opportunities remain eligible after a separate assessment of scope, resources and economics; this does not remove approved services. (For acquisitions capability, see [the order offers reach the market](01-business-direction.md#the-order-offers-reach-the-market).)
+**What kind of work first.** Initial client acquisition prioritizes a repeatable base of operating properties with manageable improvement needs. Complex assignments, acquisitions and turnaround opportunities remain eligible after a separate assessment of scope, resources and economics; this does not remove approved services. (For acquisitions capability, see [the order offers reach the market](#the-order-offers-reach-the-market).)
 
 **When to accept an engagement.** Accept ongoing engagements only where the client's ownership of decisions, workable access to information, the property manager's cooperation and viable paid scope provide a reasonable basis for delivery.
 
-- Imperfect records can be addressed through specifically scoped onboarding; how onboarding is paid for is still to be decided (see [onboarding and cancellation](01-business-direction.md#onboarding-and-cancellation)).
+- Imperfect records can be addressed through specifically scoped onboarding; how onboarding is paid for is still to be decided (see [onboarding and cancellation](#onboarding-and-cancellation)).
 - Problems with access or cooperation that cannot be resolved can prevent accepting an engagement; this does not cancel existing obligations.
 - No historical unit-count threshold becomes a universal requirement.
 
@@ -321,7 +321,7 @@ Keep qualification and proposal discussion distinct from substantial client-spec
 
 The local conversation guide for first owner conversations (held outside this repository) supports preparation and holds Matthew's initial introduction relationships. It is not permission to send messages or make commitments. No EnVero discussions or prospect qualification have been reported yet, and portfolio facts remain unknown.
 
-**Demand is still to be proven.** Customer acceptance and repeat demand are still to be established. The units EnVero manages are Matthew's own portfolio (see [EnVero is its own first client](01-business-direction.md#envero-is-its-own-first-client)), so acceptance and repeat demand from outside clients are still to be established.
+**Demand is still to be proven.** Customer acceptance and repeat demand are still to be established. The units EnVero manages are Matthew's own portfolio (see [EnVero is its own first client](#envero-is-its-own-first-client)), so acceptance and repeat demand from outside clients are still to be established.
 
 **Before exploratory conversations.** Matthew is comfortable having exploratory conversations once clear materials presenting the product are agreed and ready. First define the packages, for both EnVero and the client:
 
@@ -420,7 +420,7 @@ Matthew's priorities for owner value (staying on top of the property manager, ti
 
 Alongside EnVero's own books and billing, the shared accounting team's intended contribution to client delivery includes defined reconciliation of financial sources and support on accounting inconsistencies or coding questions. Sean keeps the asset-management interpretation, recommendations and coordination. Matthew confirms capacity is available. Specify the team's actual task allocation, review responsibility and cost allocation before relying on a particular commitment; this is not an assumption of unlimited or free support.
 
-Actively evaluate additional useful AI-enabled client offerings, including accounting and financial support, where reliable work can be delivered efficiently. Under the [working rule](01-business-direction.md#the-three-stages-of-the-business), accounting and financial support that is part of delivering the core work belongs with the core work; a standalone accounting or finance department service is general firm operations, a later stage and not a current client offer. Client bookkeeping and ownership accounting remain a separate assignment that EnVero's people can provide today. Matthew has asked for a broad list of candidates rather than limiting exploration to the initial contribution. Specific offerings require defined scope, qualified review, data rights, workload and economics before being included in a service menu; an idea in the catalogue is not a service launch.
+Actively evaluate additional useful AI-enabled client offerings, including accounting and financial support, where reliable work can be delivered efficiently. Under the [working rule](#the-three-stages-of-the-business), accounting and financial support that is part of delivering the core work belongs with the core work; a standalone accounting or finance department service is general firm operations, a later stage and not a current client offer. Client bookkeeping and ownership accounting remain a separate assignment that EnVero's people can provide today. Matthew has asked for a broad list of candidates rather than limiting exploration to the initial contribution. Specific offerings require defined scope, qualified review, data rights, workload and economics before being included in a service menu; an idea in the catalogue is not a service launch.
 
 ### Staffing and capacity
 
@@ -494,7 +494,7 @@ These are triggers for a business review, not automatic instructions to cancel e
 
 **The first development focus** is identifying meaningful trends, deeply understanding monthly property and portfolio performance, and obtaining accountable follow-through from the property manager. Support that work with reliable information, property context, useful financial analysis, a clear workspace for people and quality checks (sections A, B, C, D, H and M of the development catalogue). The portfolio diagnostic (DEV-K03) follows as the next priority. This selects a focus for development and evaluation; it is not a new universal deadline, final performance measure, service package, fee, authority or implementation release.
 
-This is the first focus inside the [current order of effort](01-business-direction.md#envero-is-its-own-first-client): build the system first on EnVero's own asset-management work (stage 1).
+This is the first focus inside the [current order of effort](#envero-is-its-own-first-client): build the system first on EnVero's own asset-management work (stage 1).
 
 **Build or use existing tools.** EnVero prioritizes development that improves its asset-management work and owner outcomes. For general-purpose functions, assess suitable existing tools before custom development. Build a general-purpose component only when a defined EnVero need, or an assessment of reliability, rights or full cost, justifies it. Specific architecture, suppliers and spending require their own decisions.
 
@@ -531,7 +531,7 @@ EnVero helps property owners achieve their investment objectives through dependa
 - Reports, dashboards, AI and staffing support that responsibility; evaluate them by owner benefit, quality and complete cost.
 - Preserve meaningful owner choices, full intended scope and the current professional and authority boundaries.
 
-Full Asset Management is still the offer EnVero pursues first (see [how a prospect may start](01-business-direction.md#the-order-offers-reach-the-market)). The [assessment of how to apply the first principles](<https://github.com/EnVeroAI/envero-company/blob/d23be8761ec00d6efb0baebac2e392ea7a2f3d9c/records/evidence/knowledge-capture/first-principles-application-assessment.md>) identifies existing service methods and the evidence needed to apply them. Strategic acceptance is distinct from demonstrated customer demand, repeatable delivery or profitability.
+Full Asset Management is still the offer EnVero pursues first (see [how a prospect may start](#the-order-offers-reach-the-market)). The [assessment of how to apply the first principles](<https://github.com/EnVeroAI/envero-company/blob/d23be8761ec00d6efb0baebac2e392ea7a2f3d9c/records/evidence/knowledge-capture/first-principles-application-assessment.md>) identifies existing service methods and the evidence needed to apply them. Strategic acceptance is distinct from demonstrated customer demand, repeatable delivery or profitability.
 
 ## Decisions behind this document
 
@@ -563,7 +563,7 @@ The approvals and rulings this explanation rests on, in date order; undated item
 24. **Rulings of 20 and 21 November 2026**: how a prospect may start: asked on 20 November 2026 what to tell a prospect who wants to start today, Matthew said "We would take them today and figure it out."; asked on 21 November 2026 whether that meant any offer or only Full Asset Management, he said "For number 3, it doesn't matter. We can figure it out later." The documents record the question as undecided on those two replies; onboarding terms and the exceptions to monthly cancellation are to be decided later; pricing is undecided (his words of 20 and 21 November 2026 are quoted under "Pricing basis"); Select Asset Management is not currently available, with Matthew's stated leaning on its contents; AI earns wider authority by proving itself (his words of 21 November 2026 on rules for AI are quoted in [AI Direction](<https://github.com/EnVeroAI/envero-company/blob/d23be8761ec00d6efb0baebac2e392ea7a2f3d9c/company/direction/05-ai-direction.md#11-increasing-autonomy-and-measuring-value>)); acquisitions capability is expected to be built soon, possibly in parallel with asset management; EnVero's own portfolio is 10 properties and 2,025 units ("plus commercial space" is this document's addition, not his words); EnVero does no property-management work ("we do not do property managed work"; the description that EnVero sets out what the owner needs from the property manager and follows it through is client wording he approved with "Yes." in the client overview that day, not his own words); and this document becomes one current explanation.
 25. **Passages placed with their owning documents, 20 November 2026** (an editorial placement, not a new owner ruling), so that each is stated once: the existing inclusions and exclusions, included clarification and client access, investor and fund support, and the separate dimensions of an offer moved to Service Model and Offerings; the owner-value priorities to Value Creation; the company platform to Organization & Responsibilities; the detail of assistance for property managers to AI Direction. The conditions kept by other conditional practices, new property categories, deferred specialist work and energy coordination came here from AI Direction. The decisions behind each are listed above and in the receiving documents.
 26. **Further rulings of 20 November 2026**: on standalone commercial buildings ("sure, we could cover standalone commercial buildings as well"); and clients do not need to wait for the system to be built on EnVero's own properties, in the approved client wording "You don't need to wait for that to work with us: Full Asset Management is offered now." Both were approved with the client overview and are applied here so the documents agree. The statement of what EnVero is was approved on 19 November 2026; its portfolio figure, ten properties and 2,025 units, was corrected with Matthew's approval on 20 November 2026.
-27. **The first build, 20 and 21 November 2026**: Matthew's answer of 20 November 2026 to the question whether the first build is the general operating system, and his words of 21 November 2026 on the minimum viable product, the operating system, asset management and the monthly reports he has run on his own. All are quoted, with what they leave open, under [The first build](01-business-direction.md#first-build). The later priorities he named on 21 November 2026 were for the technical adviser's information and change no order in this document.
-28. **The problem EnVero answers, approved 20 November 2026 and placed here on 21 November 2026**: Matthew approved the statement ("This is all spot on. This needs to be an important piece of our messaging and in our company documents.") and said the same day that it is shown as first presented, in the pitch wording ("I want this displayed exactly how it was presented originally."; "Let's stick with the pitch wording."). It is kept word for word under [The problem EnVero answers](01-business-direction.md#the-problem-envero-answers). The facts to read beside it are under [Where this stands today](01-business-direction.md#where-this-stands-today); that note is an editorial placement and he has not read its wording. The first build also received its own heading, with no change to its words.
+27. **The first build, 20 and 21 November 2026**: Matthew's answer of 20 November 2026 to the question whether the first build is the general operating system, and his words of 21 November 2026 on the minimum viable product, the operating system, asset management and the monthly reports he has run on his own. All are quoted, with what they leave open, under [The first build](#first-build). The later priorities he named on 21 November 2026 were for the technical adviser's information and change no order in this document.
+28. **The problem EnVero answers, approved 20 November 2026 and placed here on 21 November 2026**: Matthew approved the statement ("This is all spot on. This needs to be an important piece of our messaging and in our company documents.") and said the same day that it is shown as first presented, in the pitch wording ("I want this displayed exactly how it was presented originally."; "Let's stick with the pitch wording."). It is kept word for word under [The problem EnVero answers](#the-problem-envero-answers). The facts to read beside it are under [Where this stands today](#where-this-stands-today); that note is an editorial placement and he has not read its wording. The first build also received its own heading, with no change to its words.
 
 Other records this document refers to: the development and AI opportunity catalogue `_drafts/04-AI-and-Workspace/DEVELOPMENT-AND-AI-IDEAS.html`; the assessment of the AI-native design `_drafts/04-AI-and-Workspace/AI-NATIVE-DESIGN-ASSESSMENT.md`; the Future Industry Expansion brief `FUTURE-INDUSTRY-EXPANSION.txt`; the programme plan `../PLAN.md`; and the comparison of workflows and capabilities used for the broad evaluation in development priorities (a research finding, not a ruling) `_control/domain-knowledge-extraction/design-direction/rpa-workflow-research-2026-11-08/REVISION-2-FINDINGS.txt`.

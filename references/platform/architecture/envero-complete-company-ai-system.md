@@ -1,4 +1,4 @@
-[Return to Monthly Review](../../../README.md)
+[Home](../../../README.md) · [Reference index](../../README.md)
 
 > Reading copy of the company source. Its scope and status remain unchanged.
 
@@ -21,7 +21,7 @@ EnVero sells asset management as a service. A client hires EnVero to take on nam
 
 ## Read the twelve parts
 
-For the whole system, start with part 1. To assess a build, read the technical brief in part 9 alongside a complete journey in part 8 and the evidence in parts 10 and 11. For a requirement owned elsewhere, see [where to edit](envero-complete-company-ai-system.md#vision).
+For the whole system, start with part 1. To assess a build, read the technical brief in part 9 alongside a complete journey in part 8 and the evidence in parts 10 and 11. For a requirement owned elsewhere, see [where to edit](#vision).
 
 | Part | Use it to find | Permanent sections |
 |---|---|---|
@@ -38,7 +38,7 @@ For the whole system, start with part 1. To assess a build, read the technical b
 | [11. The capability coverage matrix](https://github.com/EnVeroAI/envero-company/blob/d23be8761ec00d6efb0baebac2e392ea7a2f3d9c/platform/architecture/envero-complete-company-ai-system/11-the-capability-coverage-matrix.md) | Each capability, its source, where to read the requirement and which evidence is still needed. | 26 |
 | [12. Glossary, sources and coverage](https://github.com/EnVeroAI/envero-company/blob/d23be8761ec00d6efb0baebac2e392ea7a2f3d9c/platform/architecture/envero-complete-company-ai-system/12-glossary-sources-and-coverage.md) | Definitions, the sources inspected and the limits of that inspection. | 23, 27 |
 
-The 27 section numbers stay with their subjects. Each part can be read on its own. To follow an older link or citation, use the [section index](envero-complete-company-ai-system.md#where-each-section-went).
+The 27 section numbers stay with their subjects. Each part can be read on its own. To follow an older link or citation, use the [section index](#where-each-section-went).
 
 <!-- added navigation ends -->
 
@@ -96,7 +96,7 @@ Build on EnVero’s own asset-management work before taking on additional work. 
 | Internal AI and Firm Enablement | Use internal AI where it helps from the outset. Develop, implement, test and refine both internal AI and Firm Enablement alongside the earlier business. Full Asset Management can proceed before Firm Enablement is complete. |
 | Adjacent professional practices | Keep these minor, conditional options dormant. [Future possibilities in part 7](https://github.com/EnVeroAI/envero-company/blob/d23be8761ec00d6efb0baebac2e392ea7a2f3d9c/platform/architecture/envero-complete-company-ai-system/07-autonomy-future-capabilities-and-horizons.md#17-optional-future-expansion--brief-context) |
 
-These priorities guide work that can overlap. The [three stages](envero-complete-company-ai-system.md#stages) describe the order of client services. Internal AI is secondary in development priority. Each build still needs ready sources, appropriate authority, qualification and release. [Parallel development and service direction (RPA08)](https://github.com/EnVeroAI/envero-company/blob/d23be8761ec00d6efb0baebac2e392ea7a2f3d9c/platform/architecture/envero-complete-company-ai-system/12-glossary-sources-and-coverage.md#source-rpa08) · [Service sequencing (SM08)](https://github.com/EnVeroAI/envero-company/blob/d23be8761ec00d6efb0baebac2e392ea7a2f3d9c/platform/architecture/envero-complete-company-ai-system/12-glossary-sources-and-coverage.md#source-sm08)
+These priorities guide work that can overlap. The [three stages](#stages) describe the order of client services. Internal AI is secondary in development priority. Each build still needs ready sources, appropriate authority, qualification and release. [Parallel development and service direction (RPA08)](https://github.com/EnVeroAI/envero-company/blob/d23be8761ec00d6efb0baebac2e392ea7a2f3d9c/platform/architecture/envero-complete-company-ai-system/12-glossary-sources-and-coverage.md#source-rpa08) · [Service sequencing (SM08)](https://github.com/EnVeroAI/envero-company/blob/d23be8761ec00d6efb0baebac2e392ea7a2f3d9c/platform/architecture/envero-complete-company-ai-system/12-glossary-sources-and-coverage.md#source-sm08)
 
 <a id="vision"></a><a id="where-to-read-and-write-from-now-on"></a>
 

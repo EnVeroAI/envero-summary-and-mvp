@@ -1,4 +1,4 @@
-[Return to Monthly Review](../../../../README.md)
+[Home](../../../../README.md) · [Reference index](../../../README.md)
 
 > Reading copy of the company source. Its scope and status remain unchanged.
 
@@ -11,7 +11,7 @@
 
 Use the existing property-tax responsibilities for light owner-side oversight, supported challenge decisions and benefit transitions. Property management and accounting retain routine payments, escrow, refunds and reconciliation; appointed specialists retain tax interpretation and representation. This guide supplies connected checks and two worked cases beneath those responsibilities.
 
-Read [the source relationships](property-tax-methods-and-checking-examples.md#what-already-exists-and-what-remains), [connecting methods](property-tax-methods-and-checking-examples.md#proposed-connecting-passages), [assessment-to-cash case](property-tax-methods-and-checking-examples.md#assessment-to-cash-example), [benefit-transition case](property-tax-methods-and-checking-examples.md#benefit-transition-and-contrary-evidence) and [builder requirements](property-tax-methods-and-checking-examples.md#builder-requirements).
+Read [the source relationships](#what-already-exists-and-what-remains), [connecting methods](#proposed-connecting-passages), [assessment-to-cash case](#assessment-to-cash-example), [benefit-transition case](#benefit-transition-and-contrary-evidence) and [builder requirements](#builder-requirements).
 
 ## What already exists and what remains
 
@@ -173,5 +173,5 @@ Independent documentary review and the focused repair check are complete for the
 
 [medium]: ../responsibility-levels/MEDIUM-LEVEL-REVIEW.md
 [inventory]: https://github.com/EnVeroAI/envero-company/blob/d23be8761ec00d6efb0baebac2e392ea7a2f3d9c/operating-methods/asset-management/evidence/granular-inventory.selected.json
-[monthly]: ../../../../README.md#monthly-analysis
-[results]: ../../../../README.md#monthly-results
+[monthly]: ../../../../monthly-review/analysis.md#monthly-analysis
+[results]: ../../../../monthly-review/results.md#monthly-results

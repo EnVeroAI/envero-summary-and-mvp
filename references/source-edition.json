@@ -3,7 +3,7 @@
   "sourceCommit": "d23be8761ec00d6efb0baebac2e392ea7a2f3d9c",
   "date": "2026-12-10",
   "owner": "Matthew Jacobsen",
-  "purpose": "Derived private monthly-review reading collection; company sources remain the editing home.",
+  "purpose": "Private EnVero overview and product-plan reading collection, with Monthly Review as the first application. Company sources remain their editing home.",
   "mainMethods": [
     {
       "path": "operating-methods/asset-management/procedures/monthly-financial-analysis-and-investigation.md",
@@ -270,5 +270,13 @@
       "anchor": "company-autonomy",
       "layoutOnlyChange": false
     }
-  ]
+  ],
+  "readingStructure": {
+    "home": "README.md",
+    "completeIndex": "INDEX.md",
+    "approvedPlan": "overview/README.md",
+    "visualGuide": "visual-guide/README.md",
+    "monthlyReview": "monthly-review/README.md",
+    "sourceReferences": "references/README.md"
+  }
 }

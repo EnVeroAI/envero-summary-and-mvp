@@ -1,4 +1,4 @@
-[Return to Monthly Review](../../../../README.md)
+[Home](../../../../README.md) · [Reference index](../../../README.md)
 
 > Reading copy of the company source. Its scope and status remain unchanged.
 
@@ -13,7 +13,7 @@
 
 This guide develops the occasional reporting branch of **MP-27-03 / AMG-27-04**. Property Operations and Property Manager Oversight owns this proposed detail; acquisition, capital, insurance, utility, legal and financial owners retain their methods. It does not establish a standing environmental programme, broaden an engagement or supply local rules. **OPS-041 / OPS-P018 remains pending; this method is not Matthew’s interview answer.**
 
-Read [the reporting cycle](environmental-reporting-and-follow-through.md#1-identify-the-actual-work-before-preparing-a-report), [examples](environmental-reporting-and-follow-through.md#5-meaningful-examples-and-what-changes-the-recommendation), [map and builder checks](environmental-reporting-and-follow-through.md#7-a-useful-map-and-builder-checks), and [remaining decisions](environmental-reporting-and-follow-through.md#burden-remaining-decisions-and-review).
+Read [the reporting cycle](#1-identify-the-actual-work-before-preparing-a-report), [examples](#5-meaningful-examples-and-what-changes-the-recommendation), [map and builder checks](#7-a-useful-map-and-builder-checks), and [remaining decisions](#burden-remaining-decisions-and-review).
 
 ## 1. Identify the actual work before preparing a report
 
@@ -114,7 +114,7 @@ The reporting consultant has submitted a draft, but the outgoing Property Manage
 
 The monthly effect is specific: a changed duty or deficiency affects the continuing-work view; a supported amount/date affects the applicable forecast and cash period; a source correction affects identified figures and previously released claims. A missing whole-building energy feed need not invalidate reconciled financial statements. Whether it does affect a particular bill, incentive, covenant or forecast must be established, not presumed. No speculative amount enters the ledger through this reporting method.
 
-Use [monthly results and follow-through](../../../../README.md#results-release-the-month-and-continue-the-surviving-work) for release, corrections and continuing duties. Keep the detailed reporting evidence in the same obligation case.
+Use [monthly results and follow-through](../../../../monthly-review/results.md#results-release-the-month-and-continue-the-surviving-work) for release, corrections and continuing duties. Keep the detailed reporting evidence in the same obligation case.
 
 ## 7. A useful map and builder checks
 

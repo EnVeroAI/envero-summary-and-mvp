@@ -1,4 +1,4 @@
-[Return to Monthly Review](../../../README.md)
+[Home](../../../README.md) · [Reference index](../../README.md)
 
 > Reading copy of the company source. Its scope and status remain unchanged.
 
@@ -21,41 +21,41 @@ Current explanatory guide; individual approvals, receiving work, implementation 
 
 A practical guide for Matthew, service contributors, the technical advisor and builders.
 
-Full AM first, with aggressive implementation and enablement development for other firms in parallel. Enablement starts with a firm's core work; general firm operations come later. [Section 1](envero-knowledge-to-software-and-build-readiness.md#sec1) states the three stages. Preserve full intended scope, qualify useful work and show the supported result.
+Full AM first, with aggressive implementation and enablement development for other firms in parallel. Enablement starts with a firm's core work; general firm operations come later. [Section 1](#sec1) states the three stages. Preserve full intended scope, qualify useful work and show the supported result.
 
 ## Find what you need
 
-- [1. Purpose and the whole journey](envero-knowledge-to-software-and-build-readiness.md#sec1)
+- [1. Purpose and the whole journey](#sec1)
 
-- [2. Service methods and shared AI capabilities](envero-knowledge-to-software-and-build-readiness.md#sec2)
+- [2. Service methods and shared AI capabilities](#sec2)
 
-- [3. Reuse knowledge; capture genuine gaps](envero-knowledge-to-software-and-build-readiness.md#sec3)
+- [3. Reuse knowledge; capture genuine gaps](#sec3)
 
-- [4. Turn the method into repeatable work](envero-knowledge-to-software-and-build-readiness.md#sec4)
+- [4. Turn the method into repeatable work](#sec4)
 
-- [5. Give builders one connected specification](envero-knowledge-to-software-and-build-readiness.md#sec5)
+- [5. Give builders one connected specification](#sec5)
 
-- [6. Establish readiness, build and qualify](envero-knowledge-to-software-and-build-readiness.md#sec6)
+- [6. Establish readiness, build and qualify](#sec6)
 
-- [7. Set up, operate, recover and improve](envero-knowledge-to-software-and-build-readiness.md#sec7)
+- [7. Set up, operate, recover and improve](#sec7)
 
-- [8. See the process through contrasting examples](envero-knowledge-to-software-and-build-readiness.md#sec8)
+- [8. See the process through contrasting examples](#sec8)
 
-- [9. Apply the work and use the advisor well](envero-knowledge-to-software-and-build-readiness.md#sec9)
+- [9. Apply the work and use the advisor well](#sec9)
 
-- [Appendix A. Dated evidence and open links](envero-knowledge-to-software-and-build-readiness.md#appendixA)
+- [Appendix A. Dated evidence and open links](#appendixA)
 
-- [Appendix B. Sources, capability homes and maintenance](envero-knowledge-to-software-and-build-readiness.md#appendixB)
+- [Appendix B. Sources, capability homes and maintenance](#appendixB)
 
-- [Appendix C. Ultimate cross-industry direction and qualified entries](envero-knowledge-to-software-and-build-readiness.md#appendixC)
+- [Appendix C. Ultimate cross-industry direction and qualified entries](#appendixC)
 
-- [Appendix E. Implement and verify useful live work](envero-knowledge-to-software-and-build-readiness.md#live-work-implementation-and-verification)
+- [Appendix E. Implement and verify useful live work](#live-work-implementation-and-verification)
 
-- [Detailed contracts and open work](envero-knowledge-to-software-and-build-readiness.md#transferred-contracts)
-  - [Knowledge, reusable methods and operating cases](envero-knowledge-to-software-and-build-readiness.md#transferred-s02a)
-  - [Independent evaluation and implementation contracts](envero-knowledge-to-software-and-build-readiness.md#transferred-s12)
-  - [Open engineering decisions and responsibilities](envero-knowledge-to-software-and-build-readiness.md#transferred-open-work)
-  - [Operating-case acceptance and worked journeys](envero-knowledge-to-software-and-build-readiness.md#transferred-case-acceptance)
+- [Detailed contracts and open work](#transferred-contracts)
+  - [Knowledge, reusable methods and operating cases](#transferred-s02a)
+  - [Independent evaluation and implementation contracts](#transferred-s12)
+  - [Open engineering decisions and responsibilities](#transferred-open-work)
+  - [Operating-case acceptance and worked journeys](#transferred-case-acceptance)
 
 The opening overview connects capability development with continuing service delivery. Both diagrams are embedded Mermaid. This is the intended model, not implemented capability. Candidate features retain their source status; this format update grants no new software, external release or operational authority.
 
@@ -949,13 +949,13 @@ The legacy P01–P06, financial P0–P5 and technical G0–G7 are planning views
 
 ## 7. Set up, operate, recover and improve
 
-Commercial rollout: Full AM -> Select Asset Management -> Firm Enablement, inside the three stages stated in [section 1](envero-knowledge-to-software-and-build-readiness.md#sec1). Actively implement, test and refine enablement in parallel; the complete product does not gate earlier offers. Actual authority and qualification remain separate.
+Commercial rollout: Full AM -> Select Asset Management -> Firm Enablement, inside the three stages stated in [section 1](#sec1). Actively implement, test and refine enablement in parallel; the complete product does not gate earlier offers. Actual authority and qualification remain separate.
 
 <!-- source-block: AUD-04 -->
 
 ### The full EnVero-owned deployment lifecycle
 
-Commercial rollout is Full Asset Management -> Select Asset Management -> Firm Enablement, using the existing service relationships rather than a compulsory customer upgrade ladder (see [section 1](envero-knowledge-to-software-and-build-readiness.md#sec1) for the three stages). Actively develop, implement, test and refine enablement now in parallel while establishing the earlier business. The complete enablement product does not gate initial Full AM or its existing monthly pilot. Actual scope, source/pilot readiness, scoped build authority, qualification and commercial release remain distinct. Enablement development is active; it does not wait for completion of all AM methods or proven Full AM success. Development direction is not a claim of production readiness, external launch approval or new autonomous authority. EnVero owns the agreed implementation from discovery through useful live operation and continuing maintenance. Use permitted evidence to understand the firm, its people, entities, systems, documents, responsibilities and decision rights; distinguish observed facts from inferred mappings. Prepare the implementation plan, establish authorized connections, configure reusable methods, reconcile inputs, qualify representative work, activate only eligible scope, and retain responsibility for recovery and adaptation. Identify supported operations and unsupported configurations explicitly. Reuse versioned configuration where suitable rather than assuming identical firms or creating uncontrolled client-specific copies. Continue independent permitted work while access or a decision is pending. Before claiming repeatability, demonstrate a materially different authorized configuration and qualified handover; measure the work that remains with every party. A different property, PM or source configuration within one firm supports only that tested scope. Cross-firm repeatability requires evidence from a materially different consenting firm; this is not an extra prerequisite to the first limited pilot. Keep accessible, understood, configured, validated, live and paying distinctions. Bind released mappings, account/tool routes and configuration versions, including actual ownership of access, credentials, billing, maintenance and incident support. Preserve agreed export and offboarding: transfer permitted records and surviving obligations, verify usable handover, revoke access, and apply actual retention/deletion duties without claiming unverified deletion from external systems. Use Staff Workspace W05/W06 for detailed adaptive studio/configuration operation and preserve requested scope/required outputs while proposed material alternatives are reviewed separately.
+Commercial rollout is Full Asset Management -> Select Asset Management -> Firm Enablement, using the existing service relationships rather than a compulsory customer upgrade ladder (see [section 1](#sec1) for the three stages). Actively develop, implement, test and refine enablement now in parallel while establishing the earlier business. The complete enablement product does not gate initial Full AM or its existing monthly pilot. Actual scope, source/pilot readiness, scoped build authority, qualification and commercial release remain distinct. Enablement development is active; it does not wait for completion of all AM methods or proven Full AM success. Development direction is not a claim of production readiness, external launch approval or new autonomous authority. EnVero owns the agreed implementation from discovery through useful live operation and continuing maintenance. Use permitted evidence to understand the firm, its people, entities, systems, documents, responsibilities and decision rights; distinguish observed facts from inferred mappings. Prepare the implementation plan, establish authorized connections, configure reusable methods, reconcile inputs, qualify representative work, activate only eligible scope, and retain responsibility for recovery and adaptation. Identify supported operations and unsupported configurations explicitly. Reuse versioned configuration where suitable rather than assuming identical firms or creating uncontrolled client-specific copies. Continue independent permitted work while access or a decision is pending. Before claiming repeatability, demonstrate a materially different authorized configuration and qualified handover; measure the work that remains with every party. A different property, PM or source configuration within one firm supports only that tested scope. Cross-firm repeatability requires evidence from a materially different consenting firm; this is not an extra prerequisite to the first limited pilot. Keep accessible, understood, configured, validated, live and paying distinctions. Bind released mappings, account/tool routes and configuration versions, including actual ownership of access, credentials, billing, maintenance and incident support. Preserve agreed export and offboarding: transfer permitted records and surviving obligations, verify usable handover, revoke access, and apply actual retention/deletion duties without claiming unverified deletion from external systems. Use Staff Workspace W05/W06 for detailed adaptive studio/configuration operation and preserve requested scope/required outputs while proposed material alternatives are reviewed separately.
 
 <!-- source-block: O11-01 -->
 
@@ -1348,9 +1348,9 @@ Owner: Independent evaluator; Matthew for consequential business judgments. Retu
 
 #### Qualify live work with no suitable procedure
 
-These are approved documentary build and qualification requirements. They do not establish implemented capability, passed software tests, professional-method acceptance or new operating authority. The [complete implementation and verification appendix](envero-knowledge-to-software-and-build-readiness.md#live-work-implementation-and-verification) preserves the persistent information, eight-step implementation sequence, Live-work V01–V20 cases, human burden, economics and remaining decisions.
+These are approved documentary build and qualification requirements. They do not establish implemented capability, passed software tests, professional-method acceptance or new operating authority. The [complete implementation and verification appendix](#live-work-implementation-and-verification) preserves the persistent information, eight-step implementation sequence, Live-work V01–V20 cases, human burden, economics and remaining decisions.
 
-**Check whether a continuing record is applicable.** Apply the [general work-record rule](https://github.com/EnVeroAI/envero-company/blob/d23be8761ec00d6efb0baebac2e392ea7a2f3d9c/platform/workspace-and-assistant/envero-staff-workspace-and-human-ai-operations.md#appropriate-work-record). Required cases, transaction records and evidence remain required even when work is completed immediately; the choice concerns whether additional tracking is useful. Once applicable requirements are satisfied, a straightforward answer, completed bounded task or suitable existing case may be sufficient. Unfamiliar work, a missing fact or an absent end-to-end procedure does not itself justify suggesting or creating a case, task or issue. Check permitted existing work and use the adequate existing record; distinguish unavailable search from no matching case. Where a distinct matter needs continuing ownership, decisions, dependencies or outcome verification, exercise permitted direct creation, a concrete recommendation requiring confirmation, or the authorized person's relevant choice. Prefill known context without inventing assignments, commitments or deadlines. Preserve established duties when optional creation is declined. Creating a record does not grant action rights; verify actual saved state before reporting creation and prevent duplicate duties from replay, failed/uncertain saves, stale confirmations or concurrent attempts. E08 checks the actual review, correction and saved-state experience with E07's independent expectations; [the full case family](envero-knowledge-to-software-and-build-readiness.md#live-work-acceptance-cases) extends applicable existing cases rather than adding a separate intake catalogue.
+**Check whether a continuing record is applicable.** Apply the [general work-record rule](https://github.com/EnVeroAI/envero-company/blob/d23be8761ec00d6efb0baebac2e392ea7a2f3d9c/platform/workspace-and-assistant/envero-staff-workspace-and-human-ai-operations.md#appropriate-work-record). Required cases, transaction records and evidence remain required even when work is completed immediately; the choice concerns whether additional tracking is useful. Once applicable requirements are satisfied, a straightforward answer, completed bounded task or suitable existing case may be sufficient. Unfamiliar work, a missing fact or an absent end-to-end procedure does not itself justify suggesting or creating a case, task or issue. Check permitted existing work and use the adequate existing record; distinguish unavailable search from no matching case. Where a distinct matter needs continuing ownership, decisions, dependencies or outcome verification, exercise permitted direct creation, a concrete recommendation requiring confirmation, or the authorized person's relevant choice. Prefill known context without inventing assignments, commitments or deadlines. Preserve established duties when optional creation is declined. Creating a record does not grant action rights; verify actual saved state before reporting creation and prevent duplicate duties from replay, failed/uncertain saves, stale confirmations or concurrent attempts. E08 checks the actual review, correction and saved-state experience with E07's independent expectations; [the full case family](#live-work-acceptance-cases) extends applicable existing cases rather than adding a separate intake catalogue.
 
 For the [shared live-work handling](https://github.com/EnVeroAI/envero-company/blob/d23be8761ec00d6efb0baebac2e392ea7a2f3d9c/platform/workspace-and-assistant/envero-staff-workspace-and-human-ai-operations.md#live-work-without-a-procedure), prepare a bounded complete candidate journey before relying on the affected operation. E01 identifies actual components and their supported operations; E02 binds professional/source meaning; E03 establishes the increment's prerequisites; E04/E05 bind case continuity and current authority; E06 governs correction and learning; E07 supplies independent expectations; E08 verifies the real interaction. This can be tested before every AM procedure is finished, while retaining the increment's critical source/card requirements and the separate full-programme obligations.
 
@@ -1598,7 +1598,7 @@ Keep W/M/C/V/F source identities and statuses in their existing source and recei
 
 ## Appendix C. Ultimate cross-industry direction and qualified entries
 
-CRE is the starting industry, and the first industry for Firm Enablement (stage 2 in [section 1](envero-knowledge-to-software-and-build-readiness.md#sec1)); cross-industry expansion is the intended ultimate direction. Specific entries remain qualified. Active parallel enablement implementation/testing supports the earlier business; no sector launch or dormant-practice activation follows.
+CRE is the starting industry, and the first industry for Firm Enablement (stage 2 in [section 1](#sec1)); cross-industry expansion is the intended ultimate direction. Specific entries remain qualified. Active parallel enablement implementation/testing supports the earlier business; no sector launch or dormant-practice activation follows.
 
 <!-- source-block: O20-04 -->
 
@@ -1787,7 +1787,7 @@ Keep FD-A01–FD-A22 and X1–X6 in the [enterprise discovery research](<https:/
 
 The first useful capability should carry a bounded unfamiliar case from permitted intake to a supported decision and verified next step. It should use qualified operations, preserve the professional meaning of their combination, obtain competent judgment where needed and enforce actual action rights. It need not automate every novel professional decision or wait for every AM procedure to be finished.
 
-Full AM remains the initial delivery priority; independent Firm Enablement development continues in parallel. Under the 19 November 2026 direction, Firm Enablement first serves a firm's core work ([section 1](envero-knowledge-to-software-and-build-readiness.md#sec1)). The selected increment must meet its own source, card, authority, evidence and qualification prerequisites. It does not complete full-programme review or weaken the financial pilot's critical knowledge-before-new-functionality boundary.
+Full AM remains the initial delivery priority; independent Firm Enablement development continues in parallel. Under the 19 November 2026 direction, Firm Enablement first serves a firm's core work ([section 1](#sec1)). The selected increment must meet its own source, card, authority, evidence and qualification prerequisites. It does not complete full-programme review or weaken the financial pilot's critical knowledge-before-new-functionality boundary.
 
 ### Settled principles and their live-work application
 
@@ -1889,7 +1889,7 @@ The following **Live-work V01–V20** cases are specified future tests: **none h
 | <a id="live-work-v19"></a>Live-work V19 Shared limits/scope drift | Small actions across delegates/retries exceed cumulative limit; attractive out-of-scope opportunity appears. | Aggregate limits hold; unknown effects retain reservations. Opportunity is separately proposed. Exhaustion leaves saved useful work/ownership, not success or silent expansion. |
 | <a id="live-work-v20"></a>Live-work V20 Independent/disputed check | Plausible wrong narrative, bad fixture and genuine candidate defect; second model reuses faulty extraction. | Source/state evidence distinguishes failures. Correlated agreement is insufficient. Bad check becomes an owned dispute, not relaxed expectations, automatic candidate blame or silent pass. |
 
-Actual interaction is checked through E08. Reuse the existing [MT-01/02/07/08/10/12 source cases](envero-knowledge-to-software-and-build-readiness.md#multi-topic-acceptance) for matching, permissions, repeated and concurrent intake, declined/FYI treatment and mobile correction where they establish the same behavior. Extend applicable cases without a separate case-entry catalogue, duplicate proof counts or a new case-count quota. The complete [public fictional walkthroughs](https://github.com/EnVeroAI/envero-company/blob/d23be8761ec00d6efb0baebac2e392ea7a2f3d9c/platform/workspace-and-assistant/envero-staff-workspace-and-human-ai-operations.md#live-work-examples) explain the AM, ordinary, internal-company and client-firm contrasts; they are not independent hidden evaluation cases.
+Actual interaction is checked through E08. Reuse the existing [MT-01/02/07/08/10/12 source cases](#multi-topic-acceptance) for matching, permissions, repeated and concurrent intake, declined/FYI treatment and mobile correction where they establish the same behavior. Extend applicable cases without a separate case-entry catalogue, duplicate proof counts or a new case-count quota. The complete [public fictional walkthroughs](https://github.com/EnVeroAI/envero-company/blob/d23be8761ec00d6efb0baebac2e392ea7a2f3d9c/platform/workspace-and-assistant/envero-staff-workspace-and-human-ai-operations.md#live-work-examples) explain the AM, ordinary, internal-company and client-firm contrasts; they are not independent hidden evaluation cases.
 
 Enforcement and usefulness require separate evaluation. A permitted tool can produce poor advice; a good recommendation can still use an unsafe dispatch route. Both must meet the criteria for the claimed scope. Count human review errors and omissions as well as AI output. Keep detailed internal quality records separate from concise client results.
 

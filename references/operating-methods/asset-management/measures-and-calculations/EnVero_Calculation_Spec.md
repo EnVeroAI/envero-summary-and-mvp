@@ -1,4 +1,4 @@
-[Return to Monthly Review](../../../../README.md)
+[Home](../../../../README.md) · [Reference index](../../../README.md)
 
 > Reading copy of the company source. Its scope and status remain unchanged.
 
@@ -17,11 +17,11 @@ This is the cleaned calculation working draft linked to the [KPI library](<EnVer
 
 Sections of this document:
 
-- [Current rent definitions — K269](EnVero_Calculation_Spec.md#contents-current-rent-definitions-k269)
-- [Rules governing this draft](EnVero_Calculation_Spec.md#contents-rules-governing-this-draft)
-- [Formula entries](EnVero_Calculation_Spec.md#contents-formula-entries)
-- [Shared procedures retained for detailed specification](EnVero_Calculation_Spec.md#contents-shared-procedures-retained-for-detailed-specification)
-- [From a metric to an executable workflow](EnVero_Calculation_Spec.md#contents-from-a-metric-to-an-executable-workflow)
+- [Current rent definitions — K269](#contents-current-rent-definitions-k269)
+- [Rules governing this draft](#contents-rules-governing-this-draft)
+- [Formula entries](#contents-formula-entries)
+- [Shared procedures retained for detailed specification](#contents-shared-procedures-retained-for-detailed-specification)
+- [From a metric to an executable workflow](#contents-from-a-metric-to-an-executable-workflow)
 
 Formulas, by family, in the order they appear:
 
@@ -29,180 +29,180 @@ Formulas, by family, in the order they appear:
 
 | Formula | Name | Entry |
 |---|---|---|
-| F-R01 | Loss to Lease (LTL) | [Go to F-R01](EnVero_Calculation_Spec.md#f-r01) |
-| F-R02 | New-Lease Trade-Out | [Go to F-R02](EnVero_Calculation_Spec.md#f-r02) |
-| F-R02b | Renewal Trade-Out | [Go to F-R02b](EnVero_Calculation_Spec.md#f-r02b) |
-| F-R02c | Blended Trade-Out (Blended Lease Rate Change) | [Go to F-R02c](EnVero_Calculation_Spec.md#f-r02c) |
-| F-R03 | Effective Rent vs. Face Rent | [Go to F-R03](EnVero_Calculation_Spec.md#f-r03) |
-| F-R04 | Concession Burn-Off Timeline | [Go to F-R04](EnVero_Calculation_Spec.md#f-r04) |
-| F-R05 | Downward Trade-Out Rate | [Go to F-R05](EnVero_Calculation_Spec.md#f-r05) |
-| F-R05b | Downward Trade-Out Rate, Net-Effective | [Go to F-R05b](EnVero_Calculation_Spec.md#f-r05b) |
-| F-R06 | Revenue Per Available Unit (RevPAU) | [Go to F-R06](EnVero_Calculation_Spec.md#f-r06) |
-| F-R06b | RevPAU (Total Revenue Basis) — Companion | [Go to F-R06b](EnVero_Calculation_Spec.md#f-r06b) |
-| F-R07 | Same-Store NOI Growth | [Go to F-R07](EnVero_Calculation_Spec.md#f-r07) |
-| F-R08 | Ancillary Revenue per Unit | [Go to F-R08](EnVero_Calculation_Spec.md#f-r08) |
-| F-R09 | Utility Recovery Rate — verified covered period | [Go to F-R09](EnVero_Calculation_Spec.md#f-r09) |
-| F-R10 | Gross Potential Rent (GPR) | [Go to F-R10](EnVero_Calculation_Spec.md#f-r10) |
-| F-R11 | Gain-to-Lease (GTL) | [Go to F-R11](EnVero_Calculation_Spec.md#f-r11) |
-| F-R12 | Concession Burn Rate (Months to Full Burn-Off) | [Go to F-R12](EnVero_Calculation_Spec.md#f-r12) |
-| F-R13 | Rental Income Leakage (% of GPR) | [Go to F-R13](EnVero_Calculation_Spec.md#f-r13) |
-| F-R14 | Net-Effective Rent (NER) as Standalone Portfolio Metric | [Go to F-R14](EnVero_Calculation_Spec.md#f-r14) |
-| F-R15 | Other Income as % of EGI | [Go to F-R15](EnVero_Calculation_Spec.md#f-r15) |
-| F-R16 | Concession Escalation Rate | [Go to F-R16](EnVero_Calculation_Spec.md#f-r16) |
+| F-R01 | Loss to Lease (LTL) | [Go to F-R01](#f-r01) |
+| F-R02 | New-Lease Trade-Out | [Go to F-R02](#f-r02) |
+| F-R02b | Renewal Trade-Out | [Go to F-R02b](#f-r02b) |
+| F-R02c | Blended Trade-Out (Blended Lease Rate Change) | [Go to F-R02c](#f-r02c) |
+| F-R03 | Effective Rent vs. Face Rent | [Go to F-R03](#f-r03) |
+| F-R04 | Concession Burn-Off Timeline | [Go to F-R04](#f-r04) |
+| F-R05 | Downward Trade-Out Rate | [Go to F-R05](#f-r05) |
+| F-R05b | Downward Trade-Out Rate, Net-Effective | [Go to F-R05b](#f-r05b) |
+| F-R06 | Revenue Per Available Unit (RevPAU) | [Go to F-R06](#f-r06) |
+| F-R06b | RevPAU (Total Revenue Basis) — Companion | [Go to F-R06b](#f-r06b) |
+| F-R07 | Same-Store NOI Growth | [Go to F-R07](#f-r07) |
+| F-R08 | Ancillary Revenue per Unit | [Go to F-R08](#f-r08) |
+| F-R09 | Utility Recovery Rate — verified covered period | [Go to F-R09](#f-r09) |
+| F-R10 | Gross Potential Rent (GPR) | [Go to F-R10](#f-r10) |
+| F-R11 | Gain-to-Lease (GTL) | [Go to F-R11](#f-r11) |
+| F-R12 | Concession Burn Rate (Months to Full Burn-Off) | [Go to F-R12](#f-r12) |
+| F-R13 | Rental Income Leakage (% of GPR) | [Go to F-R13](#f-r13) |
+| F-R14 | Net-Effective Rent (NER) as Standalone Portfolio Metric | [Go to F-R14](#f-r14) |
+| F-R15 | Other Income as % of EGI | [Go to F-R15](#f-r15) |
+| F-R16 | Concession Escalation Rate | [Go to F-R16](#f-r16) |
 
 **Occupancy and retention: the F-O formulas (14)**
 
 | Formula | Name | Entry |
 |---|---|---|
-| F-O01 | Physical Occupancy | [Go to F-O01](EnVero_Calculation_Spec.md#f-o01) |
-| F-O02 | Economic Occupancy — explicit basis | [Go to F-O02](EnVero_Calculation_Spec.md#f-o02) |
-| F-O03 | Leased Percentage (Forward Pipeline) | [Go to F-O03](EnVero_Calculation_Spec.md#f-o03) |
-| F-O04 | Occupied-unit economic exposure: separate views | [Go to F-O04](EnVero_Calculation_Spec.md#f-o04) |
-| F-O04b | Shadow Vacancy — Forward Pipeline | [Go to F-O04b](EnVero_Calculation_Spec.md#f-o04b) |
-| F-O05 | Lease Expiration Concentration | [Go to F-O05](EnVero_Calculation_Spec.md#f-o05) |
-| F-O06 | At-Risk Revenue (90-Day Forward) | [Go to F-O06](EnVero_Calculation_Spec.md#f-o06) |
-| F-O07 | Renewal Rate | [Go to F-O07](EnVero_Calculation_Spec.md#f-o07) |
-| F-O08 | Turnover Rate: Monthly and Year to Date | [Go to F-O08](EnVero_Calculation_Spec.md#f-o08) |
-| F-O09 | Average Days Vacant (ADV) | [Go to F-O09](EnVero_Calculation_Spec.md#f-o09) |
-| F-O10 | Lead-to-Lease Conversion Rate | [Go to F-O10](EnVero_Calculation_Spec.md#f-o10) |
-| F-O11 | Leasing Team Inquiry Response Time | [Go to F-O11](EnVero_Calculation_Spec.md#f-o11) |
-| F-O12 | Pre-Leasing Depth | [Go to F-O12](EnVero_Calculation_Spec.md#f-o12) |
-| F-O13 | Lead Volume Decline Index | [Go to F-O13](EnVero_Calculation_Spec.md#f-o13) |
+| F-O01 | Physical Occupancy | [Go to F-O01](#f-o01) |
+| F-O02 | Economic Occupancy — explicit basis | [Go to F-O02](#f-o02) |
+| F-O03 | Leased Percentage (Forward Pipeline) | [Go to F-O03](#f-o03) |
+| F-O04 | Occupied-unit economic exposure: separate views | [Go to F-O04](#f-o04) |
+| F-O04b | Shadow Vacancy — Forward Pipeline | [Go to F-O04b](#f-o04b) |
+| F-O05 | Lease Expiration Concentration | [Go to F-O05](#f-o05) |
+| F-O06 | At-Risk Revenue (90-Day Forward) | [Go to F-O06](#f-o06) |
+| F-O07 | Renewal Rate | [Go to F-O07](#f-o07) |
+| F-O08 | Turnover Rate: Monthly and Year to Date | [Go to F-O08](#f-o08) |
+| F-O09 | Average Days Vacant (ADV) | [Go to F-O09](#f-o09) |
+| F-O10 | Lead-to-Lease Conversion Rate | [Go to F-O10](#f-o10) |
+| F-O11 | Leasing Team Inquiry Response Time | [Go to F-O11](#f-o11) |
+| F-O12 | Pre-Leasing Depth | [Go to F-O12](#f-o12) |
+| F-O13 | Lead Volume Decline Index | [Go to F-O13](#f-o13) |
 
 **Expense management: the F-E formulas (18)**
 
 | Formula | Name | Entry |
 |---|---|---|
-| F-E01 | NOI vs. Budget | [Go to F-E01](EnVero_Calculation_Spec.md#f-e01) |
-| F-E02 | Operating Expense Ratio (OER) | [Go to F-E02](EnVero_Calculation_Spec.md#f-e02) |
-| F-E03 | Controllable vs. Non-Controllable Expense Variance | [Go to F-E03](EnVero_Calculation_Spec.md#f-e03) |
-| F-E04 | Expense Per Unit (EPU) by Category | [Go to F-E04](EnVero_Calculation_Spec.md#f-e04) |
-| F-E05 | Work Order Close Time | [Go to F-E05](EnVero_Calculation_Spec.md#f-e05) |
-| F-E06 | Turn Cost Efficiency | [Go to F-E06](EnVero_Calculation_Spec.md#f-e06) |
-| F-E07 | Bad Debt Expense | [Go to F-E07](EnVero_Calculation_Spec.md#f-e07) |
-| F-E08 | Delinquency Rate | [Go to F-E08](EnVero_Calculation_Spec.md#f-e08) |
-| F-E09 | Delinquency Aging Curve | [Go to F-E09](EnVero_Calculation_Spec.md#f-e09) |
-| F-E09b | Delinquency 60+ Rate-of-Change | [Go to F-E09b](EnVero_Calculation_Spec.md#f-e09b) |
-| F-E10 | Rent Collection Rate | [Go to F-E10](EnVero_Calculation_Spec.md#f-e10) |
-| F-E11 | Marketing Cost per Lease | [Go to F-E11](EnVero_Calculation_Spec.md#f-e11) |
-| F-E12 | Insurance Cost per Unit | [Go to F-E12](EnVero_Calculation_Spec.md#f-e12) |
-| F-E13 | Maintenance Request Backlog Age | [Go to F-E13](EnVero_Calculation_Spec.md#f-e13) |
-| F-E14 | Collections Cure Rate | [Go to F-E14](EnVero_Calculation_Spec.md#f-e14) |
-| F-E15 | Eviction Rate and Eviction Timeline | [Go to F-E15](EnVero_Calculation_Spec.md#f-e15) |
-| F-E16 | Write-Off Rate | [Go to F-E16](EnVero_Calculation_Spec.md#f-e16) |
-| F-E17 | PM Management Fee Rate | [Go to F-E17](EnVero_Calculation_Spec.md#f-e17) |
+| F-E01 | NOI vs. Budget | [Go to F-E01](#f-e01) |
+| F-E02 | Operating Expense Ratio (OER) | [Go to F-E02](#f-e02) |
+| F-E03 | Controllable vs. Non-Controllable Expense Variance | [Go to F-E03](#f-e03) |
+| F-E04 | Expense Per Unit (EPU) by Category | [Go to F-E04](#f-e04) |
+| F-E05 | Work Order Close Time | [Go to F-E05](#f-e05) |
+| F-E06 | Turn Cost Efficiency | [Go to F-E06](#f-e06) |
+| F-E07 | Bad Debt Expense | [Go to F-E07](#f-e07) |
+| F-E08 | Delinquency Rate | [Go to F-E08](#f-e08) |
+| F-E09 | Delinquency Aging Curve | [Go to F-E09](#f-e09) |
+| F-E09b | Delinquency 60+ Rate-of-Change | [Go to F-E09b](#f-e09b) |
+| F-E10 | Rent Collection Rate | [Go to F-E10](#f-e10) |
+| F-E11 | Marketing Cost per Lease | [Go to F-E11](#f-e11) |
+| F-E12 | Insurance Cost per Unit | [Go to F-E12](#f-e12) |
+| F-E13 | Maintenance Request Backlog Age | [Go to F-E13](#f-e13) |
+| F-E14 | Collections Cure Rate | [Go to F-E14](#f-e14) |
+| F-E15 | Eviction Rate and Eviction Timeline | [Go to F-E15](#f-e15) |
+| F-E16 | Write-Off Rate | [Go to F-E16](#f-e16) |
+| F-E17 | PM Management Fee Rate | [Go to F-E17](#f-e17) |
 
 **Capital and capital expenditure: the F-C formulas (8)**
 
 | Formula | Name | Entry |
 |---|---|---|
-| F-C01 | CapEx Reserve Coverage | [Go to F-C01](EnVero_Calculation_Spec.md#f-c01) |
-| F-C02 | Reserve Runway | [Go to F-C02](EnVero_Calculation_Spec.md#f-c02) |
-| F-C03 | CapEx Burn Rate by Project | [Go to F-C03](EnVero_Calculation_Spec.md#f-c03) |
-| F-C04 | CapEx Yield | [Go to F-C04](EnVero_Calculation_Spec.md#f-c04) |
-| F-C05 | Replacement Reserve Contribution | [Go to F-C05](EnVero_Calculation_Spec.md#f-c05) |
-| F-C06 | Reserve Funding Rate | [Go to F-C06](EnVero_Calculation_Spec.md#f-c06) |
-| F-C07 | CapEx ROI by Project Type (with Control Group) | [Go to F-C07](EnVero_Calculation_Spec.md#f-c07) |
-| F-C08 | Property Condition Index (PCI Score) | [Go to F-C08](EnVero_Calculation_Spec.md#f-c08) |
+| F-C01 | CapEx Reserve Coverage | [Go to F-C01](#f-c01) |
+| F-C02 | Reserve Runway | [Go to F-C02](#f-c02) |
+| F-C03 | CapEx Burn Rate by Project | [Go to F-C03](#f-c03) |
+| F-C04 | CapEx Yield | [Go to F-C04](#f-c04) |
+| F-C05 | Replacement Reserve Contribution | [Go to F-C05](#f-c05) |
+| F-C06 | Reserve Funding Rate | [Go to F-C06](#f-c06) |
+| F-C07 | CapEx ROI by Project Type (with Control Group) | [Go to F-C07](#f-c07) |
+| F-C08 | Property Condition Index (PCI Score) | [Go to F-C08](#f-c08) |
 
 **Debt and capital stack: the F-D formulas (18)**
 
 | Formula | Name | Entry |
 |---|---|---|
-| F-D01 | DSCR | [Go to F-D01](EnVero_Calculation_Spec.md#f-d01) |
-| F-D02 | DSCR Covenant Proximity (Dual % Cushion + $ Margin) | [Go to F-D02](EnVero_Calculation_Spec.md#f-d02) |
-| F-D03 | Projected 90-Day DSCR | [Go to F-D03](EnVero_Calculation_Spec.md#f-d03) |
-| F-D04 | Debt Yield | [Go to F-D04](EnVero_Calculation_Spec.md#f-d04) |
-| F-D05 | Operating cash yield on contributed equity (historical alias: Cash-on-Cash Return) | [Go to F-D05](EnVero_Calculation_Spec.md#f-d05) |
-| F-D06 | Break-Even Occupancy | [Go to F-D06](EnVero_Calculation_Spec.md#f-d06) |
-| F-D07 | Break-Even Rent | [Go to F-D07](EnVero_Calculation_Spec.md#f-d07) |
-| F-D08 | Expense Ceiling | [Go to F-D08](EnVero_Calculation_Spec.md#f-d08) |
-| F-D09 | Loan-to-Value (LTV) | [Go to F-D09](EnVero_Calculation_Spec.md#f-d09) |
-| F-D10 | LTV Covenant Proximity | [Go to F-D10](EnVero_Calculation_Spec.md#f-d10) |
-| F-D11 | Fully Amortizing DSCR (IO Loans Only) | [Go to F-D11](EnVero_Calculation_Spec.md#f-d11) |
-| F-D12 | Interest Coverage Ratio (ICR) | [Go to F-D12](EnVero_Calculation_Spec.md#f-d12) |
-| F-D13 | Debt Yield Covenant Proximity | [Go to F-D13](EnVero_Calculation_Spec.md#f-d13) |
-| F-D14 | LTV (Current, Mark-to-Market) | [Go to F-D14](EnVero_Calculation_Spec.md#f-d14) |
-| F-D15 | Projected NOI at Maturity | [Go to F-D15](EnVero_Calculation_Spec.md#f-d15) |
-| F-D16 | Operating Covenant Compliance Checklist | [Go to F-D16](EnVero_Calculation_Spec.md#f-d16) |
-| F-D17 | Yield Maintenance / Prepayment Penalty | [Go to F-D17](EnVero_Calculation_Spec.md#f-d17) |
-| F-D18 | Covenant Days-to-Breach (Trend Extrapolation) | [Go to F-D18](EnVero_Calculation_Spec.md#f-d18) |
+| F-D01 | DSCR | [Go to F-D01](#f-d01) |
+| F-D02 | DSCR Covenant Proximity (Dual % Cushion + $ Margin) | [Go to F-D02](#f-d02) |
+| F-D03 | Projected 90-Day DSCR | [Go to F-D03](#f-d03) |
+| F-D04 | Debt Yield | [Go to F-D04](#f-d04) |
+| F-D05 | Operating cash yield on contributed equity (historical alias: Cash-on-Cash Return) | [Go to F-D05](#f-d05) |
+| F-D06 | Break-Even Occupancy | [Go to F-D06](#f-d06) |
+| F-D07 | Break-Even Rent | [Go to F-D07](#f-d07) |
+| F-D08 | Expense Ceiling | [Go to F-D08](#f-d08) |
+| F-D09 | Loan-to-Value (LTV) | [Go to F-D09](#f-d09) |
+| F-D10 | LTV Covenant Proximity | [Go to F-D10](#f-d10) |
+| F-D11 | Fully Amortizing DSCR (IO Loans Only) | [Go to F-D11](#f-d11) |
+| F-D12 | Interest Coverage Ratio (ICR) | [Go to F-D12](#f-d12) |
+| F-D13 | Debt Yield Covenant Proximity | [Go to F-D13](#f-d13) |
+| F-D14 | LTV (Current, Mark-to-Market) | [Go to F-D14](#f-d14) |
+| F-D15 | Projected NOI at Maturity | [Go to F-D15](#f-d15) |
+| F-D16 | Operating Covenant Compliance Checklist | [Go to F-D16](#f-d16) |
+| F-D17 | Yield Maintenance / Prepayment Penalty | [Go to F-D17](#f-d17) |
+| F-D18 | Covenant Days-to-Breach (Trend Extrapolation) | [Go to F-D18](#f-d18) |
 
 **Portfolio-level aggregates: the F-P formulas (17)**
 
 | Formula | Name | Entry |
 |---|---|---|
-| F-P01 | Portfolio RevPAU | [Go to F-P01](EnVero_Calculation_Spec.md#f-p01) |
-| F-P02 | MOIC (Per Asset and Portfolio) | [Go to F-P02](EnVero_Calculation_Spec.md#f-p02) |
-| F-P03 | IRR (Per Asset and Portfolio) | [Go to F-P03](EnVero_Calculation_Spec.md#f-p03) |
-| F-P04 | Portfolio DSCR Risk Distribution | [Go to F-P04](EnVero_Calculation_Spec.md#f-p04) |
-| F-P05 | Yield on Cost | [Go to F-P05](EnVero_Calculation_Spec.md#f-p05) |
-| F-P06 | Implied Cap Rate | [Go to F-P06](EnVero_Calculation_Spec.md#f-p06) |
-| F-P07 | Cash flow after debt service and stated reserves (historical alias: CFADS) | [Go to F-P07](EnVero_Calculation_Spec.md#f-p07) |
-| F-P08 | Preferred Return Coverage | [Go to F-P08](EnVero_Calculation_Spec.md#f-p08) |
-| F-P09 | GP/LP Distribution Coverage Ratio | [Go to F-P09](EnVero_Calculation_Spec.md#f-p09) |
-| F-P10 | LP Equity Multiple Bridge / Attribution | [Go to F-P10](EnVero_Calculation_Spec.md#f-p10) |
-| F-P11 | LP Cumulative Unpaid Preferred Balance | [Go to F-P11](EnVero_Calculation_Spec.md#f-p11) |
-| F-P12 | Waterfall / Promote Position Tracker | [Go to F-P12](EnVero_Calculation_Spec.md#f-p12) |
-| F-P13 | Capital Call vs. Distribution Ratio | [Go to F-P13](EnVero_Calculation_Spec.md#f-p13) |
-| F-P14 | LP Reporting Package Completeness Rate | [Go to F-P14](EnVero_Calculation_Spec.md#f-p14) |
-| F-P15 | Underwriting Variance Analysis | [Go to F-P15](EnVero_Calculation_Spec.md#f-p15) |
-| F-P16 | Portfolio Debt Maturity Ladder | [Go to F-P16](EnVero_Calculation_Spec.md#f-p16) |
-| F-P17 | Portfolio Same-Store NOI Growth | [Go to F-P17](EnVero_Calculation_Spec.md#f-p17) |
+| F-P01 | Portfolio RevPAU | [Go to F-P01](#f-p01) |
+| F-P02 | MOIC (Per Asset and Portfolio) | [Go to F-P02](#f-p02) |
+| F-P03 | IRR (Per Asset and Portfolio) | [Go to F-P03](#f-p03) |
+| F-P04 | Portfolio DSCR Risk Distribution | [Go to F-P04](#f-p04) |
+| F-P05 | Yield on Cost | [Go to F-P05](#f-p05) |
+| F-P06 | Implied Cap Rate | [Go to F-P06](#f-p06) |
+| F-P07 | Cash flow after debt service and stated reserves (historical alias: CFADS) | [Go to F-P07](#f-p07) |
+| F-P08 | Preferred Return Coverage | [Go to F-P08](#f-p08) |
+| F-P09 | GP/LP Distribution Coverage Ratio | [Go to F-P09](#f-p09) |
+| F-P10 | LP Equity Multiple Bridge / Attribution | [Go to F-P10](#f-p10) |
+| F-P11 | LP Cumulative Unpaid Preferred Balance | [Go to F-P11](#f-p11) |
+| F-P12 | Waterfall / Promote Position Tracker | [Go to F-P12](#f-p12) |
+| F-P13 | Capital Call vs. Distribution Ratio | [Go to F-P13](#f-p13) |
+| F-P14 | LP Reporting Package Completeness Rate | [Go to F-P14](#f-p14) |
+| F-P15 | Underwriting Variance Analysis | [Go to F-P15](#f-p15) |
+| F-P16 | Portfolio Debt Maturity Ladder | [Go to F-P16](#f-p16) |
+| F-P17 | Portfolio Same-Store NOI Growth | [Go to F-P17](#f-p17) |
 
 **Vendor management and procurement: the F-V formulas (3)**
 
 | Formula | Name | Entry |
 |---|---|---|
-| F-V01 | Contract Renewal Proximity | [Go to F-V01](EnVero_Calculation_Spec.md#f-v01) |
-| F-V02 | Vendor Billing Compliance Rate | [Go to F-V02](EnVero_Calculation_Spec.md#f-v02) |
-| F-V03 | PM Report Delivery Cycle Time | [Go to F-V03](EnVero_Calculation_Spec.md#f-v03) |
+| F-V01 | Contract Renewal Proximity | [Go to F-V01](#f-v01) |
+| F-V02 | Vendor Billing Compliance Rate | [Go to F-V02](#f-v02) |
+| F-V03 | PM Report Delivery Cycle Time | [Go to F-V03](#f-v03) |
 
 **Compliance and regulatory: the F-L formulas (4)**
 
 | Formula | Name | Entry |
 |---|---|---|
-| F-L01 | Open Regulatory Violation Count | [Go to F-L01](EnVero_Calculation_Spec.md#f-l01) |
-| F-L02 | License & Permit Expiration Proximity | [Go to F-L02](EnVero_Calculation_Spec.md#f-l02) |
-| F-L03 | LIHTC Compliance Rate | [Go to F-L03](EnVero_Calculation_Spec.md#f-l03) |
-| F-L04 | Insurance Adequacy & Renewal Calendar | [Go to F-L04](EnVero_Calculation_Spec.md#f-l04) |
+| F-L01 | Open Regulatory Violation Count | [Go to F-L01](#f-l01) |
+| F-L02 | License & Permit Expiration Proximity | [Go to F-L02](#f-l02) |
+| F-L03 | LIHTC Compliance Rate | [Go to F-L03](#f-l03) |
+| F-L04 | Insurance Adequacy & Renewal Calendar | [Go to F-L04](#f-l04) |
 
 **Market intelligence: the F-M formulas (4)**
 
 | Formula | Name | Entry |
 |---|---|---|
-| F-M01 | Comp Set Rent Premium / Discount | [Go to F-M01](EnVero_Calculation_Spec.md#f-m01) |
-| F-M02 | Submarket Absorption Rate vs. New Supply | [Go to F-M02](EnVero_Calculation_Spec.md#f-m02) |
-| F-M03 | Competitive Concession Spread | [Go to F-M03](EnVero_Calculation_Spec.md#f-m03) |
-| F-M04 | Net-Effective Rent Comp Delta | [Go to F-M04](EnVero_Calculation_Spec.md#f-m04) |
+| F-M01 | Comp Set Rent Premium / Discount | [Go to F-M01](#f-m01) |
+| F-M02 | Submarket Absorption Rate vs. New Supply | [Go to F-M02](#f-m02) |
+| F-M03 | Competitive Concession Spread | [Go to F-M03](#f-m03) |
+| F-M04 | Net-Effective Rent Comp Delta | [Go to F-M04](#f-m04) |
 
 **Environmental, social and governance, and operational resilience: the F-G formulas (1)**
 
 | Formula | Name | Entry |
 |---|---|---|
-| F-G01 | Energy Use Intensity (EUI) | [Go to F-G01](EnVero_Calculation_Spec.md#f-g01) |
+| F-G01 | Energy Use Intensity (EUI) | [Go to F-G01](#f-g01) |
 
 **Scenarios: the F-S formulas (3)**
 
 | Formula | Name | Entry |
 |---|---|---|
-| F-S01 | Worst-Case Scenario DSCR | [Go to F-S01](EnVero_Calculation_Spec.md#f-s01) |
-| F-S02 | Rate Scenario DSCR (Floating-Rate Assets Only) | [Go to F-S02](EnVero_Calculation_Spec.md#f-s02) |
-| F-S03 | Defeasance / Prepayment Cost Estimate | [Go to F-S03](EnVero_Calculation_Spec.md#f-s03) |
+| F-S01 | Worst-Case Scenario DSCR | [Go to F-S01](#f-s01) |
+| F-S02 | Rate Scenario DSCR (Floating-Rate Assets Only) | [Go to F-S02](#f-s02) |
+| F-S03 | Defeasance / Prepayment Cost Estimate | [Go to F-S03](#f-s03) |
 
 **Fund administration: the F-FA formulas (9)**
 
 | Formula | Name | Entry |
 |---|---|---|
-| F-FA01 | Distribution Waterfall Execution | [Go to F-FA01](EnVero_Calculation_Spec.md#f-fa01) |
-| F-FA01-A | European / whole-fund cascade | [Go to F-FA01-A](EnVero_Calculation_Spec.md#f-fa01-a) |
-| F-FA01-B | American / deal-by-deal cascade | [Go to F-FA01-B](EnVero_Calculation_Spec.md#f-fa01-b) |
-| F-FA02 | Preferred-Return Accrual Schedule | [Go to F-FA02](EnVero_Calculation_Spec.md#f-fa02) |
-| F-FA03 | Capital-Account Roll-Forward | [Go to F-FA03](EnVero_Calculation_Spec.md#f-fa03) |
-| F-FA04 | Capital-Call Pro-Rata Allocation | [Go to F-FA04](EnVero_Calculation_Spec.md#f-fa04) |
-| F-FA05 | Tax Allocation (K-1 Inputs) | [Go to F-FA05](EnVero_Calculation_Spec.md#f-fa05) |
-| F-FA06 | Clawback (GP-Promote True-Up at Wind-Down) | [Go to F-FA06](EnVero_Calculation_Spec.md#f-fa06) |
-| F-FA07 | Return Metrics (DPI, RVPI, TVPI, net/gross LP IRR & MOIC) | [Go to F-FA07](EnVero_Calculation_Spec.md#f-fa07) |
+| F-FA01 | Distribution Waterfall Execution | [Go to F-FA01](#f-fa01) |
+| F-FA01-A | European / whole-fund cascade | [Go to F-FA01-A](#f-fa01-a) |
+| F-FA01-B | American / deal-by-deal cascade | [Go to F-FA01-B](#f-fa01-b) |
+| F-FA02 | Preferred-Return Accrual Schedule | [Go to F-FA02](#f-fa02) |
+| F-FA03 | Capital-Account Roll-Forward | [Go to F-FA03](#f-fa03) |
+| F-FA04 | Capital-Call Pro-Rata Allocation | [Go to F-FA04](#f-fa04) |
+| F-FA05 | Tax Allocation (K-1 Inputs) | [Go to F-FA05](#f-fa05) |
+| F-FA06 | Clawback (GP-Promote True-Up at Wind-Down) | [Go to F-FA06](#f-fa06) |
+| F-FA07 | Return Metrics (DPI, RVPI, TVPI, net/gross LP IRR & MOIC) | [Go to F-FA07](#f-fa07) |
 
 <a id="contents-current-rent-definitions-k269"></a>
 ## Current rent definitions — K269
@@ -215,7 +215,7 @@ The statement's market potential is a reported figure, not independent proof of 
 
 **Review depth and phasing:** K270 retains deeper revenue/collections bridges when useful and readily supported; do not force full reconstruction every routine month. K271 defers comprehensive cross-property account mapping; preserve native categories and flag noncomparability now. K272 keeps reported NOI separate from supported analytical adjustments. K273 retains category review and targeted ledger expansion. K274 starts with lightweight supported market comparisons and retains fuller benchmarking for later. Cash timing/alerts follow K267–K268 and the linked service component. These choices do not make missing support zero or excuse material unexplained differences.
 
-**K292–K297 update, 7 October:** Exact scoped rulings (original reference outside this batch: `../_control/lease-economics-answers-2026-10-07.json`) approve the linked concession views, documented strategy spot checks and required physical/economic occupancy comparison. [F-R06](EnVero_Calculation_Spec.md#f-r06) owns the corrected no-double-vacancy calculation. K403 now selects income basis as the primary [F-O02](EnVero_Calculation_Spec.md#f-o02) view; client source/account mapping remains a gate. Offline fixture evidence (original reference outside this batch: `../_control/lease-economics-formula-checks-2026-10-07.json`) checks selected expressions and guards, not an operating engine.
+**K292–K297 update, 7 October:** Exact scoped rulings (original reference outside this batch: `../_control/lease-economics-answers-2026-10-07.json`) approve the linked concession views, documented strategy spot checks and required physical/economic occupancy comparison. [F-R06](#f-r06) owns the corrected no-double-vacancy calculation. K403 now selects income basis as the primary [F-O02](#f-o02) view; client source/account mapping remains a gate. Offline fixture evidence (original reference outside this batch: `../_control/lease-economics-formula-checks-2026-10-07.json`) checks selected expressions and guards, not an operating engine.
 
 **K298–K306 update, 7 October:** The renewal/marketing rulings (original reference outside this batch: `../_control/leasing-retention-answers-2026-10-07.json`) settle matched renewal cohorts, the current expiration rule and calendar and lag-aware marketing outcomes. F-O05/F-O07/F-O10 below own the method requirements; exact input/calculation tests remain. K299 requires the dedicated trade-out section (original reference outside this batch: `LEASING-RETENTION-REVIEW.md#dedicated-lease-trade-out-section`); its additional conventions are still proposed.
 
