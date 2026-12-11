@@ -29,7 +29,7 @@ Other links are optional detail. You can leave them for later; if you follow one
 
 </details>
 
-**Status and access:** this is a private design and review collection. The approved plan describes intended work, dependencies and conditional later capabilities; it is not a claim that the whole system operates today. The complete plan includes internal supplier and budget material. [About the collection and its sources](ABOUT.md).
+**Status and access:** this is a publicly readable design and review collection. The approved plan describes intended work, dependencies and conditional later capabilities; it is not a claim that the whole system operates today. The complete plan includes internal supplier and budget material. [About the collection and its sources](ABOUT.md).
 
 <a id="company-visual-route"></a>
 <a id="company-whole-company"></a>
