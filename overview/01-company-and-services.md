@@ -1,6 +1,10 @@
 # 1. What EnVero does and how the parts connect
 
-[Home](../README.md) · [Index](../INDEX.md) · [Visual guide](../visual-guide/README.md) · [Overview contents](README.md) · [Previous](README.md) · [Next](02-company-brain.md)
+**Chapter 1 of 10 · The company and first application**
+
+**[Continue → 2. The Company Brain: what it provides](02-company-brain.md)**
+
+[← Previous: Opening](README.md) · [Reading home](../README.md)
 <a id="product-section-1"></a>
 
 <!-- approved-section-1:start -->
@@ -176,4 +180,8 @@ People should be able to ask questions, delegate work and use capabilities direc
 
 ---
 
-[Home](../README.md) · [Index](../INDEX.md) · [Visual guide](../visual-guide/README.md) · [Overview contents](README.md) · [Previous](README.md) · [Next](02-company-brain.md)
+**Chapter 1 of 10 · The company and first application**
+
+**[Continue → 2. The Company Brain: what it provides](02-company-brain.md)**
+
+[← Previous: Opening](README.md) · [Reading home](../README.md)

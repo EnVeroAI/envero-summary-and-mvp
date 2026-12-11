@@ -1,6 +1,10 @@
 # 9. The complete professional scope retained beyond the first release
 
-[Home](../README.md) · [Index](../INDEX.md) · [Visual guide](../visual-guide/README.md) · [Overview contents](README.md) · [Previous](08-cost-and-timing.md) · [Next](10-open-decisions.md)
+**Chapter 9 of 10 · Delivery detail and open decisions**
+
+**[Continue → 10. What remains uncertain—and the decisions that matter](10-open-decisions.md)**
+
+[← Previous: 8. Supported cost and timing](08-cost-and-timing.md) · [Reading home](../README.md)
 <a id="product-section-9"></a>
 
 <!-- approved-section-9:start -->
@@ -295,4 +299,8 @@ Reuse is an operating result to demonstrate. A second firm should show which par
 
 ---
 
-[Home](../README.md) · [Index](../INDEX.md) · [Visual guide](../visual-guide/README.md) · [Overview contents](README.md) · [Previous](08-cost-and-timing.md) · [Next](10-open-decisions.md)
+**Chapter 9 of 10 · Delivery detail and open decisions**
+
+**[Continue → 10. What remains uncertain—and the decisions that matter](10-open-decisions.md)**
+
+[← Previous: 8. Supported cost and timing](08-cost-and-timing.md) · [Reading home](../README.md)

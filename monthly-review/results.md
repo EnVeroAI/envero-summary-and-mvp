@@ -1,8 +1,13 @@
 # Monthly results, outlook and follow-through
 
-[Home](../README.md) · [Index](../INDEX.md) · [Visual guide](../visual-guide/README.md) · [Monthly Review contents](README.md) · [Previous](analysis.md)
+**Optional Monthly Review detail · Page 5 of 5**
 
-**On this page**
+This final method explains reporting, decisions and continuing work.
+
+[← Previous: Analysis and investigation — complete method](analysis.md) · [Reading home](../README.md) · [Return to chapter 5](../overview/05-monthly-review-first.md)
+
+<details>
+<summary>On this page — jump to a section</summary>
 
 - [Start with useful information for each recipient](#start-with-useful-information-for-each-recipient)
 - [Assemble comparable property and portfolio performance](#assemble-comparable-property-and-portfolio-performance)
@@ -15,6 +20,8 @@
 - [Send the monthly report and follow up on unfinished work](#send-the-monthly-report-and-follow-up-on-unfinished-work)
 - [Information and acceptance requirements](#information-and-acceptance-requirements)
 - [Sources, standing and remaining dependencies](#sources-standing-and-remaining-dependencies)
+
+</details>
 
 <a id="monthly-results"></a>
 
@@ -567,4 +574,8 @@ The next substantive step is Matthew's review of the proposed connected method a
 
 ---
 
-[Home](../README.md) · [Index](../INDEX.md) · [Visual guide](../visual-guide/README.md) · [Monthly Review contents](README.md) · [Previous](analysis.md)
+**Optional Monthly Review detail · Page 5 of 5**
+
+**You have finished the Monthly Review detail.**
+
+[← Previous: Analysis and investigation — complete method](analysis.md) · [Reading home](../README.md) · [Return to chapter 5](../overview/05-monthly-review-first.md)

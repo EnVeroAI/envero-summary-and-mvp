@@ -1,6 +1,10 @@
 # 6. What Brad proposes—and what his assessment establishes
 
-[Home](../README.md) · [Index](../INDEX.md) · [Visual guide](../visual-guide/README.md) · [Overview contents](README.md) · [Previous](05-monthly-review-first.md) · [Next](07-implementation-and-proof.md)
+**Chapter 6 of 10 · Delivery detail and open decisions**
+
+**[Continue → 7. Implementation, proof and the work ahead](07-implementation-and-proof.md)**
+
+[← Previous: 5. Monthly Review first: the repository’s minimum viable product](05-monthly-review-first.md) · [Reading home](../README.md)
 <a id="product-section-6"></a>
 
 <!-- approved-section-6:start -->
@@ -51,4 +55,8 @@ The earlier November 9–10 AI assessments reached a compatible broad conclusion
 
 ---
 
-[Home](../README.md) · [Index](../INDEX.md) · [Visual guide](../visual-guide/README.md) · [Overview contents](README.md) · [Previous](05-monthly-review-first.md) · [Next](07-implementation-and-proof.md)
+**Chapter 6 of 10 · Delivery detail and open decisions**
+
+**[Continue → 7. Implementation, proof and the work ahead](07-implementation-and-proof.md)**
+
+[← Previous: 5. Monthly Review first: the repository’s minimum viable product](05-monthly-review-first.md) · [Reading home](../README.md)

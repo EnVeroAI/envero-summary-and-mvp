@@ -1,8 +1,13 @@
 # Monthly financial analysis and investigation
 
-[Home](../README.md) · [Index](../INDEX.md) · [Visual guide](../visual-guide/README.md) · [Monthly Review contents](README.md) · [Previous](report.md) · [Next](results.md)
+**Optional Monthly Review detail · Page 4 of 5**
 
-**On this page**
+**[Continue → Results and follow-through — complete method](results.md)**
+
+[← Previous: The monthly report](report.md) · [Reading home](../README.md) · [Return to chapter 5](../overview/05-monthly-review-first.md)
+
+<details>
+<summary>On this page — jump to a section</summary>
 
 - [What the monthly review covers](#what-the-monthly-review-covers)
 - [Start with the connected method](#start-with-the-connected-method)
@@ -26,6 +31,8 @@
 - [Builder acceptance cases to specify](#builder-acceptance-cases-to-specify)
 - [Information to deliver and the conditions for finishing](#information-to-deliver-and-the-conditions-for-finishing)
 - [Source contributions and receiving](#source-contributions-and-receiving)
+
+</details>
 
 <a id="monthly-analysis"></a>
 
@@ -944,4 +951,8 @@ The [full 36-answer continuation](https://github.com/EnVeroAI/envero-company/blo
 
 ---
 
-[Home](../README.md) · [Index](../INDEX.md) · [Visual guide](../visual-guide/README.md) · [Monthly Review contents](README.md) · [Previous](report.md) · [Next](results.md)
+**Optional Monthly Review detail · Page 4 of 5**
+
+**[Continue → Results and follow-through — complete method](results.md)**
+
+[← Previous: The monthly report](report.md) · [Reading home](../README.md) · [Return to chapter 5](../overview/05-monthly-review-first.md)

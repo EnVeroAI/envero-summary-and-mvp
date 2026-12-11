@@ -1,9 +1,13 @@
 # EnVero overview and product plan
 
-[Home](../README.md) · [Index](../INDEX.md) · [Visual guide](../visual-guide/README.md) · [Overview contents](README.md) · [Next](01-company-and-services.md)
+**Opening · followed by ten chapters**
+
+**[Continue → 1. What EnVero does and how the parts connect](01-company-and-services.md)**
+
+[Reading home](../README.md)
 <a id="product-map"></a>
 
-This is the full reviewed Product Map, MVP and Build Plan, arranged into ten chapters. The approved wording is preserved. Diagrams and their explanations sit beside the subjects they clarify. Read chapters 1–4 for the company and working experience; continue through the delivery plan when you want that detail.
+**Begin here.** Read the opening and picture below, then use **Continue** at the bottom to start chapter 1. The ten chapters follow the approved reading order. Chapters 1–5 explain the company, how people use the system and Monthly Review as its first application. Chapters 6–10 explain delivery, cost, wider scope and open decisions. You can pause after chapter 5 and return for the delivery detail.
 
 ## Opening
 
@@ -14,7 +18,8 @@ The first software delivery is **Monthly Review, supported by the parts of the o
 
 <!-- approved-opening:end -->
 
-## Choose a chapter
+<details>
+<summary>Chapter list — use this when returning to a particular subject</summary>
 
 | Chapter | What it explains |
 |---|---|
@@ -28,6 +33,8 @@ The first software delivery is **Monthly Review, supported by the parts of the o
 | [8. Supported cost and timing](08-cost-and-timing.md) | The approved discussion of costs, timing, assumptions and comparisons. |
 | [9. The complete professional scope retained beyond the first release](09-wider-professional-scope.md) | Professional responsibilities and conditional expansion beyond the first release. |
 | [10. What remains uncertain—and the decisions that matter](10-open-decisions.md) | Open uncertainties and the decisions that still matter. |
+
+</details>
 
 **Reading scope:** the complete plan includes internal supplier assessments, budget assumptions and conditional later work. The wider design does not establish that all capabilities are implemented or included in Monthly Review.
 
@@ -48,8 +55,10 @@ flowchart TD
 
 This is a relationship map, not a build schedule: Monthly Review does not wait for every Discovery, Knowledge-to-Software, Studio or platform capability to be completed. Later work depends on its actual scope, readiness and authority. The diagram explains the [parts and connections](01-company-and-services.md#product-section-1), [shared platform](03-ai-workforce-and-platform.md#product-section-3), [Monthly Review scope](05-monthly-review-first.md#product-section-5), [implementation and proof](07-implementation-and-proof.md#product-section-7) and [conditional wider responsibilities](09-wider-professional-scope.md#product-section-9) in the unchanged chapters.
 
-[Back to the monthly picture](../monthly-review/README.md#monthly-whole-picture) · [Product-plan contents](#product-map)
-
 ---
 
-[Home](../README.md) · [Index](../INDEX.md) · [Visual guide](../visual-guide/README.md) · [Overview contents](README.md) · [Next](01-company-and-services.md)
+**Opening · followed by ten chapters**
+
+**[Continue → 1. What EnVero does and how the parts connect](01-company-and-services.md)**
+
+[Reading home](../README.md)

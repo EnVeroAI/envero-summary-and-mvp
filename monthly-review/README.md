@@ -1,6 +1,10 @@
 # Monthly Review — the first application
 
-[Home](../README.md) · [Index](../INDEX.md) · [Visual guide](../visual-guide/README.md) · [Monthly Review contents](README.md) · [Next](mvp.md)
+**Optional Monthly Review detail · Page 1 of 5**
+
+**[Continue → MVP scope and continuing action](mvp.md)**
+
+[Reading home](../README.md) · [Return to chapter 5](../overview/05-monthly-review-first.md)
 Monthly Review is the first software delivery in the wider EnVero plan. It brings together records, analysis, review, reporting and continuing action. Start here to understand the cycle, then choose the scope, report or complete professional method.
 
 **Status:** the two monthly methods remain proposed for Matthew’s substantive review and are not qualified in operation.
@@ -106,4 +110,8 @@ If a correction is promised but has not appeared in the records, the case remain
 
 ---
 
-[Home](../README.md) · [Index](../INDEX.md) · [Visual guide](../visual-guide/README.md) · [Monthly Review contents](README.md) · [Next](mvp.md)
+**Optional Monthly Review detail · Page 1 of 5**
+
+**[Continue → MVP scope and continuing action](mvp.md)**
+
+[Reading home](../README.md) · [Return to chapter 5](../overview/05-monthly-review-first.md)

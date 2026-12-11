@@ -1,6 +1,10 @@
 # 2. The Company Brain: what it provides
 
-[Home](../README.md) · [Index](../INDEX.md) · [Visual guide](../visual-guide/README.md) · [Overview contents](README.md) · [Previous](01-company-and-services.md) · [Next](03-ai-workforce-and-platform.md)
+**Chapter 2 of 10 · The company and first application**
+
+**[Continue → 3. The AI workforce and shared platform](03-ai-workforce-and-platform.md)**
+
+[← Previous: 1. What EnVero does and how the parts connect](01-company-and-services.md) · [Reading home](../README.md)
 <a id="product-section-2"></a>
 
 <!-- approved-section-2:start -->
@@ -137,4 +141,8 @@ A favorable result does not automatically prove that EnVero caused it. Wider reu
 
 ---
 
-[Home](../README.md) · [Index](../INDEX.md) · [Visual guide](../visual-guide/README.md) · [Overview contents](README.md) · [Previous](01-company-and-services.md) · [Next](03-ai-workforce-and-platform.md)
+**Chapter 2 of 10 · The company and first application**
+
+**[Continue → 3. The AI workforce and shared platform](03-ai-workforce-and-platform.md)**
+
+[← Previous: 1. What EnVero does and how the parts connect](01-company-and-services.md) · [Reading home](../README.md)

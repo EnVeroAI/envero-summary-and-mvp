@@ -1,6 +1,6 @@
 # Complete reading index
 
-[Home](README.md) · [Index](INDEX.md) · [Visual guide](visual-guide/README.md)
+[Reading home](README.md) · [Return to the main reading route](overview/README.md)
 Start with [EnVero’s company overview](overview/01-company-and-services.md). This index gives direct access to the full collection; the [visual guide](visual-guide/README.md) provides a diagram-led route.
 
 ## EnVero overview and product plan
@@ -38,4 +38,4 @@ Start with [EnVero’s company overview](overview/01-company-and-services.md). T
 
 ---
 
-[Home](README.md) · [Index](INDEX.md) · [Visual guide](visual-guide/README.md)
+[Reading home](README.md) · [Return to the main reading route](overview/README.md)

@@ -1,6 +1,10 @@
 # 8. Supported cost and timing
 
-[Home](../README.md) · [Index](../INDEX.md) · [Visual guide](../visual-guide/README.md) · [Overview contents](README.md) · [Previous](07-implementation-and-proof.md) · [Next](09-wider-professional-scope.md)
+**Chapter 8 of 10 · Delivery detail and open decisions**
+
+**[Continue → 9. The complete professional scope retained beyond the first release](09-wider-professional-scope.md)**
+
+[← Previous: 7. Implementation, proof and the work ahead](07-implementation-and-proof.md) · [Reading home](../README.md)
 <a id="product-section-8"></a>
 
 <!-- approved-section-8:start -->
@@ -168,4 +172,8 @@ The later model also gives conditional first-firm costs of $40,800 for an adjace
 
 ---
 
-[Home](../README.md) · [Index](../INDEX.md) · [Visual guide](../visual-guide/README.md) · [Overview contents](README.md) · [Previous](07-implementation-and-proof.md) · [Next](09-wider-professional-scope.md)
+**Chapter 8 of 10 · Delivery detail and open decisions**
+
+**[Continue → 9. The complete professional scope retained beyond the first release](09-wider-professional-scope.md)**
+
+[← Previous: 7. Implementation, proof and the work ahead](07-implementation-and-proof.md) · [Reading home](../README.md)

@@ -1,6 +1,10 @@
 # 3. The AI workforce and shared platform
 
-[Home](../README.md) · [Index](../INDEX.md) · [Visual guide](../visual-guide/README.md) · [Overview contents](README.md) · [Previous](02-company-brain.md) · [Next](04-working-experience.md)
+**Chapter 3 of 10 · The company and first application**
+
+**[Continue → 4. What users experience](04-working-experience.md)**
+
+[← Previous: 2. The Company Brain: what it provides](02-company-brain.md) · [Reading home](../README.md)
 <a id="product-section-3"></a>
 
 <!-- approved-section-3:start -->
@@ -173,4 +177,8 @@ The Company Brain should preserve why a decision was made and what was known at 
 
 ---
 
-[Home](../README.md) · [Index](../INDEX.md) · [Visual guide](../visual-guide/README.md) · [Overview contents](README.md) · [Previous](02-company-brain.md) · [Next](04-working-experience.md)
+**Chapter 3 of 10 · The company and first application**
+
+**[Continue → 4. What users experience](04-working-experience.md)**
+
+[← Previous: 2. The Company Brain: what it provides](02-company-brain.md) · [Reading home](../README.md)

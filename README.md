@@ -2,24 +2,32 @@
 
 EnVero is an asset-management firm developing a service business around its own AI workforce. It brings together professional knowledge, people, information and software to carry agreed responsibilities through recommendations, action and checked results.
 
-**Start with the company and the bigger picture.** The linked overview is the full text Matthew reviewed, now divided into focused chapters. Monthly Review is the first application of that wider design.
+The aim is to help people carry work from evidence and analysis through decisions, permitted action and checked results. This reading collection explains the bigger picture first, then Monthly Review as the first application of that design.
 
 <a id="choose-what-to-read"></a>
 <a id="product-map"></a>
 
-## Choose your reading path
+## Start here
 
-| Start here | What you will find |
+### [Start reading → EnVero’s purpose and plan](overview/README.md)
+
+**New to GitHub?** Treat this as a small online book. Read the page, then click **Continue** at the bottom. Each chapter tells you where you are and names the next chapter. You do not need to use the file list, download anything or open the code controls.
+
+The route is **Opening → company and services → Company Brain → AI workforce → working experience → Monthly Review → delivery details and open decisions.** The approved opening and all ten chapters remain in their original order. Diagrams appear beside the text they explain.
+
+Other links are optional detail. You can leave them for later; if you follow one, your browser’s **Back** button returns to where you were reading.
+
+<details>
+<summary>Returning readers: index, diagrams and Monthly Review detail</summary>
+
+| Find something specific | What it contains |
 |---|---|
-| **[EnVero overview and product plan](overview/README.md)** | The company, its services, Company Brain, AI workforce, working experience and delivery plan—in ten chapters |
-| **[What EnVero does and how its parts connect](overview/01-company-and-services.md)** | A direct starting point for the purpose, customer value, eight connected areas and overall company map |
-| **[Visual guide](visual-guide/README.md)** | The bigger picture and connected diagrams, each linked to its explanation and relevant chapter |
-| **[Monthly Review: the first application](monthly-review/README.md)** | The MVP, monthly report, complete analysis method and continuing follow-through |
-| **[Complete reading index](INDEX.md)** | Every chapter and method, organized by subject, with a short explanation of what to read |
+| [Complete reading index](INDEX.md) | Every chapter and method, with a short explanation |
+| [Visual guide](visual-guide/README.md) | All the diagrams, linked to their explanations |
+| [Monthly Review](monthly-review/README.md) | MVP scope, monthly report and the two full professional methods |
+| [Opening and chapter list](overview/README.md#product-map) | The approved plan’s opening and ten chapters |
 
-## A useful first route
-
-Read [the company overview](overview/01-company-and-services.md), then [the Company Brain](overview/02-company-brain.md), [the AI workforce and shared platform](overview/03-ai-workforce-and-platform.md), and [what users experience](overview/04-working-experience.md). Use [the visual guide](visual-guide/README.md) alongside them. Continue to [Monthly Review](monthly-review/README.md) when you want to see how the design applies to the first product.
+</details>
 
 **Status and access:** this is a private design and review collection. The approved plan describes intended work, dependencies and conditional later capabilities; it is not a claim that the whole system operates today. The complete plan includes internal supplier and budget material. [About the collection and its sources](ABOUT.md).
 
@@ -27,4 +35,9 @@ Read [the company overview](overview/01-company-and-services.md), then [the Comp
 <a id="company-whole-company"></a>
 <a id="monthly-whole-picture"></a>
 
-Earlier links: [company visual route](visual-guide/README.md) · [whole-company map](overview/01-company-and-services.md#company-whole-company) · [monthly picture](monthly-review/README.md#monthly-whole-picture).
+<details>
+<summary>Earlier diagram bookmarks</summary>
+
+[Company visual route](visual-guide/README.md) · [Whole-company map](overview/01-company-and-services.md#company-whole-company) · [Monthly picture](monthly-review/README.md#monthly-whole-picture).
+
+</details>

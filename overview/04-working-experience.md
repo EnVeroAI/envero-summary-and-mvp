@@ -1,6 +1,10 @@
 # 4. What users experience
 
-[Home](../README.md) · [Index](../INDEX.md) · [Visual guide](../visual-guide/README.md) · [Overview contents](README.md) · [Previous](03-ai-workforce-and-platform.md) · [Next](05-monthly-review-first.md)
+**Chapter 4 of 10 · The company and first application**
+
+**[Continue → 5. Monthly Review first: the repository’s minimum viable product](05-monthly-review-first.md)**
+
+[← Previous: 3. The AI workforce and shared platform](03-ai-workforce-and-platform.md) · [Reading home](../README.md)
 <a id="product-section-4"></a>
 
 <!-- approved-section-4:start -->
@@ -140,4 +144,8 @@ This is how a reusable foundation can fit a firm’s needs without treating ever
 
 ---
 
-[Home](../README.md) · [Index](../INDEX.md) · [Visual guide](../visual-guide/README.md) · [Overview contents](README.md) · [Previous](03-ai-workforce-and-platform.md) · [Next](05-monthly-review-first.md)
+**Chapter 4 of 10 · The company and first application**
+
+**[Continue → 5. Monthly Review first: the repository’s minimum viable product](05-monthly-review-first.md)**
+
+[← Previous: 3. The AI workforce and shared platform](03-ai-workforce-and-platform.md) · [Reading home](../README.md)

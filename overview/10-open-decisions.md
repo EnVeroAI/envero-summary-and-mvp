@@ -1,6 +1,10 @@
 # 10. What remains uncertain—and the decisions that matter
 
-[Home](../README.md) · [Index](../INDEX.md) · [Visual guide](../visual-guide/README.md) · [Overview contents](README.md) · [Previous](09-wider-professional-scope.md)
+**Chapter 10 of 10 · Delivery detail and open decisions**
+
+This final chapter sets out the remaining uncertainties and decisions.
+
+[← Previous: 9. The complete professional scope retained beyond the first release](09-wider-professional-scope.md) · [Reading home](../README.md)
 <a id="product-section-10"></a>
 
 <!-- approved-section-10:start -->
@@ -54,4 +58,10 @@ No further decision about **Monthly Review first** or the approved whole-company
 
 ---
 
-[Home](../README.md) · [Index](../INDEX.md) · [Visual guide](../visual-guide/README.md) · [Overview contents](README.md) · [Previous](09-wider-professional-scope.md)
+**Chapter 10 of 10 · Delivery detail and open decisions**
+
+**You have reached the end of the ten-chapter overview.**
+
+Optional next reading: [Monthly Review scope, report and full methods](../monthly-review/README.md).
+
+[← Previous: 9. The complete professional scope retained beyond the first release](09-wider-professional-scope.md) · [Reading home](../README.md)

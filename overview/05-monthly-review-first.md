@@ -1,9 +1,11 @@
 # 5. Monthly Review first: the repository’s minimum viable product
 
-[Home](../README.md) · [Index](../INDEX.md) · [Visual guide](../visual-guide/README.md) · [Overview contents](README.md) · [Previous](04-working-experience.md) · [Next](06-delivery-proposal.md)
-<a id="product-section-5"></a>
+**Chapter 5 of 10 · The company and first application**
 
-For the practical reading path, open [Monthly Review](../monthly-review/README.md), [the report](../monthly-review/report.md), or the complete [analysis](../monthly-review/analysis.md#monthly-analysis) and [results](../monthly-review/results.md#monthly-results) methods.
+**[Continue → 6. What Brad proposes—and what his assessment establishes](06-delivery-proposal.md)**
+
+[← Previous: 4. What users experience](04-working-experience.md) · [Reading home](../README.md)
+<a id="product-section-5"></a>
 
 <!-- approved-section-5:start -->
 **5. Monthly Review first: the repository’s minimum viable product**
@@ -75,6 +77,17 @@ Areas 29 and 31 are early priorities for internal and outside use. They need sel
 
 <!-- approved-section-5:end -->
 
+<details>
+<summary>Optional: examine the Monthly Review scope, report and full methods</summary>
+
+Open [Monthly Review](../monthly-review/README.md), [MVP scope and continuing action](../monthly-review/mvp.md), [the report](../monthly-review/report.md), or the complete [analysis](../monthly-review/analysis.md#monthly-analysis) and [results](../monthly-review/results.md#monthly-results) methods. Use your browser’s Back button to return to this chapter.
+
+</details>
+
 ---
 
-[Home](../README.md) · [Index](../INDEX.md) · [Visual guide](../visual-guide/README.md) · [Overview contents](README.md) · [Previous](04-working-experience.md) · [Next](06-delivery-proposal.md)
+**Chapter 5 of 10 · The company and first application**
+
+**[Continue → 6. What Brad proposes—and what his assessment establishes](06-delivery-proposal.md)**
+
+[← Previous: 4. What users experience](04-working-experience.md) · [Reading home](../README.md)

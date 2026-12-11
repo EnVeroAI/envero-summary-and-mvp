@@ -1,6 +1,10 @@
 # The monthly report and the people using it
 
-[Home](../README.md) · [Index](../INDEX.md) · [Visual guide](../visual-guide/README.md) · [Monthly Review contents](README.md) · [Previous](mvp.md) · [Next](analysis.md)
+**Optional Monthly Review detail · Page 3 of 5**
+
+**[Continue → Analysis and investigation — complete method](analysis.md)**
+
+[← Previous: MVP scope and continuing action](mvp.md) · [Reading home](../README.md) · [Return to chapter 5](../overview/05-monthly-review-first.md)
 <a id="monthly-report"></a>
 
 The monthly report is the reviewed explanation of performance, outlook, decisions and continuing work. Its first view should be concise, with supporting analysis and evidence available when needed. The design does not prescribe a universal page count or require the old dashboard's layout.
@@ -45,4 +49,8 @@ See the full [ownership deliverable](results.md#results-define-the-owner-deliver
 
 ---
 
-[Home](../README.md) · [Index](../INDEX.md) · [Visual guide](../visual-guide/README.md) · [Monthly Review contents](README.md) · [Previous](mvp.md) · [Next](analysis.md)
+**Optional Monthly Review detail · Page 3 of 5**
+
+**[Continue → Analysis and investigation — complete method](analysis.md)**
+
+[← Previous: MVP scope and continuing action](mvp.md) · [Reading home](../README.md) · [Return to chapter 5](../overview/05-monthly-review-first.md)

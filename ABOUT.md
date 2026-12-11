@@ -1,6 +1,6 @@
 # About this reading collection
 
-[Home](README.md) · [Index](INDEX.md) · [Visual guide](visual-guide/README.md)
+[Reading home](README.md) · [Return to the main reading route](overview/README.md)
 <a id="about-this-reading-edition"></a>
 
 This is a derived reading collection owned by Matthew. The company repository remains the editing home for its methods. The Product Map, MVP and Build Plan retains the full reviewed 10 December 2026 wording from **“EnVero — Product Map, MVP and Initial…”**. The collection adds explanations and navigation; it does not change that text or the monthly methods' substantive content.
@@ -16,4 +16,4 @@ The reading structure puts the EnVero overview and larger design first, with Mon
 
 ---
 
-[Home](README.md) · [Index](INDEX.md) · [Visual guide](visual-guide/README.md)
+[Reading home](README.md) · [Return to the main reading route](overview/README.md)

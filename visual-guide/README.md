@@ -1,6 +1,6 @@
 # Visual guide to EnVero
 
-[Home](../README.md) · [Index](../INDEX.md) · [Visual guide](README.md)
+[Reading home](../README.md) · [Return to the main reading route](../overview/README.md)
 <a id="company-visual-route"></a>
 
 Start with the [whole-company map](../overview/01-company-and-services.md#company-whole-company). It connects the service relationship, professional methods, Studio, qualification, deployment and continuing results. Then choose a view below. Each link opens the diagram beside its explanation, limits and source context.
@@ -53,4 +53,4 @@ The diagrams describe the intended design. The [reviewed product plan](../overvi
 
 ---
 
-[Home](../README.md) · [Index](../INDEX.md) · [Visual guide](README.md)
+[Reading home](../README.md) · [Return to the main reading route](../overview/README.md)

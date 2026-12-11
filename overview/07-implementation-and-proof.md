@@ -1,6 +1,10 @@
 # 7. Implementation, proof and the work ahead
 
-[Home](../README.md) · [Index](../INDEX.md) · [Visual guide](../visual-guide/README.md) · [Overview contents](README.md) · [Previous](06-delivery-proposal.md) · [Next](08-cost-and-timing.md)
+**Chapter 7 of 10 · Delivery detail and open decisions**
+
+**[Continue → 8. Supported cost and timing](08-cost-and-timing.md)**
+
+[← Previous: 6. What Brad proposes—and what his assessment establishes](06-delivery-proposal.md) · [Reading home](../README.md)
 <a id="product-section-7"></a>
 
 <!-- approved-section-7:start -->
@@ -148,4 +152,8 @@ For Monthly Review, a connection or configured screen is only part of delivery. 
 
 ---
 
-[Home](../README.md) · [Index](../INDEX.md) · [Visual guide](../visual-guide/README.md) · [Overview contents](README.md) · [Previous](06-delivery-proposal.md) · [Next](08-cost-and-timing.md)
+**Chapter 7 of 10 · Delivery detail and open decisions**
+
+**[Continue → 8. Supported cost and timing](08-cost-and-timing.md)**
+
+[← Previous: 6. What Brad proposes—and what his assessment establishes](06-delivery-proposal.md) · [Reading home](../README.md)
