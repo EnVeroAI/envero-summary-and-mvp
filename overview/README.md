@@ -1,13 +1,13 @@
 # EnVero overview and product plan
 
-**Opening · followed by ten chapters**
+**Optional reference · approved opening and chapter list**
 
 **[Continue → 1. What EnVero does and how the parts connect](01-company-and-services.md)**
 
 [Reading home](../README.md)
 <a id="product-map"></a>
 
-**Begin here.** Read the opening and picture below, then use **Continue** at the bottom to start chapter 1. The ten chapters follow the approved reading order. Chapters 1–5 explain the company, how people use the system and Monthly Review as its first application. Chapters 6–10 explain delivery, cost, wider scope and open decisions. You can pause after chapter 5 and return for the delivery detail.
+This page keeps the approved opening and chapter list for reference. The main reading path starts with **What EnVero does and how the parts connect**; use **Continue** to go there. The ten chapters follow the approved reading order. Chapters 1–5 explain the company, how people use the system and Monthly Review as its first application. Chapters 6–10 explain delivery, cost, wider scope and open decisions. You can pause after chapter 5 and return for the delivery detail.
 
 ## Opening
 
@@ -38,26 +38,9 @@ The first software delivery is **Monthly Review, supported by the parts of the o
 
 **Reading scope:** the complete plan includes internal supplier assessments, budget assumptions and conditional later work. The wider design does not establish that all capabilities are implemented or included in Monthly Review.
 
-<a id="shared-foundation-map"></a>
-
-### How Monthly Review fits the wider design
-
-The product plan describes a reusable foundation and a first concrete responsibility. Later work can reuse and extend that foundation, but still needs its own selected scope, professional methods and proof.
-
-```mermaid
-flowchart TD
-    A["Discovery<br/>Knowledge-to-Software<br/>Workflow Studio"] -->|knowledge and build requirements| B["Shared foundation<br/>Company Brain, AI coordination,<br/>workspace and controls"]
-    C["Professional responsibilities<br/>and methods"] -->|requirements for selected work| B
-    B -->|first-release capabilities| D["Monthly Review first"]
-    D -->|operating evidence and lessons| B
-    B -.->|conditional reuse and extension| E["Later selected responsibilities"]
-```
-
-This is a relationship map, not a build schedule: Monthly Review does not wait for every Discovery, Knowledge-to-Software, Studio or platform capability to be completed. Later work depends on its actual scope, readiness and authority. The diagram explains the [parts and connections](01-company-and-services.md#product-section-1), [shared platform](03-ai-workforce-and-platform.md#product-section-3), [Monthly Review scope](05-monthly-review-first.md#product-section-5), [implementation and proof](07-implementation-and-proof.md#product-section-7) and [conditional wider responsibilities](09-wider-professional-scope.md#product-section-9) in the unchanged chapters.
-
 ---
 
-**Opening · followed by ten chapters**
+**Optional reference · approved opening and chapter list**
 
 **[Continue → 1. What EnVero does and how the parts connect](01-company-and-services.md)**
 

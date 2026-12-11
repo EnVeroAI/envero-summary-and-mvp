@@ -1,6 +1,6 @@
 # Supporting methods and sources
 
-[Reading home](../README.md) · [Return to the main reading route](../overview/README.md)
+[Reading home](../README.md) · [Return to the main reading route](../overview/01-company-and-services.md)
 <a id="supporting-reading"></a>
 
 Use these when you want to inspect a professional method, calculation or underlying design. The company repository remains the editing home; these are selected reading copies at their recorded scope and status.
@@ -46,4 +46,4 @@ These are supporting sources at their recorded scope and status. Their titles or
 
 ---
 
-[Reading home](../README.md) · [Return to the main reading route](../overview/README.md)
+[Reading home](../README.md) · [Return to the main reading route](../overview/01-company-and-services.md)

@@ -1,6 +1,6 @@
 # Complete reading index
 
-[Reading home](README.md) · [Return to the main reading route](overview/README.md)
+[Reading home](README.md) · [Return to the main reading route](overview/01-company-and-services.md)
 Start with [EnVero’s company overview](overview/01-company-and-services.md). This index gives direct access to the full collection; the [visual guide](visual-guide/README.md) provides a diagram-led route.
 
 ## EnVero overview and product plan
@@ -32,10 +32,10 @@ Start with [EnVero’s company overview](overview/01-company-and-services.md). T
 
 ## Visuals and supporting detail
 
-- [Visual guide](visual-guide/README.md): all 29 diagrams, linked to their explanations.
+- [Visual guide](visual-guide/README.md): all 28 diagrams, linked to their explanations.
 - [Supporting methods and sources](references/README.md): all 21 selected references, with a description of each.
 - [About the collection](ABOUT.md): source ownership, edition, access and update boundaries.
 
 ---
 
-[Reading home](README.md) · [Return to the main reading route](overview/README.md)
+[Reading home](README.md) · [Return to the main reading route](overview/01-company-and-services.md)

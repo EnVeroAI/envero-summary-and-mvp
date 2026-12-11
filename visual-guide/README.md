@@ -1,6 +1,6 @@
 # Visual guide to EnVero
 
-[Reading home](../README.md) · [Return to the main reading route](../overview/README.md)
+[Reading home](../README.md) · [Return to the main reading route](../overview/01-company-and-services.md)
 <a id="company-visual-route"></a>
 
 Start with the [whole-company map](../overview/01-company-and-services.md#company-whole-company). It connects the service relationship, professional methods, Studio, qualification, deployment and continuing results. Then choose a view below. Each link opens the diagram beside its explanation, limits and source context.
@@ -25,7 +25,6 @@ The diagrams describe the intended design. The [reviewed product plan](../overvi
 | Self Implementing Deployment the complete journey | [Open diagram and explanation](../overview/07-implementation-and-proof.md#self-implementing-deployment-the-complete-journey) |
 | Capability grows through separate, reviewable transitions | [Open diagram and explanation](../overview/09-wider-professional-scope.md#capability-grows-through-separate-reviewable-transitions) |
 | Chapter 4 Expansion across responsibilities, firms and industries | [Open diagram and explanation](../overview/09-wider-professional-scope.md#chapter-4-expansion-across-responsibilities-firms-and-industries) |
-| How Monthly Review fits the wider design | [Open diagram and explanation](../overview/README.md#how-monthly-review-fits-the-wider-design) |
 
 ## Monthly Review in practice
 
@@ -53,4 +52,4 @@ The diagrams describe the intended design. The [reviewed product plan](../overvi
 
 ---
 
-[Reading home](../README.md) · [Return to the main reading route](../overview/README.md)
+[Reading home](../README.md) · [Return to the main reading route](../overview/01-company-and-services.md)

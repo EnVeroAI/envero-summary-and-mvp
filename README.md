@@ -1,4 +1,4 @@
-# EnVero — company overview and product plan
+# EnVero Summary and MVP
 
 EnVero is an asset-management firm developing a service business around its own AI workforce. It brings together professional knowledge, people, information and software to carry agreed responsibilities through recommendations, action and checked results.
 
@@ -9,11 +9,11 @@ The aim is to help people carry work from evidence and analysis through decision
 
 ## Start here
 
-### [Start reading → EnVero’s purpose and plan](overview/README.md)
+### [Start reading → What EnVero does and how the parts connect](overview/01-company-and-services.md)
 
 **New to GitHub?** Treat this as a small online book. Read the page, then click **Continue** at the bottom. Each chapter tells you where you are and names the next chapter. You do not need to use the file list, download anything or open the code controls.
 
-The route is **Opening → company and services → Company Brain → AI workforce → working experience → Monthly Review → delivery details and open decisions.** The approved opening and all ten chapters remain in their original order. Diagrams appear beside the text they explain.
+The route is **What EnVero does and how the parts connect → Company Brain → AI workforce → working experience → Monthly Review → delivery details and open decisions.** All ten chapters remain in their original order. The approved opening is available in the optional chapter list below. Diagrams appear beside the text they explain.
 
 Other links are optional detail. You can leave them for later; if you follow one, your browser’s **Back** button returns to where you were reading.
 

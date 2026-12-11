@@ -33,7 +33,7 @@ flowchart TD
     F -->|verify and correct| G["Checked results and open duties<br/>Continue into the next period"]
 ```
 
-The report is one part of a continuing responsibility. Existing records remain with their actual owners; analysis does not itself change accounting records or authorize a payment. The current release controls apply even while the wider design develops more capable AI work. Explore the [analysis method](analysis.md#monthly-analysis), [results method](results.md#monthly-results) or [shared foundation](../overview/README.md#shared-foundation-map).
+The report is one part of a continuing responsibility. Existing records remain with their actual owners; analysis does not itself change accounting records or authorize a payment. The current release controls apply even while the wider design develops more capable AI work. Explore the [analysis method](analysis.md#monthly-analysis), [results method](results.md#monthly-results) or [company overview and connected parts](../overview/01-company-and-services.md).
 
 
 <a id="monthly-cycle"></a>

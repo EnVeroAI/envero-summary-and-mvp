@@ -277,6 +277,7 @@
     "approvedPlan": "overview/README.md",
     "visualGuide": "visual-guide/README.md",
     "monthlyReview": "monthly-review/README.md",
-    "sourceReferences": "references/README.md"
+    "sourceReferences": "references/README.md",
+    "startReading": "overview/01-company-and-services.md"
   }
 }
